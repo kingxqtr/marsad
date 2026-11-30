@@ -1,6 +1,46 @@
 {
- "updatedAt": "2026-11-30T02:44:34+00:00",
+ "updatedAt": "2026-11-30T12:23:38+00:00",
  "items": [
+  {
+   "id": "auto-119438c9751b",
+   "tab": "ai",
+   "date": "2026-11-30",
+   "publishedAt": "2026-11-30T11:16:32+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+   "originalTitle": "Edge AI in wonderland",
+   "en": {
+    "title": "Edge AI in wonderland",
+    "summary": "Edge AI in wonderland",
+    "details": ""
+   },
+   "translated": false,
+   "fetchedAt": "2026-11-30T12:23:34+00:00",
+   "company": "Hugging Face"
+  },
+  {
+   "id": "auto-8d2c5a263873",
+   "tab": "ai",
+   "date": "2026-11-30",
+   "publishedAt": "2026-11-30T06:28:34+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Meta Newsroom",
+   "url": "https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/",
+   "originalTitle": "‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release",
+   "en": {
+    "title": "‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release",
+    "summary": "Shah Rukh Khan headlined House of Instagram 2026 in Mumbai on Friday.",
+    "details": "Shah Rukh Khan headlined House of Instagram 2026 in Mumbai on Friday. Ahead of the release of his much-awaited film KING, he joined filmmaker Karan Johar on stage to talk about storytelling, reinvention, his enduring connection with audiences and three decades at the centre of pop culture. Adding to the excitement, the superstar unveiled the latest track from KING, ‘Daddy Cool (King Version)’, giving India’s biggest content creators an exclusive glimpse into the film.\n\nHouse of Instagram is Meta’s annual creator event. It showcases how the platform is evolving and celebrates the creators who made an impact this year. More than 700 creators from across India attended. After the day’s product announcements and knowledge-sharing sessions for creators, Karan Johar took the stage and spoke about his creative approach, while referencing his recent conversations with public figures on his show.\n\nSRK: On his ‘aura’ and fandom\n\nKaran then welcomed Shah Rukh Khan on stage and asked him about the “aura” that a new generation of fans is talking about, and how one builds the legendary Shah Rukh Khan aura. Speaking about what truly makes a person’s aura stand out:\n\n“I think the real aura is if you are able to create your inner soul, your uniqueness, and take it out and show it to the world.” – Shah Rukh Khan …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-11-30T12:23:33+00:00",
+   "company": "Meta"
+  },
   {
    "id": "auto-4faaa9fa4b17",
    "tab": "star-citizen",
@@ -33,8 +73,8 @@
    "originalTitle": "Group chat where your AI talks behind your back",
    "en": {
     "title": "Group chat where your AI talks behind your back",
-    "summary": "Community discussion on Hacker News (737 points, 298 comments).",
-    "details": "Community discussion on Hacker News (737 points, 298 comments)."
+    "summary": "Community discussion on Hacker News (738 points, 298 comments).",
+    "details": "Community discussion on Hacker News (738 points, 298 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-11-27T19:10:24+00:00"
@@ -129,8 +169,8 @@
    "originalTitle": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
    "en": {
     "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-    "summary": "Community discussion on Hacker News (425 points, 337 comments).",
-    "details": "Community discussion on Hacker News (425 points, 337 comments)."
+    "summary": "Community discussion on Hacker News (427 points, 339 comments).",
+    "details": "Community discussion on Hacker News (427 points, 339 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-11-27T09:38:41+00:00"
@@ -148,8 +188,8 @@
    "originalTitle": "AI made self-hosting fun again",
    "en": {
     "title": "AI made self-hosting fun again",
-    "summary": "Community discussion on Hacker News (1162 points, 550 comments).",
-    "details": "Community discussion on Hacker News (1162 points, 550 comments)."
+    "summary": "Community discussion on Hacker News (1164 points, 553 comments).",
+    "details": "Community discussion on Hacker News (1164 points, 553 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-11-27T01:09:33+00:00"
@@ -246,8 +286,8 @@
    "originalTitle": "The New York Times warns photographers not to update Photoshop over AI features",
    "en": {
     "title": "The New York Times warns photographers not to update Photoshop over AI features",
-    "summary": "Community discussion on Hacker News (692 points, 550 comments).",
-    "details": "Community discussion on Hacker News (692 points, 550 comments)."
+    "summary": "Community discussion on Hacker News (692 points, 552 comments).",
+    "details": "Community discussion on Hacker News (692 points, 552 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-11-26T07:01:39+00:00"
