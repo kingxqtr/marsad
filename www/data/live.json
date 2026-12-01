@@ -1,6 +1,245 @@
 {
- "updatedAt": "2026-12-01T02:50:28+00:00",
+ "updatedAt": "2026-12-01T20:18:40+00:00",
  "items": [
+  {
+   "id": "auto-854f585f23d9",
+   "tab": "ai",
+   "date": "2026-12-01",
+   "publishedAt": "2026-12-01T17:01:46+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Google DeepMind Blog",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "originalTitle": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "en": {
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "summary": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "details": ""
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-01T20:18:04+00:00",
+   "company": "Google"
+  },
+  {
+   "id": "auto-4df5dccad740",
+   "tab": "ai",
+   "date": "2026-12-01",
+   "publishedAt": "2026-12-01T16:58:29+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Google DeepMind Blog",
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "originalTitle": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "en": {
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+    "details": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-01T20:18:04+00:00",
+   "company": "Google"
+  },
+  {
+   "id": "auto-5e8e8184e374",
+   "tab": "ai",
+   "date": "2026-12-01",
+   "publishedAt": "2026-12-01T15:56:55+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "originalTitle": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "en": {
+    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "summary": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "details": ""
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-01T20:18:04+00:00",
+   "company": "Hugging Face"
+  },
+  {
+   "id": "auto-76276e19a123",
+   "tab": "ai",
+   "date": "2026-12-01",
+   "publishedAt": "2026-12-01T15:50:26+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+   "originalTitle": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+   "en": {
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "summary": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "details": ""
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-01T20:18:04+00:00",
+   "company": "Hugging Face"
+  },
+  {
+   "id": "auto-3e4d9519f4aa",
+   "tab": "star-citizen",
+   "date": "2026-12-01",
+   "publishedAt": "2026-12-01T18:18:04+00:00",
+   "type": "ship",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "RSI Comm-Link",
+   "url": "https://robertsspaceindustries.com/comm-link/transmission/21312-December-2026-Subscriber-Promotions",
+   "originalTitle": "December 2026 Subscriber Promotions",
+   "en": {
+    "title": "December 2026 Subscriber Promotions",
+    "summary": "It’s the final Subscriber Comm-Link of 2956, and what a year it’s been. However, there’s still plenty of adventure to squeeze in before the holidays.",
+    "details": "It’s the final Subscriber Comm-Link of 2956, and what a year it’s been. However, there’s still plenty of adventure to squeeze in before the holidays. To see out the year in a blaze of gunfire, all Subscribers can take on the ‘verse in Anvil’s updated space-superiority fighter, the Hornet Mk II. December’s Flair offers respite from all the serious flying and fighting with pretend flying and fighting."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-01T20:18:04+00:00"
+  },
+  {
+   "id": "auto-5b8416f1ca30",
+   "tab": "ai",
+   "date": "2026-12-01",
+   "publishedAt": "2026-12-01T18:00:22+00:00",
+   "type": "hardware",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+   "originalTitle": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+   "en": {
+    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+    "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and …",
+    "details": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI.\n\nThe new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and operational tools they already use. In addition, the companies are advancing software integrations for inference, accelerated data processing, enterprise agents and robotics.\n\nFor customers moving AI into production, these capabilities address connected needs, including compute capacity to train and run models, timely access to data for agents and a robotics development workflow spanning simulation, training and deployment.\n\nThese announcements from AWS re:Invent build on the companies’ expanded strategic collaboration announced earlier this year, which outlined plans for 2 million additional NVIDIA GPUs to be deployed across AWS infrastructure in 2027-2028, and deepen collaboration across CPUs, networking, open models, data processing and robotics. AWS offers the widest range of GPU-based instances of any cloud provider to power a diverse set of AI and machine learning workloads.\n\nBringing NVIDIA Vera Rubin to AWS Customers …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-01T20:18:04+00:00",
+   "company": "NVIDIA"
+  },
+  {
+   "id": "auto-07ddb593ba5b",
+   "tab": "ai",
+   "date": "2026-12-01",
+   "publishedAt": "2026-12-01T10:00:52+00:00",
+   "type": "coding",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+   "originalTitle": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+   "en": {
+    "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+    "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world.",
+    "details": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world.\n\nNVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware.\n\nAerial Sense includes software, developer tools, datasets and sample applications to help developers build and evaluate sensing services. Using AI techniques including Neural MTI, which helps with detecting and tracking moving targets, NVIDIA estimates up to 1.4x better detection accuracy than non-accelerated methods that combine sensing and communications.\n\nRead All NVIDIA GTC Washington, D.C., Announcements\n\nThe question becomes whether networks can provide these sensing capabilities while continuing to carry communications traffic.\n\nBooz Allen is piloting shared AI-RAN — AI-powered radio access network — infrastructure across 10 government field sites, including in three security exercises, to pilot running 5G, sensing and accelerated processing on one platform.\n\nDeepSig is developing open dApps for the OCUDU Initiative that bring real-time sensing into radio networks. Unikie is developing an application to detect jamming on Nokia and NVIDIA-powered AI-RAN. …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-01T20:18:04+00:00",
+   "company": "NVIDIA"
+  },
+  {
+   "id": "auto-a5a912ed5c70",
+   "tab": "ai",
+   "date": "2026-12-01",
+   "publishedAt": "2026-12-01T10:00:47+00:00",
+   "type": "coding",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+   "originalTitle": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+   "en": {
+    "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+    "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk.",
+    "details": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk.\n\nNVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and orbital environments.\n\nIt includes agent skills and tools, accelerated libraries like NVIDIA cuGeo and cuRF for geospatial and radar processing, a reference design and model-tuning tools to adapt foundation models to specialized geospatial AI tasks.\n\nRead All NVIDIA GTC Washington, D.C., Announcements\n\nAWS is exploring deployment options for GeoNeMo across its cloud technologies. Esri is co-engineering accelerated geospatial and GeoAI systems with NVIDIA, while Cesium , Leidos , MITRE , NCSA and Planet Labs PBC are exploring NVIDIA GPU-accelerated satellite data workflows with agents built using GeoNeMo.\n\nTogether, these efforts could help developers build services for environmental monitoring, infrastructure planning and disaster response. …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-01T20:18:04+00:00",
+   "company": "NVIDIA"
+  },
+  {
+   "id": "auto-41ecee653c43",
+   "tab": "ai",
+   "date": "2026-12-01",
+   "publishedAt": "2026-12-01T10:00:26+00:00",
+   "type": "hardware",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+   "originalTitle": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+   "en": {
+    "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+    "summary": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients.",
+    "details": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients.\n\nBeing showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics.\n\nBringing Specialized Stroke Care Closer to Patients\n\nFor someone having a stroke, reaching specialized care quickly can make a lasting difference. Stroke care is a race against the clock, where every 10-minute delay in treatment adds roughly $10,000 in healthcare costs. Yet half of Americans live more than an hour from a hospital equipped to perform a thrombectomy, the procedure used to remove the blood clot causing the most severe strokes. A stroke is just one example of a time-sensitive condition where specialized care isn’t always within reach.\n\nRead All NVIDIA GTC Washington, D.C., Announcements\n\nAnnounced today, NVIDIA is collaborating with Advanced Research Projects Agency for Health, (ARPA-H), to support its Autonomous Interventions and Robotics program, which develops robotic solutions that bring specialized interventions closer to patients. …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-01T20:18:04+00:00",
+   "company": "NVIDIA"
+  },
+  {
+   "id": "auto-98a1a17665c9",
+   "tab": "ai",
+   "date": "2026-12-01",
+   "publishedAt": "2026-12-01T10:00:08+00:00",
+   "type": "coding",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+   "originalTitle": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+   "en": {
+    "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+    "summary": "Robots are expanding what American workers can accomplish , with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks.",
+    "details": "Robots are expanding what American workers can accomplish , with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks.\n\nFor developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI , combining the NVIDIA IGX Thor industrial-grade edge AI platform with safety software and system inspection for third-party certification to help developers build, validate and safely deploy robots.\n\nThe NVIDIA IGX Thor system-on-a-chip has been certified for IEC 61508 conformity by TÜV Rheinland , giving robotics companies and developers a verified platform to build and scale their robotics solutions with greater confidence.\n\nRead All NVIDIA GTC Washington, D.C., Announcements\n\nAcross industrial automation, construction, agriculture and healthcare, NVIDIA is working with industry leaders to further physical AI safety and development through its open robotics platform .\n\nEnabling Industrial Automation in Factories, Warehouses and Education …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-01T20:18:04+00:00",
+   "company": "NVIDIA"
+  },
+  {
+   "id": "auto-8db329ba934e",
+   "tab": "ai",
+   "date": "2026-12-01",
+   "publishedAt": "2026-12-01T10:00:04+00:00",
+   "type": "business",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+   "originalTitle": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+   "en": {
+    "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+    "summary": "NVIDIA is introducing Model Risk Bench , a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate …",
+    "details": "NVIDIA is introducing Model Risk Bench , a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations.\n\nWorking with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared risk definitions, evaluations and targeted post-training, giving developers a practical path to assessing and mitigating model risk, from identifying weaknesses to measuring the effects of mitigations. NVIDIA and Microsoft have developed a common risk taxonomy and evaluation guidance spanning cybersecurity, data protection, content, human-AI interaction and bias.\n\nSeparately, Artificial Analysis has independently applied elements of the taxonomy and evaluation approach in its Artificial Analysis Safety Index , a leaderboard comparing open weight and proprietary models through consistent tests aligned to the taxonomy. Its initial focus is cybersecurity and content-related harms, with public results for enterprises and private report cards to help model builders refine their work.\n\nBy testing both harmful and legitimate requests, Artificial Analysis offers the index to help teams check that stronger safeguards preserve useful model behavior.\n\nRead All NVIDIA GTC Washington, D.C., Announcements\n\nThe ecosystem is also actively contributing to three different areas:\n\nEvaluation and benchmarking: …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-01T20:18:04+00:00",
+   "company": "NVIDIA"
+  },
+  {
+   "id": "auto-67d1a06270d7",
+   "tab": "ai",
+   "date": "2026-12-01",
+   "publishedAt": "2026-12-01T16:30:00+00:00",
+   "type": "business",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "OpenAI News",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "originalTitle": "OpenAI and AWS expand partnership at re:Invent",
+   "en": {
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+    "details": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-01T20:18:04+00:00",
+   "company": "OpenAI"
+  },
   {
    "id": "auto-349ad20b7988",
    "tab": "once-human",
@@ -19,6 +258,44 @@
    },
    "translated": false,
    "fetchedAt": "2026-12-01T02:50:24+00:00"
+  },
+  {
+   "id": "auto-22b7c688e48c",
+   "tab": "ai",
+   "date": "2026-11-30",
+   "publishedAt": "2026-11-30T12:56:40+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "community",
+   "sourceName": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50699176",
+   "originalTitle": "AI is now smarter than me",
+   "en": {
+    "title": "AI is now smarter than me",
+    "summary": "Community discussion on Hacker News (262 points, 272 comments).",
+    "details": "Community discussion on Hacker News (262 points, 272 comments)."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-01T20:18:05+00:00"
+  },
+  {
+   "id": "auto-ca540c49bc5b",
+   "tab": "star-citizen",
+   "date": "2026-11-30",
+   "publishedAt": "2026-11-30T22:18:04+00:00",
+   "type": "development",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "RSI Comm-Link",
+   "url": "https://robertsspaceindustries.com/comm-link/transmission/21467-This-Week-In-Star-Citizen",
+   "originalTitle": "This Week in Star Citizen - November 30, 2026",
+   "en": {
+    "title": "This Week in Star Citizen - November 30, 2026",
+    "summary": "Stay up to date with everything going on in the ‘verse.",
+    "details": "Stay up to date with everything going on in the ‘verse."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-01T20:18:04+00:00"
   },
   {
    "id": "auto-d618284f7d7e",
@@ -193,8 +470,8 @@
    "originalTitle": "CrowdGPT – A Collaboratively Trained AI",
    "en": {
     "title": "CrowdGPT – A Collaboratively Trained AI",
-    "summary": "Community discussion on Hacker News (324 points, 122 comments).",
-    "details": "Community discussion on Hacker News (324 points, 122 comments)."
+    "summary": "Community discussion on Hacker News (575 points, 232 comments).",
+    "details": "Community discussion on Hacker News (575 points, 232 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-01T02:50:24+00:00"
@@ -311,8 +588,8 @@
    "originalTitle": "Group chat where your AI talks behind your back",
    "en": {
     "title": "Group chat where your AI talks behind your back",
-    "summary": "Community discussion on Hacker News (741 points, 298 comments).",
-    "details": "Community discussion on Hacker News (741 points, 298 comments)."
+    "summary": "Community discussion on Hacker News (745 points, 299 comments).",
+    "details": "Community discussion on Hacker News (745 points, 299 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-11-27T19:10:24+00:00"
@@ -407,8 +684,8 @@
    "originalTitle": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
    "en": {
     "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-    "summary": "Community discussion on Hacker News (427 points, 339 comments).",
-    "details": "Community discussion on Hacker News (427 points, 339 comments)."
+    "summary": "Community discussion on Hacker News (427 points, 340 comments).",
+    "details": "Community discussion on Hacker News (427 points, 340 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-11-27T09:38:41+00:00"
@@ -426,8 +703,8 @@
    "originalTitle": "AI made self-hosting fun again",
    "en": {
     "title": "AI made self-hosting fun again",
-    "summary": "Community discussion on Hacker News (1171 points, 555 comments).",
-    "details": "Community discussion on Hacker News (1171 points, 555 comments)."
+    "summary": "Community discussion on Hacker News (1175 points, 556 comments).",
+    "details": "Community discussion on Hacker News (1175 points, 556 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-11-27T01:09:33+00:00"
@@ -4936,25 +5213,6 @@
    "fetchedAt": "2026-11-10T03:30:13+00:00"
   },
   {
-   "id": "auto-0df0c2122e99",
-   "tab": "ai",
-   "date": "2026-11-09",
-   "publishedAt": "2026-11-09T17:58:46+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "community",
-   "sourceName": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50429024",
-   "originalTitle": "Muse Ember: Our smallest, most efficient model",
-   "en": {
-    "title": "Muse Ember: Our smallest, most efficient model",
-    "summary": "Community discussion on Hacker News (330 points, 140 comments).",
-    "details": "Community discussion on Hacker News (330 points, 140 comments)."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-10T03:30:13+00:00"
-  },
-  {
    "id": "auto-aa3b2d0fc9d6",
    "tab": "once-human",
    "date": "2026-11-09",
@@ -4974,46 +5232,6 @@
    "fetchedAt": "2026-11-10T03:30:13+00:00"
   },
   {
-   "id": "auto-76b78fe0d23d",
-   "tab": "ai",
-   "date": "2026-11-09",
-   "publishedAt": "2026-11-09T16:46:43+00:00",
-   "type": "coding",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "GitHub Changelog",
-   "url": "https://github.blog/changelog/2026-11-09-claude-fable-5-2-in-github-copilot",
-   "originalTitle": "Claude Fable 5.2 in GitHub Copilot",
-   "en": {
-    "title": "Claude Fable 5.2 in GitHub Copilot",
-    "summary": "Claude Fable 5.2, Anthropic’s newest Fable model, is now generally available in GitHub Copilot. You can use it for complex, multistep coding tasks across large codebases.",
-    "details": "Claude Fable 5.2, Anthropic’s newest Fable model, is now generally available in GitHub Copilot. You can use it for complex, multistep coding tasks across large codebases. In early testing, Fable 5.2 solved more tasks than Claude Fable 5.1 while using fewer steps and tool calls. It also completed hard tasks that earlier models missed.\n\nClaude Fable 5.2 requires data retention by default to operate Anthropic’s safety classifiers. Zero data retention access is available for certain eligible enterprise customers. Continue reading for more details.\n\nThis model is billed at provider list pricing under usage-based billing. See Models and pricing for GitHub Copilot for details.\n\nAvailability in GitHub Copilot\n\nClaude Fable 5.2 is available to Copilot Pro+, Max, Business, and Enterprise users. You can select the model in the model picker in:\n\n- Visual Studio Code\n\n- Visual Studio\n\n- Copilot CLI\n\n- GitHub Copilot coding agent\n\n- GitHub Copilot app\n\n- github.com\n\n- GitHub Mobile on iOS and Android\n\n- JetBrains IDEs\n\n- Xcode\n\n- Eclipse\n\nRollout will be gradual. Check back soon if you don’t see it yet.\n\nEnabling access\n\nCopilot Enterprise and Copilot Business plan administrators must enable the Claude Fable 5.2 policy in Copilot settings. The policy is off by default. …"
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-10T03:30:05+00:00",
-   "company": "GitHub"
-  },
-  {
-   "id": "auto-5161b66cebe7",
-   "tab": "ai",
-   "date": "2026-11-09",
-   "publishedAt": "2026-11-09T13:00:00+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "OpenAI News",
-   "url": "https://openai.com/index/control-room",
-   "originalTitle": "Control Room: A central system to track and stop model workloads across our research infrastructure",
-   "en": {
-    "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
-    "summary": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise.",
-    "details": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-10T03:30:04+00:00",
-   "company": "OpenAI"
-  },
-  {
    "id": "auto-d968b8c7ff47",
    "tab": "star-citizen",
    "date": "2026-11-09",
@@ -5031,46 +5249,6 @@
    },
    "translated": false,
    "fetchedAt": "2026-11-10T03:30:04+00:00"
-  },
-  {
-   "id": "auto-3a734b9514d5",
-   "tab": "ai",
-   "date": "2026-11-09",
-   "publishedAt": "2026-11-09T19:00:00+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "OpenAI News",
-   "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-   "originalTitle": "ChatGPT Enterprise now available in AWS Marketplace",
-   "en": {
-    "title": "ChatGPT Enterprise now available in AWS Marketplace",
-    "summary": "ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships.",
-    "details": "ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-09T21:08:01+00:00",
-   "company": "OpenAI"
-  },
-  {
-   "id": "auto-8f9d712812cf",
-   "tab": "ai",
-   "date": "2026-11-09",
-   "publishedAt": "2026-11-09T14:00:01+00:00",
-   "type": "hardware",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "NVIDIA Blog",
-   "url": "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/",
-   "originalTitle": "Practice Makes Precise: At CoRL, NVIDIA and Partners Reveal How Robots Rehearse Delicate Work in Simulation",
-   "en": {
-    "title": "Practice Makes Precise: At CoRL, NVIDIA and Partners Reveal How Robots Rehearse Delicate Work in Simulation",
-    "summary": "Simulation, which has long been the proving ground for robots learning to walk, roll and hop, is now helping researchers teach robots tasks that require a finer touch: aligning gears, connecting cables and assembling small components.",
-    "details": "Simulation, which has long been the proving ground for robots learning to walk, roll and hop, is now helping researchers teach robots tasks that require a finer touch: aligning gears, connecting cables and assembling small components.\n\nThe shift from locomotion to manipulation is taking center stage at this week’s Conference on Robot Learning (CoRL) in Austin, Texas, alongside the rise of agentic robotics — a new paradigm that integrates frontier agents to create interpretable code for physical robotics systems.\n\nAt CoRL, NVIDIA is introducing new open robotics technologies, including world action models , simulation tools, benchmarks and agentic workflows.\n\nTwo NVIDIA papers are among six finalists out of thousands of submissions for the Best Paper Awards at CoRL:\n\n- GRAIL (Generating Humanoid Loco-Manipulation from World Models), which presents a digital generation pipeline for 3D assets and simulator-ready scenes for robot learning.\n\n- RoboTTT: Context Scaling for Robot Policies , which introduces a robot model and training recipe that scales visuomotor context three orders of magnitude beyond state-of-the-art policies without growing inference latency.\n\nThese advancements help researchers train robots on complex tasks, evaluate their performance across changing conditions and use failures to guide further learning — building the precision, adaptability and autonomy needed to move from lab demonstrations to industrial deployment. …"
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-09T21:08:01+00:00",
-   "company": "NVIDIA"
   },
   {
    "id": "auto-2ec3b3490b91",
@@ -5147,126 +5325,6 @@
    },
    "translated": false,
    "fetchedAt": "2026-11-09T21:08:01+00:00"
-  },
-  {
-   "id": "auto-2bed7daf9a56",
-   "tab": "ai",
-   "date": "2026-11-09",
-   "publishedAt": "2026-11-09T15:05:57+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "Hugging Face Blog",
-   "url": "https://huggingface.co/blog/nvidia/nemotron-personas-finance-japan",
-   "originalTitle": "Nemotron-Personas-Finance-Japan: A Synthetic Dataset Capturing Japan's Demographics and Financial Context",
-   "en": {
-    "title": "Nemotron-Personas-Finance-Japan: A Synthetic Dataset Capturing Japan's Demographics and Financial Context",
-    "summary": "Nemotron-Personas-Finance-Japan: A Synthetic Dataset Capturing Japan's Demographics and Financial Context",
-    "details": ""
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-09T21:08:01+00:00",
-   "company": "Hugging Face"
-  },
-  {
-   "id": "auto-da317efc8ecf",
-   "tab": "ai",
-   "date": "2026-11-09",
-   "publishedAt": "2026-11-09T12:34:29+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "Hugging Face Blog",
-   "url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
-   "originalTitle": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
-   "en": {
-    "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
-    "summary": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
-    "details": ""
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-09T21:08:01+00:00",
-   "company": "Hugging Face"
-  },
-  {
-   "id": "auto-4f6760a15270",
-   "tab": "ai",
-   "date": "2026-11-09",
-   "publishedAt": "2026-11-09T08:00:53+00:00",
-   "type": "business",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "NVIDIA Blog",
-   "url": "https://blogs.nvidia.com/blog/korean-startup-investments-msit/",
-   "originalTitle": "NVIDIA Announces New Planned Investments in Korean Startups at the MSIT-NVIDIA AI Startup Partnership Forum",
-   "en": {
-    "title": "NVIDIA Announces New Planned Investments in Korean Startups at the MSIT-NVIDIA AI Startup Partnership Forum",
-    "summary": "Korea’s Ministry of Science and ICT and NVIDIA hosted the MSIT -NVIDIA AI Startup Partnership Forum at COEX.",
-    "details": "Korea’s Ministry of Science and ICT and NVIDIA hosted the MSIT -NVIDIA AI Startup Partnership Forum at COEX.\n\nRepresentatives from the Ministry of Science and ICT and NVIDIA met with over 20 Korean startups across foundation models, physical AI, AI infrastructure and AI semiconductors.\n\nNVIDIA also announced an investment in Korean startup Point2 , with additional investments planned in Motif Technologies , RLWRLD and Upstage.\n\nPoint2 Technology, an AI interconnect company, builds scalable, radio frequency-based interconnects that move data between chips and racks in AI factories, offering an innovative alternative to conventional copper and optical interconnect solutions for AI cluster scale-up, delivering the reach, performance and efficiency needed for next-generation AI infrastructure.\n\nMotif Technologies , a Seoul-based AI lab, develops foundation models for building AI agents that carry out complex tasks, including Motif-3, a large language model released with open weights.\n\nRLWRLD, a physical AI startup based in San Francisco, Seoul and Tokyo, develops robotics foundation models that enable humanoid and industrial robots to perform complex real-world tasks that require five-finger dexterity, such as precisely inserting components, threading nuts onto bolts and kitting parts from moving conveyors. …"
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-09T10:48:28+00:00",
-   "company": "NVIDIA"
-  },
-  {
-   "id": "auto-ea0f53a41841",
-   "tab": "ai",
-   "date": "2026-11-09",
-   "publishedAt": "2026-11-09T05:00:40+00:00",
-   "type": "hardware",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "NVIDIA Blog",
-   "url": "https://blogs.nvidia.com/blog/korea-physical-ai-ecosystem/",
-   "originalTitle": "Korea Advances Physical AI Across Industries With NVIDIA",
-   "en": {
-    "title": "Korea Advances Physical AI Across Industries With NVIDIA",
-    "summary": "Tapping into the country’s strengths in manufacturing and engineering, NVIDIA is helping advance Korea’s physical AI ecosystem.",
-    "details": "Tapping into the country’s strengths in manufacturing and engineering, NVIDIA is helping advance Korea’s physical AI ecosystem.\n\nThe country’s industry leaders are applying accelerated computing, AI and simulation to everything from semiconductor manufacturing to robotics and autonomous vehicles.\n\nThese efforts are helping bring physical AI from development into real-world production.\n\nSamsung Advances Semiconductor Engineering With Accelerated Computing and AI Physics\n\nSamsung Electronics is expanding its collaboration with NVIDIA to advance semiconductor innovation through accelerated computing and AI physics. The work spans materials research, process development and device engineering.\n\nIn technology computer-aided design, Samsung is working with NVIDIA cuISS and NVIDIA cuDSS to accelerate computations involving sparse linear systems. The collaboration also extends to GPU acceleration for process and optical simulations. In materials research, Samsung’s sMOL platform has run selected quantum chemical calculations up to 5x faster end to end with NVIDIA cuEST . Samsung is also exploring NVIDIA cuEquivariance to speed up tensor operations used in training and inference for atomistic AI models. …"
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-09T10:48:28+00:00",
-   "company": "NVIDIA"
-  },
-  {
-   "id": "auto-a16fb780f5cd",
-   "tab": "ai",
-   "date": "2026-11-09",
-   "publishedAt": "2026-11-09T05:00:39+00:00",
-   "type": "hardware",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "NVIDIA Blog",
-   "url": "https://blogs.nvidia.com/blog/korea-secure-agentic-ai/",
-   "originalTitle": "Korea’s AI Ecosystem Advances and Secures Agentic AI With NVIDIA",
-   "en": {
-    "title": "Korea’s AI Ecosystem Advances and Secures Agentic AI With NVIDIA",
-    "summary": "As AI agents take on more work, they need capable open models and security that advances alongside them.",
-    "details": "As AI agents take on more work, they need capable open models and security that advances alongside them.\n\nHyundai Motor Group is exploring NVIDIA NemoClaw blueprints and the NVIDIA OpenShell runtime, while AIM Intelligence is integrating its Starfort platform with NVIDIA OpenShell to support secure AI agents for employee productivity and enterprise workflows .\n\nA key component of the NVIDIA Open Agent Safety Platform, OpenShell provides a secure runtime with sandboxed execution and policy-based controls to safeguard sensitive data, manage access to enterprise tools and govern autonomous agent actions.\n\nAIM Intelligence , a Korean AI security company, is integrating its Starfort agent control platform with NVIDIA OpenShell. The goal is to combine OpenShell’s runtime access controls with Starfort’s detection of malicious instructions and data leakage. The company is also considering a preliminary proof of concept for the public energy sector, with potential applications across enterprise, industrial and robotics environments.\n\nOn the model side, LG AI Research is opening application programming interface access for K-EXAONE-2.5, developed using NVIDIA Nemotron datasets, including Nemotron-Personas-Korea . …"
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-09T10:48:28+00:00",
-   "company": "NVIDIA"
-  },
-  {
-   "id": "auto-87e34468413e",
-   "tab": "ai",
-   "date": "2026-11-09",
-   "publishedAt": "2026-11-09T05:00:00+00:00",
-   "type": "hardware",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "NVIDIA Blog",
-   "url": "https://blogs.nvidia.com/blog/nvidia-dynamo-korea-open-models/",
-   "originalTitle": "NVIDIA Dynamo Recipes Bring Korea’s Leading Open Models to Production",
-   "en": {
-    "title": "NVIDIA Dynamo Recipes Bring Korea’s Leading Open Models to Production",
-    "summary": "NVIDIA is releasing Dynamo-optimized deployment recipes for Korea’s leading open models: A.X K2 from SK Telecom , K-EXAONE 2.0 from LG AI Research , Solar Open 2 from Upstage and Motif-3 from Motif Technologies .",
-    "details": "NVIDIA is releasing Dynamo-optimized deployment recipes for Korea’s leading open models: A.X K2 from SK Telecom , K-EXAONE 2.0 from LG AI Research , Solar Open 2 from Upstage and Motif-3 from Motif Technologies .\n\nAs models grow beyond the capacity of a single GPU, they must be split across multiple GPUs, requiring careful coordination of request routing and communication to maintain performance.\n\nNVIDIA Dynamo is an open source, distributed inference-serving framework built to deploy models in multi-node environments at data center scale. It handles this routing and communication to maximize inference performance.\n\nOptimized for NVIDIA B200 GPUs, these recipes take the guesswork out of deployment, delivering up to 2x performance out of the box. They help developers bring Korea’s open models into production faster and turn them into broadly accessible AI for All services.\n\nLearn more about NVIDIA Dynamo ."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-09T10:48:28+00:00",
-   "company": "NVIDIA"
   }
  ]
 }
