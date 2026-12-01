@@ -1,6 +1,244 @@
 {
- "updatedAt": "2026-11-30T12:23:38+00:00",
+ "updatedAt": "2026-12-01T02:50:28+00:00",
  "items": [
+  {
+   "id": "auto-349ad20b7988",
+   "tab": "once-human",
+   "date": "2026-12-01",
+   "publishedAt": "2026-12-01T02:12:57+00:00",
+   "type": "announcement",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Once Human — Steam News",
+   "url": "https://store.steampowered.com/news/app/2139460/view/1850460853001514",
+   "originalTitle": "Dev Blog | Custom Servers: December Update Preview",
+   "en": {
+    "title": "Dev Blog | Custom Servers: December Update Preview",
+    "summary": "Dear Metas, Since Custom Servers launched, server hosts have used exclusive structures and their own creativity to build worlds with a character all their own.",
+    "details": "Dear Metas,\n\nSince Custom Servers launched, server hosts have used exclusive structures and their own creativity to build worlds with a character all their own. As the Custom Server community has grown, hosts have gone beyond building environments and started designing gameplay, giving players more ways to have fun.\n\nTo help server hosts bring more of their ideas to life, the December update will introduce a series of features for creating custom game modes. Hosts will be able to combine events, trigger conditions, building structures, and leaderboards to create their own exploration activities, challenges, and treasure hunts, making each Custom Server one of a kind.\n\nIn this Dev Blog, we'll take a first look at the first set of customization features.\n\n*The features shown here are still in development and are not final. We'll make further adjustments after gathering feedback across all platforms. All screenshots show the interface in development. The in-game interface may look different when the update goes live.\n\n1. Custom Game Modes: You Decide \"What to Play\"\n\nAfter the December 2 PT update, server hosts can go to \\ to open Event Settings, then add and enable the event types they want on their servers. The first set of supported event types is listed below.\n\nEvent Type\n\nKey Features\n\nRelease Schedule\n\nSpawn Loot Crates\n\nCustomize Loot Crate models, spawn locations, loot, and opening rules.\n\nAvailable after the December 2 PT update\n\nApply Buffs …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-01T02:50:24+00:00"
+  },
+  {
+   "id": "auto-d618284f7d7e",
+   "tab": "ai",
+   "date": "2026-11-30",
+   "publishedAt": "2026-11-30T13:59:02+00:00",
+   "type": "business",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Apple Newsroom",
+   "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+   "originalTitle": "Apple partnerships expand access to news content in Siri AI responses",
+   "en": {
+    "title": "Apple partnerships expand access to news content in Siri AI responses",
+    "summary": "Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses.",
+    "details": "Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-01T02:50:24+00:00",
+   "company": "Apple"
+  },
+  {
+   "id": "auto-b422baad3dc8",
+   "tab": "ai",
+   "date": "2026-11-30",
+   "publishedAt": "2026-11-30T17:00:00+00:00",
+   "type": "model",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Google Blog — AI",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "originalTitle": "How agents are reshaping software engineering",
+   "en": {
+    "title": "How agents are reshaping software engineering",
+    "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+    "details": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-01T02:50:24+00:00",
+   "company": "Google"
+  },
+  {
+   "id": "auto-bca0a104f529",
+   "tab": "ai",
+   "date": "2026-11-30",
+   "publishedAt": "2026-11-30T15:00:00+00:00",
+   "type": "model",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Google Blog — AI",
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "originalTitle": "We're rolling out a new model training control for Search Services History.",
+   "en": {
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+    "details": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-01T02:50:24+00:00",
+   "company": "Google"
+  },
+  {
+   "id": "auto-453a7f5a85ef",
+   "tab": "ai",
+   "date": "2026-11-30",
+   "publishedAt": "2026-11-30T00:00:00+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "OpenAI News",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "originalTitle": "People must remain in control of the future",
+   "en": {
+    "title": "People must remain in control of the future",
+    "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "details": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-01T02:50:24+00:00",
+   "company": "OpenAI"
+  },
+  {
+   "id": "auto-ddeb044c2cee",
+   "tab": "ai",
+   "date": "2026-11-30",
+   "publishedAt": "2026-11-30T22:15:02+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "originalTitle": "State of Open Source on Hugging Face: Fall 2026",
+   "en": {
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "summary": "State of Open Source on Hugging Face: Fall 2026",
+    "details": ""
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-01T02:50:24+00:00",
+   "company": "Hugging Face"
+  },
+  {
+   "id": "auto-120555713e88",
+   "tab": "ai",
+   "date": "2026-11-30",
+   "publishedAt": "2026-11-30T16:17:39+00:00",
+   "type": "model",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/allenai/olmicro",
+   "originalTitle": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "en": {
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "summary": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "details": ""
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-01T02:50:24+00:00",
+   "company": "Hugging Face"
+  },
+  {
+   "id": "auto-71331debdae3",
+   "tab": "ai",
+   "date": "2026-11-30",
+   "publishedAt": "2026-11-30T15:10:01+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "originalTitle": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "en": {
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "summary": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "details": ""
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-01T02:50:24+00:00",
+   "company": "Hugging Face"
+  },
+  {
+   "id": "auto-735dcabb1412",
+   "tab": "ai",
+   "date": "2026-11-30",
+   "publishedAt": "2026-11-30T13:56:10+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/nvidia/autofa",
+   "originalTitle": "AutoFA: Towards Targeted AI Improvement",
+   "en": {
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "summary": "AutoFA: Towards Targeted AI Improvement",
+    "details": ""
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-01T02:50:24+00:00",
+   "company": "Hugging Face"
+  },
+  {
+   "id": "auto-71e377dd6e5f",
+   "tab": "ai",
+   "date": "2026-11-30",
+   "publishedAt": "2026-11-30T19:48:01+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "community",
+   "sourceName": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50705136",
+   "originalTitle": "CrowdGPT – A Collaboratively Trained AI",
+   "en": {
+    "title": "CrowdGPT – A Collaboratively Trained AI",
+    "summary": "Community discussion on Hacker News (324 points, 122 comments).",
+    "details": "Community discussion on Hacker News (324 points, 122 comments)."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-01T02:50:24+00:00"
+  },
+  {
+   "id": "auto-546d2cdae78e",
+   "tab": "ai",
+   "date": "2026-11-30",
+   "publishedAt": "2026-11-30T21:12:27+00:00",
+   "type": "coding",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "GitHub Changelog",
+   "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+   "originalTitle": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+   "en": {
+    "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+    "summary": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).",
+    "details": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).\n\nThis change follows Anthropic’s decision to end access to the model. Claude Opus 4.8 (fast) is no longer available in the Copilot model picker.\n\nModel\nDeprecation date\nSuggested alternative\n\nClaude Opus 4.8 (fast)\n2026-11-30\nLatest Claude Opus model\n\nPlease update your workflows and integrations to use a supported model. Under default model enablement, the suggested alternative is automatically enabled for Copilot Enterprise and Copilot Business customers unless an administrator has turned off the global default or explicitly disabled the model. If you’ve turned off the global default, you can enable access to the alternative model through its model policy in Copilot settings.\n\nOnce enabled, users will see the model in the Copilot Chat model selector in supported GitHub Copilot experiences. No action is required to remove the deprecated model.\n\nGitHub Enterprise customers with questions or concerns are encouraged to reach out to their account manager for further assistance.\n\nShare your feedback\n\nTo learn more about the models available in Copilot, see our documentation on models and get started with Copilot today.\n\nJoin the GitHub Community to share your feedback.\n\nThe post Claude Opus 4.8 (fast) deprecated on November 30, 2026 appeared first on The GitHub Blog ."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-01T02:50:24+00:00",
+   "company": "GitHub"
+  },
+  {
+   "id": "auto-5918ede647c5",
+   "tab": "ai",
+   "date": "2026-11-30",
+   "publishedAt": "2026-11-30T19:59:59+00:00",
+   "type": "coding",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "GitHub Changelog",
+   "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+   "originalTitle": "Automation and more in GitHub Copilot for JetBrains",
+   "en": {
+    "title": "Automation and more in GitHub Copilot for JetBrains",
+    "summary": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable.",
+    "details": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable.\n\nWhat’s new\n\nAutomation (Preview)\n\nIn Copilot for JetBrains, you can now create automated tasks and run them on a regular schedule.\n\nMore model options for Copilot agent\n\nYou can set up Microsoft Foundry and Azure OpenAI models in Copilot agent and select a thinking effort. Custom agents now automatically use the first available model from their preferred list.\n\nContinue your GitHub Copilot app sessions in IntelliJ IDEA\n\nWhen you open a session from the Copilot app, IntelliJ IDEA takes you directly to that session so you can pick up where you left off.\n\nUser experience enhancements\n\n- Copilot Fusion in inline chat shows clearer model and token details and has a more reliable model picker. Models set as the organization default show an org default label.\n\n- Voice dictation settings have a wider microphone picker and clearer device and language details.\n\n- The settings page now groups options into dedicated pages.\n\n- The view for completed thinking and subagent activity opens at the start and remembers your scroll position when you return.\n\n- Plugin update prompts include a View release notes link so you can review changes before updating. …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-01T02:50:24+00:00",
+   "company": "GitHub"
+  },
   {
    "id": "auto-119438c9751b",
    "tab": "ai",
@@ -73,8 +311,8 @@
    "originalTitle": "Group chat where your AI talks behind your back",
    "en": {
     "title": "Group chat where your AI talks behind your back",
-    "summary": "Community discussion on Hacker News (738 points, 298 comments).",
-    "details": "Community discussion on Hacker News (738 points, 298 comments)."
+    "summary": "Community discussion on Hacker News (741 points, 298 comments).",
+    "details": "Community discussion on Hacker News (741 points, 298 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-11-27T19:10:24+00:00"
@@ -188,8 +426,8 @@
    "originalTitle": "AI made self-hosting fun again",
    "en": {
     "title": "AI made self-hosting fun again",
-    "summary": "Community discussion on Hacker News (1164 points, 553 comments).",
-    "details": "Community discussion on Hacker News (1164 points, 553 comments)."
+    "summary": "Community discussion on Hacker News (1171 points, 555 comments).",
+    "details": "Community discussion on Hacker News (1171 points, 555 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-11-27T01:09:33+00:00"
@@ -286,8 +524,8 @@
    "originalTitle": "The New York Times warns photographers not to update Photoshop over AI features",
    "en": {
     "title": "The New York Times warns photographers not to update Photoshop over AI features",
-    "summary": "Community discussion on Hacker News (692 points, 552 comments).",
-    "details": "Community discussion on Hacker News (692 points, 552 comments)."
+    "summary": "Community discussion on Hacker News (694 points, 554 comments).",
+    "details": "Community discussion on Hacker News (694 points, 554 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-11-26T07:01:39+00:00"
