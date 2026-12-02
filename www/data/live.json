@@ -1,6 +1,242 @@
 {
- "updatedAt": "2026-12-01T20:18:40+00:00",
+ "updatedAt": "2026-12-02T16:15:38+00:00",
  "items": [
+  {
+   "id": "auto-3d872d602fdb",
+   "tab": "ai",
+   "date": "2026-12-02",
+   "publishedAt": "2026-12-02T00:00:00+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "OpenAI News",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "originalTitle": "Bringing dots to more people in ChatGPT",
+   "en": {
+    "title": "Bringing dots to more people in ChatGPT",
+    "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+    "details": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-02T16:15:33+00:00",
+   "company": "OpenAI"
+  },
+  {
+   "id": "auto-39a170a6a9cd",
+   "tab": "ai",
+   "date": "2026-12-02",
+   "publishedAt": "2026-12-02T01:19:00+00:00",
+   "type": "hardware",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+   "originalTitle": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+   "en": {
+    "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+    "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and …",
+    "details": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots.\n\n“We have to actually build physical things inside the physical world to power it,” Lebaredian said.\n\nSuper intelligence (SI) runs on energy, and producing it at scale requires a massive infrastructure buildout , one that creates jobs and opens up growth across industries, he explained.\n\nRead All NVIDIA GTC Washington, D.C., Announcements\n\nMore than $600 billion has been invested in U.S. SI infrastructure over the past year, accounting for 25% of U.S. GDP growth in 2025, and the buildout supports 5.5 million new American jobs.\n\nThis also expands what can be built, he said, as SI moves from knowledge work to the factory floor and helps reimagine industries.\n\n“This one is probably the most profound technology ever introduced to humankind, and we’re just starting to understand all of the new capabilities and all the new ways in which we can use it,” Lebaredian said.\n\nA New Wave of US Manufacturing\n\nLebaredian said three kinds of factories work together to build the infrastructure that runs SI, and all three are being built in the U.S. …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-02T16:15:33+00:00",
+   "company": "NVIDIA"
+  },
+  {
+   "id": "auto-d3e69737297c",
+   "tab": "ai",
+   "date": "2026-12-02",
+   "publishedAt": "2026-12-02T14:34:39+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "community",
+   "sourceName": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50729515",
+   "originalTitle": "Objections to \"AI\"",
+   "en": {
+    "title": "Objections to \"AI\"",
+    "summary": "Community discussion on Hacker News (296 points, 390 comments).",
+    "details": "Community discussion on Hacker News (296 points, 390 comments)."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-02T16:15:33+00:00"
+  },
+  {
+   "id": "auto-00af880bbee5",
+   "tab": "ai",
+   "date": "2026-12-02",
+   "publishedAt": "2026-12-02T01:56:11+00:00",
+   "type": "media",
+   "importance": 1,
+   "sourceType": "community",
+   "sourceName": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50724017",
+   "originalTitle": "Code-driven AI illustrations are more useful than images from image models",
+   "en": {
+    "title": "Code-driven AI illustrations are more useful than images from image models",
+    "summary": "Community discussion on Hacker News (376 points, 179 comments).",
+    "details": "Community discussion on Hacker News (376 points, 179 comments)."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-02T16:15:33+00:00"
+  },
+  {
+   "id": "auto-aa8d540101d4",
+   "tab": "ai",
+   "date": "2026-12-02",
+   "publishedAt": "2026-12-02T15:59:23+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/allenai/molmoweb2",
+   "originalTitle": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+   "en": {
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "summary": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "details": ""
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-02T16:15:33+00:00",
+   "company": "Hugging Face"
+  },
+  {
+   "id": "auto-d37ae7d73212",
+   "tab": "ai",
+   "date": "2026-12-02",
+   "publishedAt": "2026-12-02T15:06:47+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+   "originalTitle": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "en": {
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "summary": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "details": ""
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-02T16:15:33+00:00",
+   "company": "Hugging Face"
+  },
+  {
+   "id": "auto-1cb4d9b263fb",
+   "tab": "once-human",
+   "date": "2026-12-02",
+   "publishedAt": "2026-12-02T09:50:26+00:00",
+   "type": "update",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Once Human — Steam News",
+   "url": "https://store.steampowered.com/news/app/2139460/view/1851095567567772",
+   "originalTitle": "Version 3.2.2 Update Announcement (December 3)",
+   "en": {
+    "title": "Version 3.2.2 Update Announcement (December 3)",
+    "summary": "Dear Metas, The servers will go offline for maintenance and an update on December 2, 2026, at 3:00 PM PT. Downtime is expected to last 2 hours (the actual reopening time may vary). Please plan your playtime accordingly.",
+    "details": "Dear Metas,\n\nThe servers will go offline for maintenance and an update on December 2, 2026, at 3:00 PM PT. Downtime is expected to last 2 hours (the actual reopening time may vary). Please plan your playtime accordingly.\n\nThis update brings improvements to first-person combat and survival upgrades, photo system upgrades, and a better experience with the Radiance system. It also adds new Custom Dye options for outfits and lets Metas customize their Standing Action setups. \\ are getting a major quarterly update, and \\ is getting improvements to Portable Crafting and clearer prompts. The update also includes other changes and fixes for recent bugs.\n\nThe update size is approximately 15.44 on PC launchers, 1.2 on the PC client (NOTE: If the update is delayed on Steam, it may be downloaded more than once), 464 on Android, and 490 on iOS (actual size may differ). We recommend downloading the update over Wi-Fi.\n\nAfter maintenance, the following maintenance rewards will be distributed: Starchrom ×1,000, Mitsuko's Mark ×100, Stardust Secret Crate - S15 (Epic) ×1, and Mod Dust ×100.\n\nThe next update is scheduled for December 16, 2026, at 3:00 PM PT. Please take note of the time, Metas.\n\nBelow are the details of this update:\n\nContent/Feature Updates\n\nFirst-Person Combat & Survival Improvements\n\nCombat and Immersion\n\nTo make exploration and combat feel more immersive and lifelike for Metas, we've significantly expanded support for first-person perspective (FPP): …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-02T16:15:33+00:00"
+  },
+  {
+   "id": "auto-60286d7d5f47",
+   "tab": "ai",
+   "date": "2026-12-01",
+   "publishedAt": "2026-12-01T23:13:57+00:00",
+   "type": "coding",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+   "originalTitle": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+   "en": {
+    "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+    "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C.",
+    "details": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C.\n\nFor almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and thinks and acts towards a goal. It’s just incredible.”\n\nThat raises a question for every organization, Briski said: “Who owns that intelligence behind the software?”\n\nThe publishers of the 2,000 most-downloaded open models on Hugging Face are “all over the place, coming from everywhere. They’re everybody,” she said, calling out researchers, startups, model optimizers, enterprises and individuals running local intelligence.\n\nNVIDIA partners across industries are using open models for: protein design for drug discovery, optimizing logistics for national security, saving languages from extinction, designing silicon faster, forecasting weather and more.\n\nRead All NVIDIA GTC Washington, D.C., Announcements\n\nNVIDIA Provides Open Models Across Domains\n\nNVIDIA treats open models like its CUDA-X libraries, Briski said, releasing datasets, training recipes and frameworks along with weights.\n\nThe company’s open families span Earth-2 for physics, Alpamayo for autonomous vehicles, GR00T for robotics, BioNeMo for biology and Cosmos for world simulation. …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-02T16:15:33+00:00",
+   "company": "NVIDIA"
+  },
+  {
+   "id": "auto-690ceecc74a8",
+   "tab": "ai",
+   "date": "2026-12-01",
+   "publishedAt": "2026-12-01T22:23:50+00:00",
+   "type": "hardware",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+   "originalTitle": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+   "en": {
+    "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+    "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA …",
+    "details": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C.\n\n“Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” Boitano said. “And so, as an ecosystem, we need to reinvent the entire technology stack to harden it and prepare for this world of agents.”\n\nBoitano identified the rise of OpenClaw earlier this year as the moment he realized personal agents were going to do useful work.\n\nRead All NVIDIA GTC Washington, D.C., Announcements\n\n“Now, personal agents are everywhere,” he said. “You’ve got all these companies building personal agents for consumers…it is really the next frontier for all of us.”\n\nThe OpenShell secure runtime software, pioneered by NVIDIA and recently contributed to the Cloud Native Computing Foundation, gives organizations greater control over how agents operate, allowing them to customize permissions for how agents interact with enterprise systems, data and external services.\n\nBoitano likened the development of agent safety tools to the development of automotive safety in the 1950s. It was decades after the popularization of the automobile that Volvo invented the three-point seatbelt, which then became an industry standard and regulatory requirement for vehicle safety. …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-02T16:15:33+00:00",
+   "company": "NVIDIA"
+  },
+  {
+   "id": "auto-f2ad11e6e889",
+   "tab": "ai",
+   "date": "2026-12-01",
+   "publishedAt": "2026-12-01T22:12:59+00:00",
+   "type": "media",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+   "originalTitle": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+   "en": {
+    "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+    "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C.",
+    "details": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy , a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027.\n\nBuck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in the Ronald Reagan Building’s amphitheater.\n\nHe announced that Foxconn will be the first to manufacture NVIDIA DSX POD containers at its Houston, Texas, campus. Buck also introduced the NVIDIA Vera RTX PRO Server for agent tools and data, NVIDIA Groq 3 LPX for real-time agent safety, a partnership with Cerebras on disaggregated inference, the NVIDIA Space Computing Platform and the NVIDIA cuPlasma library for fusion research.\n\nRead All NVIDIA GTC Washington, D.C., Announcements\n\nThe super intelligence buildout is an industrial one. U.S. investment in infrastructure has reached $600 billion this year, Buck said, and SI is driving 25% of U.S. GDP growth, with data centers supporting 5.5 million U.S. jobs.\n\n“It’s all happening here first in America,” Buck said.\n\nAgents are pushing that demand higher, Buck explained. A single request can spin off tens of subagents and thousands of inference calls, producing tens of millions of tokens where a chatbot answer takes a few thousand, he said.\n\n“Imagine every company, every engineer and every product having an agentic interface like this,” Buck said. …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-02T16:15:33+00:00",
+   "company": "NVIDIA"
+  },
+  {
+   "id": "auto-3b6f65cc86a5",
+   "tab": "ai",
+   "date": "2026-12-01",
+   "publishedAt": "2026-12-01T16:27:59+00:00",
+   "type": "model",
+   "importance": 1,
+   "sourceType": "community",
+   "sourceName": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50717029",
+   "originalTitle": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+   "en": {
+    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+    "summary": "Community discussion on Hacker News (442 points, 197 comments).",
+    "details": "Community discussion on Hacker News (442 points, 197 comments)."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-02T16:15:33+00:00"
+  },
+  {
+   "id": "auto-a694789d3536",
+   "tab": "ai",
+   "date": "2026-12-01",
+   "publishedAt": "2026-12-01T22:10:45+00:00",
+   "type": "coding",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+   "originalTitle": "Targeted organization model rules are closing down",
+   "en": {
+    "title": "Targeted organization model rules are closing down",
+    "summary": "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12, 2027.",
+    "details": "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12, 2027.\n\nKey dates\n\n- December 1, 2026: Enterprises that do not use targeted model rules cannot start using them.\n\n- January 12, 2027: GitHub migrates any remaining rules and removes the feature.\n\nWhat GitHub will do on January 12, 2027\n\nWe have designed a migration so that your users keep access to the same models without disruption.\n\n- For each rule that enables a model, GitHub sets that model to Enabled in each organization that the rule names.\n\n- If your enterprise disables that model, GitHub also sets the enterprise setting to \"Let organizations decide\" and sets the model to Disabled in all other organizations.\n\n- GitHub then removes all rules, including rules that make a model optional.\n\nTo migrate yourself before January 12, 2027, set the model in each organization's model settings or change your enterprise model settings. Then delete your rules. …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-02T16:15:33+00:00",
+   "company": "GitHub"
+  },
   {
    "id": "auto-854f585f23d9",
    "tab": "ai",
@@ -272,8 +508,8 @@
    "originalTitle": "AI is now smarter than me",
    "en": {
     "title": "AI is now smarter than me",
-    "summary": "Community discussion on Hacker News (262 points, 272 comments).",
-    "details": "Community discussion on Hacker News (262 points, 272 comments)."
+    "summary": "Community discussion on Hacker News (270 points, 282 comments).",
+    "details": "Community discussion on Hacker News (270 points, 282 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-01T20:18:05+00:00"
@@ -470,8 +706,8 @@
    "originalTitle": "CrowdGPT – A Collaboratively Trained AI",
    "en": {
     "title": "CrowdGPT – A Collaboratively Trained AI",
-    "summary": "Community discussion on Hacker News (575 points, 232 comments).",
-    "details": "Community discussion on Hacker News (575 points, 232 comments)."
+    "summary": "Community discussion on Hacker News (593 points, 240 comments).",
+    "details": "Community discussion on Hacker News (593 points, 240 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-01T02:50:24+00:00"
@@ -588,8 +824,8 @@
    "originalTitle": "Group chat where your AI talks behind your back",
    "en": {
     "title": "Group chat where your AI talks behind your back",
-    "summary": "Community discussion on Hacker News (745 points, 299 comments).",
-    "details": "Community discussion on Hacker News (745 points, 299 comments)."
+    "summary": "Community discussion on Hacker News (746 points, 299 comments).",
+    "details": "Community discussion on Hacker News (746 points, 299 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-11-27T19:10:24+00:00"
@@ -4919,26 +5155,6 @@
    "company": "Hugging Face"
   },
   {
-   "id": "auto-4dac667b2e65",
-   "tab": "ai",
-   "date": "2026-11-10",
-   "publishedAt": "2026-11-10T16:00:03+00:00",
-   "type": "hardware",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "NVIDIA Blog",
-   "url": "https://blogs.nvidia.com/blog/open-source-openshell-infrastructure/",
-   "originalTitle": "NVIDIA Expands Open Source Commitment With OpenShell Donation and New AI Infrastructure",
-   "en": {
-    "title": "NVIDIA Expands Open Source Commitment With OpenShell Contribution and New AI Infrastructure",
-    "summary": "Kubernetes, the open source system that manages how applications run across thousands of AI factories, has become the foundation for AI, and the demands on it are only growing.",
-    "details": "Kubernetes, the open source system that manages how applications run across thousands of AI factories, has become the foundation for AI, and the demands on it are only growing.\n\nTo help meet them, NVIDIA is deepening its commitment to open source at KubeCon + CloudNativeCon , the flagship conference for the Kubernetes and cloud-native communities.\n\nNVIDIA is contributing NVIDIA OpenShell , an open source runtime for securing and governing autonomous agents, to the Cloud Native Computing Foundation (CNCF), a nonprofit that is part of the Linux Foundation and the host of KubeCon. As a CNCF Sandbox project, OpenShell will be governed by the organizations building it into their products and strengthened by the expertise of security professionals worldwide.\n\nNVIDIA is also contributing to Agent Substrate , an open source Google-led framework for operating long-running agent workloads at scale on Kubernetes that has been accepted into the CNCF Sandbox.\n\nAdditionally, NVIDIA announced new components of the NVIDIA DSX AI Factory Platform : NVIDIA Kubernetes Engine , NVIDIA Kubernetes Recipes and NVIDIA Snapshot . These tools help teams deploy, manage and scale GPU infrastructure on Kubernetes for AI factories.\n\nTogether, these advancements mark a step forward in making Kubernetes the leading foundation for AI workloads at scale — empowering developers to build safer, more efficient AI infrastructure for the future.\n\nSecuring AI Agents in the Open …"
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-10T18:49:01+00:00",
-   "company": "NVIDIA"
-  },
-  {
    "id": "auto-c24568a8fa34",
    "tab": "star-citizen",
    "date": "2026-11-10",
@@ -4958,126 +5174,6 @@
    "fetchedAt": "2026-11-10T18:49:00+00:00"
   },
   {
-   "id": "auto-ef8dd60bb81f",
-   "tab": "ai",
-   "date": "2026-11-10",
-   "publishedAt": "2026-11-10T17:04:10+00:00",
-   "type": "coding",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "GitHub Changelog",
-   "url": "https://github.blog/changelog/2026-11-10-c-language-server-now-auto-configures-msbuild-builds",
-   "originalTitle": "C++ language server now auto-configures MSBuild builds",
-   "en": {
-    "title": "C++ language server now auto-configures MSBuild builds",
-    "summary": "The Microsoft C++ Language Server for GitHub Copilot CLI now bundles its MSBuild compile commands extractor and invokes it automatically.",
-    "details": "The Microsoft C++ Language Server for GitHub Copilot CLI now bundles its MSBuild compile commands extractor and invokes it automatically. An agent no longer needs to discover and run a separate configuration skill before it can get precise code intelligence for your project. For more information, including the installation instructions, see the main repository page .\n\nWhat changed\n\nPreviously, setting up go-to-definition, find references, and other language server features for an MSBuild-based C++ project required you to either provide your own compile_commands.json file or Copilot to locate and run a configuration skill before it could generate a compilation database. That extra discovery step added setup time and consumed tokens before Copilot could start working with your code.\n\nNow:\n\n- The compile commands extractor is bundled directly with the C++ language server, so it’s always available.\n\n- Copilot invokes the extractor when starting the language server on project open, with no manual or agent-driven setup skill required.\n\n- Compilation database generation for MSBuild projects is deterministic, reducing setup token usage.\n\nConfigure other build systems\n\nFor other build systems, you can provide your own compile_commands.json or use a skill to generate one:\n\n- For CMake projects, use the generate compile commands skill introduced in the earlier C++ language server release by asking Copilot CLI to “load project.” …"
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-10T18:49:00+00:00",
-   "company": "GitHub"
-  },
-  {
-   "id": "auto-e55418bb424c",
-   "tab": "ai",
-   "date": "2026-11-10",
-   "publishedAt": "2026-11-10T16:03:47+00:00",
-   "type": "model",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "Google DeepMind Blog",
-   "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-   "originalTitle": "Gemini 4 Carbon is now available",
-   "en": {
-    "title": "Gemini 4 Carbon is now available",
-    "summary": "Gemini 4 Carbon is now available",
-    "details": ""
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-10T18:49:00+00:00",
-   "company": "Google"
-  },
-  {
-   "id": "auto-4133c672faa8",
-   "tab": "ai",
-   "date": "2026-11-10",
-   "publishedAt": "2026-11-10T12:02:28+00:00",
-   "type": "coding",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "Google DeepMind Blog",
-   "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
-   "originalTitle": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-   "en": {
-    "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-    "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
-    "details": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-10T18:49:00+00:00",
-   "company": "Google"
-  },
-  {
-   "id": "auto-e404dac8ec41",
-   "tab": "ai",
-   "date": "2026-11-10",
-   "publishedAt": "2026-11-10T12:00:00+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "OpenAI News",
-   "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-   "originalTitle": "Helping caregivers use AI in everyday life",
-   "en": {
-    "title": "Helping caregivers use AI in everyday life",
-    "summary": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life.",
-    "details": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-10T18:49:00+00:00",
-   "company": "OpenAI"
-  },
-  {
-   "id": "auto-fb18e273e4ff",
-   "tab": "ai",
-   "date": "2026-11-10",
-   "publishedAt": "2026-11-10T10:00:00+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "OpenAI News",
-   "url": "https://openai.com/index/introducing-businesses-chatgpt",
-   "originalTitle": "Introducing Businesses in ChatGPT",
-   "en": {
-    "title": "Introducing Businesses in ChatGPT",
-    "summary": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.",
-    "details": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-10T18:49:00+00:00",
-   "company": "OpenAI"
-  },
-  {
-   "id": "auto-1f81bf923bcd",
-   "tab": "ai",
-   "date": "2026-11-10",
-   "publishedAt": "2026-11-10T07:00:00+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "OpenAI News",
-   "url": "https://openai.com/index/ai-effect-on-freelance-work",
-   "originalTitle": "Work at the Frontier: AI’s effect on freelance work",
-   "en": {
-    "title": "Work at the Frontier: AI’s effect on freelance work",
-    "summary": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects.",
-    "details": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-10T18:49:00+00:00",
-   "company": "OpenAI"
-  },
-  {
    "id": "auto-00cc1a6e6be3",
    "tab": "once-human",
    "date": "2026-11-10",
@@ -5095,26 +5191,6 @@
    },
    "translated": false,
    "fetchedAt": "2026-11-10T11:38:56+00:00"
-  },
-  {
-   "id": "auto-754889449632",
-   "tab": "ai",
-   "date": "2026-11-10",
-   "publishedAt": "2026-11-10T09:00:00+00:00",
-   "type": "business",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "OpenAI News",
-   "url": "https://openai.com/index/closing-ai-guidance-gap-education",
-   "originalTitle": "Closing the AI guidance gap in education",
-   "en": {
-    "title": "Closing the AI guidance gap in education",
-    "summary": "New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning.",
-    "details": "New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-10T11:38:56+00:00",
-   "company": "OpenAI"
   },
   {
    "id": "auto-ad0c2492b60c",
@@ -5153,64 +5229,6 @@
    },
    "translated": false,
    "fetchedAt": "2026-11-15T19:55:02+00:00"
-  },
-  {
-   "id": "auto-9b9db002d7e9",
-   "tab": "ai",
-   "date": "2026-11-09",
-   "publishedAt": "2026-11-09T19:51:47+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "Google DeepMind Blog",
-   "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-   "originalTitle": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-   "en": {
-    "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-    "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
-    "details": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety"
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-10T18:49:00+00:00",
-   "company": "Google"
-  },
-  {
-   "id": "auto-a9ade18d1acb",
-   "tab": "ai",
-   "date": "2026-11-09",
-   "publishedAt": "2026-11-09T22:22:35+00:00",
-   "type": "model",
-   "importance": 1,
-   "sourceType": "community",
-   "sourceName": "r/LocalLLaMA",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xs5pkl/is_artificialanalysis_biased_against_open_weight/",
-   "originalTitle": "Is ArtificialAnalysis biased against open weight models?",
-   "en": {
-    "title": "Is ArtificialAnalysis biased against open weight models?",
-    "summary": "Community post on r/LocalLLaMA. It seems like whenever open weight models come close to proprietary US models, ArtificialAnalysis conveniently \"re-calibrates\" their benchmarks which then shoves open weight models down the toilet.",
-    "details": "Community post on r/LocalLLaMA.\n\nIt seems like whenever open weight models come close to proprietary US models, ArtificialAnalysis conveniently \"re-calibrates\" their benchmarks which then shoves open weight models down the toilet. Then they advertise on X/Twitter this \"intelligence index\" which presents open weight models as dog s*** compared to Claude or GPT (all while ignoring the actual intelligence of models like DeepSeek or GLM in tasks that actually matter, which is coding vs telecom bullshit).\n\nAny business man looking at these charts would conclude \"open weight models are s***, Claude is where its at, I should get a subscription to Anthropic.\"\n\nThey have the excuse that they are correcting \"saturated\" benchmarks but the effect on how open weights are presented is undeniable. I have a feeling they try to do it on the sly when possible and are paid in some way."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-10T11:39:02+00:00"
-  },
-  {
-   "id": "auto-b29035988574",
-   "tab": "ai",
-   "date": "2026-11-09",
-   "publishedAt": "2026-11-09T20:04:55+00:00",
-   "type": "model",
-   "importance": 1,
-   "sourceType": "community",
-   "sourceName": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50431144",
-   "originalTitle": "Claude Fable 5.2 scores 65 on Artificial Analysis, highest so far",
-   "en": {
-    "title": "Claude Fable 5.2 scores 65 on Artificial Analysis, highest so far",
-    "summary": "Community discussion on Hacker News (377 points, 274 comments).",
-    "details": "Community discussion on Hacker News (377 points, 274 comments)."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-10T03:30:13+00:00"
   },
   {
    "id": "auto-aa3b2d0fc9d6",
