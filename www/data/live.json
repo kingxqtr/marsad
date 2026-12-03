@@ -1,6 +1,380 @@
 {
- "updatedAt": "2026-12-02T16:15:38+00:00",
+ "updatedAt": "2026-12-03T18:16:07+00:00",
  "items": [
+  {
+   "id": "auto-35cb701956ba",
+   "tab": "ai",
+   "date": "2026-12-03",
+   "publishedAt": "2026-12-03T08:18:38+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "community",
+   "sourceName": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50742477",
+   "originalTitle": "Anatomy of an AI Kill Chain",
+   "en": {
+    "title": "Anatomy of an AI Kill Chain",
+    "summary": "Community discussion on Hacker News (478 points, 339 comments).",
+    "details": "Community discussion on Hacker News (478 points, 339 comments)."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-03T18:16:03+00:00"
+  },
+  {
+   "id": "auto-517ed4476e86",
+   "tab": "once-human",
+   "date": "2026-12-03",
+   "publishedAt": "2026-12-03T11:30:47+00:00",
+   "type": "update",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Once Human — Steam News",
+   "url": "https://store.steampowered.com/news/app/2139460/view/1851095567572590",
+   "originalTitle": "3.2.2 Bug Fixes (December 3)",
+   "en": {
+    "title": "3.2.2 Bug Fixes (December 3)",
+    "summary": "Dear Metas, If you encounter any issues while playing, please contact us using the following methods: PC: ESC Support & Feedback Submit Suggestion Mobile: Map left-side menu Headphones icon at bottom right Suggestions Submit Suggestion If …",
+    "details": "Dear Metas,\n\nIf you encounter any issues while playing, please contact us using the following methods:\n\nPC: ESC - Support & Feedback - Submit Suggestion\n\nMobile: Map left-side menu - Headphones icon at bottom right - Suggestions - Submit Suggestion\n\nIf you're offline, you can also report issues via our official email: oncehuman@global.netease.com. We'll investigate as soon as we receive your message.\n\nWe've been gathering community feedback and actively addressing your concerns.\n\nThe following are the ongoing/completed fixes:\n\nDecember 3\n\nThe following issues have been fixed:\n\n1. Fixed an issue where the \\ could not be crafted.\n\n2. Fixed an issue where \\ did not count correctly toward the returning crate collection tasks for Lightforge Loot Crate Winter Returns: Winter Parade.\n\n3. \\ Fixed an issue where the Retrieve button in Build Mode sometimes did not work.\n\n4. Fixed an issue where some players on Custom Servers could not place furniture.\n\n5. Fixed an issue where Sea Water could not be collected properly in some scenarios.\n\n6. Improved coordinate selection for custom enemy spawning on Custom Servers. Players can now use their current coordinates to select spawn points more precisely."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-03T18:16:02+00:00"
+  },
+  {
+   "id": "auto-9d8fa447c36d",
+   "tab": "once-human",
+   "date": "2026-12-03",
+   "publishedAt": "2026-12-03T02:00:18+00:00",
+   "type": "update",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Once Human — Steam News",
+   "url": "https://store.steampowered.com/news/app/2139460/view/1851095567571035",
+   "originalTitle": "Meta Hotline | Hot Feedback and Optimization Progress Vol. 14",
+   "en": {
+    "title": "Meta Hotline | Hot Feedback and Optimization Progress Vol. 14",
+    "summary": "Dear Metas, After the v2.3.7 update, we added the Feedback Hot Charts section to the Once Human Feedback Platform, listing recent popular requests from the community.",
+    "details": "Dear Metas,\n\nAfter the v2.3.7 update, we added the Feedback Hot Charts section to the Once Human Feedback Platform, listing recent popular requests from the community. After logging in to the Feedback Platform, you can like the feedback you support and dislike any feedback you disagree with. The Feedback Hot Charts will display likes and dislikes in real time, and our development team will use these results to help determine development priorities. (Once Human Feedback Platform)\n\nThe Feedback Hot Charts will also be updated with each version update. After each update, we'll share our plans and progress for addressing the player requests featured in the previous list. The results for Meta Hotline Vol. 14 are in! Here's how the likes and dislikes stand as of December 1 PT:\n\n\\ Improve How Item Spoilage Timers Are Displayed\n\n\\ Adopted. We're evaluating possible changes. The issue reported is \"When I stack food in the Fridge, if there's a cucumber with one day left and I add a fresh one to the stack, it immediately shows the shorter spoilage timer\". When food items with different remaining durability values are stacked, the display shows the timer for the item with the lowest durability so Metas can decide what to do with the food. The entire stack does not expire when that timer runs out, but showing a single timer for the stack has caused some confusion. We'll evaluate how to make the display clearer and share the release plans as soon as they're confirmed. …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-03T18:16:02+00:00"
+  },
+  {
+   "id": "auto-e716875acd0f",
+   "tab": "ai",
+   "date": "2026-12-03",
+   "publishedAt": "2026-12-03T16:00:33+00:00",
+   "type": "hardware",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+   "originalTitle": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+   "en": {
+    "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+    "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight …",
+    "details": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C.\n\nKelleher, senior director and global head of business development for life sciences at NVIDIA, opened by sharing why championing intelligence in healthcare is a cause close to home.\n\n“At the end of the day, like all of us in this room, I am a patient,” Kelleher said, sharing that he lost his mother to breast cancer. “The most important application of all is healthcare and life sciences. It’s personal for every single one of us.”\n\nRead All NVIDIA GTC Washington, D.C., News\n\nMaking an impact in the high-stakes healthcare environment requires more than general-purpose agents, Kelleher explained: The industry needs super agents, built for specialized, domain-specific tasks like designing hypotheses and running virtual experiments using molecular simulations.\n\nAmong the specialized, NVIDIA-accelerated tools available for healthcare and life sciences are:\n\n- Parabricks , a genomics analysis toolkit that provides GPU-accelerated versions of trusted, open source tools.\n\n- cuPotential , a library that accelerates molecular dynamics computations by up to 4x.\n\n- MONAI , a collection of medical imaging libraries with more than 13 million downloads. …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-03T18:16:02+00:00",
+   "company": "NVIDIA"
+  },
+  {
+   "id": "auto-e84448d7adb0",
+   "tab": "ai",
+   "date": "2026-12-03",
+   "publishedAt": "2026-12-03T17:00:21+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Meta Newsroom",
+   "url": "https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents/",
+   "originalTitle": "New Updates to Messenger Kids: A Simpler Experience for Parents, With More Controls",
+   "en": {
+    "title": "New Updates to Messenger Kids: A Simpler Experience for Parents, With More Controls",
+    "summary": "Since 2017, Messenger Kids has helped millions of families stay connected. We developed Messenger Kids with input from thousands of parents and dozens of experts in child development, online safety and children’s media and technology.",
+    "details": "Since 2017, Messenger Kids has helped millions of families stay connected. We developed Messenger Kids with input from thousands of parents and dozens of experts in child development, online safety and children’s media and technology. It has grown into a service that’s loved and trusted by families around the world. Kids use it to chat with grandparents, send photos to cousins and keep in touch with friends, all with parents in control.\n\nToday, we’re announcing updates to Messenger Kids to give parents even more visibility and control over their children’s experience. Following months of consultation with parents and youth wellbeing experts, we’re moving Messenger Kids from a standalone app to an experience within the Messenger app. Parents will be able to see more of what their kids are sharing, and supervise all their children’s Meta accounts from Family Center — whether those are Teen Accounts or Messenger Kids profiles.\n\nMessenger Kids Profiles in Messenger Will Have the Same Built-In Protections They’ve Always Had\n\n- Parent-led. Parents have to set up Messenger Kids profiles for their children.\n\n- Parents approve contacts. By default, kids can only chat with people their parents have approved – and parents can remove a contact at any time. Parents can add their own Facebook friends, like cousins and grandparents, straight to their child’s contact list. …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-03T18:16:02+00:00",
+   "company": "Meta"
+  },
+  {
+   "id": "auto-dbfd9859187f",
+   "tab": "ai",
+   "date": "2026-12-03",
+   "publishedAt": "2026-12-03T14:00:27+00:00",
+   "type": "hardware",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Meta Newsroom",
+   "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+   "originalTitle": "Meet Muse Charm, the First Device Made Just for Your Muse",
+   "en": {
+    "title": "Meet Muse Charm, the First Device Made Just for Your Muse",
+    "summary": "Starting today, Muse Charm, the device that gives you a new way to talk to your personal AI agent, is also available at Meta Lab stores while supplies last*. It’s $299 and this first run is limited, so grab one while you can.",
+    "details": "Starting today, Muse Charm, the device that gives you a new way to talk to your personal AI agent, is also available at Meta Lab stores while supplies last*. It’s $299 and this first run is limited, so grab one while you can.\n\nMillions of people already use Muse to book appointments, fill grocery carts, track flight prices and keep up with tasks that need follow-up. Muse Charm is the same Muse that remembers what matters to you, ready to help even when you’re away from your phone or computer, or not wearing your AI glasses.\n\nMuse Charm is built for one thing: it lets you take whatever’s on your mind and quickly hand it off to your Muse to get done. Press the button with a built-in fingerprint sensor, say or show what you want, and your Muse handles it. No apps or phone notifications that pull you away.\n\nMuse Charm goes everywhere you go and puts your Muse front and center with the whole screen to itself. You choose its name, look, and voice. The whole interface is personalized around your Muse. Its outfits and animations change as you use it, so the more you do together, the more its personality comes through. Your Muse even reacts to how you handle the device: it tumbles when you flip it over and offers a little surprise when you plug it in to charge. Give Muse Charm a spin to discover its fidget spinner, or take a moment to play pinball or a puzzle with it. …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-03T18:16:02+00:00",
+   "company": "Meta"
+  },
+  {
+   "id": "auto-adaa9f6a8bd8",
+   "tab": "ai",
+   "date": "2026-12-03",
+   "publishedAt": "2026-12-03T18:00:00+00:00",
+   "type": "coding",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Google Blog — AI",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/",
+   "originalTitle": "Introducing mid-conversation instructions in the Gemini API",
+   "en": {
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+    "details": "Update system instructions and tools mid-conversation while preserving your prompt cache."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-03T18:16:02+00:00",
+   "company": "Google"
+  },
+  {
+   "id": "auto-336fdff6cd8c",
+   "tab": "ai",
+   "date": "2026-12-03",
+   "publishedAt": "2026-12-03T15:55:32+00:00",
+   "type": "media",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/allenai/molmo3",
+   "originalTitle": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "en": {
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "summary": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "details": ""
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-03T18:16:02+00:00",
+   "company": "Hugging Face"
+  },
+  {
+   "id": "auto-6133c0663f33",
+   "tab": "ai",
+   "date": "2026-12-03",
+   "publishedAt": "2026-12-03T05:01:31+00:00",
+   "type": "hardware",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "originalTitle": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+   "en": {
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "summary": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "details": ""
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-03T18:16:02+00:00",
+   "company": "Hugging Face"
+  },
+  {
+   "id": "auto-7cf8e56c073c",
+   "tab": "ai",
+   "date": "2026-12-02",
+   "publishedAt": "2026-12-02T21:26:00+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "community",
+   "sourceName": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50736464",
+   "originalTitle": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+   "en": {
+    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+    "summary": "Community discussion on Hacker News (969 points, 216 comments).",
+    "details": "Community discussion on Hacker News (969 points, 216 comments)."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-03T18:16:03+00:00"
+  },
+  {
+   "id": "auto-17990bf1ec1b",
+   "tab": "ai",
+   "date": "2026-12-02",
+   "publishedAt": "2026-12-02T11:52:13+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "community",
+   "sourceName": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50727922",
+   "originalTitle": "The bitter lesson ate your AI factory",
+   "en": {
+    "title": "The bitter lesson ate your AI factory",
+    "summary": "Community discussion on Hacker News (405 points, 289 comments).",
+    "details": "Community discussion on Hacker News (405 points, 289 comments)."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-03T18:16:03+00:00"
+  },
+  {
+   "id": "auto-f8ddc5b65c26",
+   "tab": "ai",
+   "date": "2026-12-02",
+   "publishedAt": "2026-12-02T18:00:51+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Meta Newsroom",
+   "url": "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/",
+   "originalTitle": "Build Your Facebook Dating Profile With Instagram",
+   "en": {
+    "title": "Build Your Facebook Dating Profile With Instagram",
+    "summary": "In real life and online, people want to meet authentically. Facebook Dating is uniquely positioned to help people connect through friends, shared interests, and the places they already spend time online, like Instagram.",
+    "details": "In real life and online, people want to meet authentically. Facebook Dating is uniquely positioned to help people connect through friends, shared interests, and the places they already spend time online, like Instagram.\n\nToday we’re taking the next step: a deeper Instagram integration in Facebook Dating.\n\nBuild Your Facebook Dating Profile With Instagram\n\nFacebook Dating already uses your Facebook profile to help you build your Dating profile and find people you have things in common with. Now, you can bring Instagram into the mix, so your Dating profile reflects even more of who you are.\n\nConnecting Instagram is a step in onboarding itself. You can choose from your Instagram photos as you build your profile, which means a richer, more representative profile from day one — and richer profiles get more views and better outcomes. You can also share your Instagram grid on your Dating profile, which remains a separate, independent control in Edit Profile.\n\nWe’ve added a new Interests step to onboarding. Rather than starting from a blank page, we’ll suggest interests based on your Facebook and Instagram activity, so you have a jumping-off point you can edit, add to, or remove.\n\nOur AI Dating Assistant Keeps Getting Better …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-03T18:16:02+00:00",
+   "company": "Meta"
+  },
+  {
+   "id": "auto-034442edf20e",
+   "tab": "ai",
+   "date": "2026-12-02",
+   "publishedAt": "2026-12-02T00:00:00+00:00",
+   "type": "media",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/voice-code-bench",
+   "originalTitle": "Voice Code Bench joins the Open ASR Leaderboard",
+   "en": {
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "summary": "Voice Code Bench joins the Open ASR Leaderboard",
+    "details": ""
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-03T18:16:02+00:00",
+   "company": "Hugging Face"
+  },
+  {
+   "id": "auto-a80e26ac1e43",
+   "tab": "star-citizen",
+   "date": "2026-12-02",
+   "publishedAt": "2026-12-02T22:16:02+00:00",
+   "type": "development",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "RSI Comm-Link",
+   "url": "https://robertsspaceindustries.com/comm-link/transmission/21469-Roadmap-Roundup-December-2-2026",
+   "originalTitle": "Roadmap Roundup - December 2, 2026",
+   "en": {
+    "title": "Roadmap Roundup - December 2, 2026",
+    "summary": "With the Roadmap just updated, here is a brief explanatory note to give you insight into the decision-making that led to any changes.",
+    "details": "With the Roadmap just updated, here is a brief explanatory note to give you insight into the decision-making that led to any changes."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-03T18:16:02+00:00"
+  },
+  {
+   "id": "auto-ba1c8b6f7f40",
+   "tab": "ai",
+   "date": "2026-12-02",
+   "publishedAt": "2026-12-02T18:22:05+00:00",
+   "type": "coding",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+   "originalTitle": "Per-model token breakdown in the AI usage REST API",
+   "en": {
+    "title": "Per-model token breakdown in the AI usage REST API",
+    "summary": "You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API.",
+    "details": "You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts:\n\n- Enterprise: GET /enterprises/{enterprise}/settings/billing/ai_credit/usage\n\n- Organization: GET /organizations/{org}/settings/billing/ai_credit/usage\n\n- User: GET /users/{username}/settings/billing/ai_credit/usage\n\nEach usage item includes six raw token counts, without pricing or discount adjustments:\n\n- tokenInput : Input tokens sent to the model\n\n- tokenOutput : Output tokens generated by the model\n\n- tokenImageInput : Image input tokens sent to the model\n\n- tokenImageOutput : Image output tokens generated by the model\n\n- tokenCacheRead : Cached tokens read by the model\n\n- tokenCacheWrite : Tokens written to the cache, excluding extended cache creation\n\nThe counts use the same definitions as the AI usage report, so you can pull token detail into your own dashboards and tools without downloading a report. They also respect the endpoints' existing filters, such as time period, user, and model.\n\nIf you already use the enterprise, organization, or user endpoints, the new fields appear in your responses with no changes to permissions. Token counts are available to admins on Copilot Business and Copilot Enterprise, and to anyone on Copilot for individuals. …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-03T18:16:02+00:00",
+   "company": "GitHub"
+  },
+  {
+   "id": "auto-040f5b0facdc",
+   "tab": "ai",
+   "date": "2026-12-02",
+   "publishedAt": "2026-12-02T16:31:54+00:00",
+   "type": "coding",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
+   "originalTitle": "Billing usage report API limited to the past 24 months",
+   "en": {
+    "title": "Billing usage report API limited to the past 24 months",
+    "summary": "Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months.",
+    "details": "Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as the AI credit and premium request usage reports.\n\nThis affects users and organizations on all plans, and enterprises on GitHub Enterprise Cloud, including those with data residency.\n\nIf you need usage data older than 24 months, export it from these endpoints before January 1, 2027.\n\nThe post Billing usage report API limited to the past 24 months appeared first on The GitHub Blog ."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-03T18:16:02+00:00",
+   "company": "GitHub"
+  },
+  {
+   "id": "auto-c95866263fae",
+   "tab": "ai",
+   "date": "2026-12-02",
+   "publishedAt": "2026-12-02T16:07:21+00:00",
+   "type": "coding",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/",
+   "originalTitle": "Usage reports now include a user ID column",
+   "en": {
+    "title": "Usage reports now include a user ID column",
+    "summary": "Usage reports that include a username column now include a user_id column next to it. The column contains the ID of the account that generated the usage, including bot accounts, and it's empty for usage that isn't tied to an account.",
+    "details": "Usage reports that include a username column now include a user_id column next to it. The column contains the ID of the account that generated the usage, including bot accounts, and it's empty for usage that isn't tied to an account. You can use it to:\n\n- Identify usage from deleted accounts, which have an empty username .\n\n- Follow a user's usage after they change their username.\n\n- Match report rows to events in your audit log.\n\nThis change applies to the detailed usage report, the AI usage report, and the premium request usage report, including exports you create with the GitHub REST API. The summarized usage report hasn't changed.\n\nThese changes apply to all GitHub Enterprise Cloud account types and standalone organizations on GitHub Team.\n\nEvery column after username has moved one position to the right. If your scripts or tools read these reports by column position, update them to read columns by header name.\n\nUsage from different deleted accounts now appears on separate rows instead of combined in one row with an empty username . We calculate amounts the same way, but because we round each row separately, totals you add up from the report may differ slightly in the last decimal places.\n\nTo learn more, see Usage report fields .\n\nThe post Usage reports now include a user ID column appeared first on The GitHub Blog ."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-03T18:16:02+00:00",
+   "company": "GitHub"
+  },
+  {
+   "id": "auto-acf7f483d482",
+   "tab": "ai",
+   "date": "2026-12-02",
+   "publishedAt": "2026-12-02T20:00:00+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "OpenAI News",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "originalTitle": "The demand for frontier intelligence",
+   "en": {
+    "title": "The demand for frontier intelligence",
+    "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "details": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-03T18:16:02+00:00",
+   "company": "OpenAI"
+  },
+  {
+   "id": "auto-8560e601a9a3",
+   "tab": "ai",
+   "date": "2026-12-02",
+   "publishedAt": "2026-12-02T01:05:00+00:00",
+   "type": "business",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "OpenAI News",
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "originalTitle": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "en": {
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+    "details": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-03T18:16:02+00:00",
+   "company": "OpenAI"
+  },
   {
    "id": "auto-3d872d602fdb",
    "tab": "ai",
@@ -35,7 +409,7 @@
    "en": {
     "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
     "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and …",
-    "details": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots.\n\n“We have to actually build physical things inside the physical world to power it,” Lebaredian said.\n\nSuper intelligence (SI) runs on energy, and producing it at scale requires a massive infrastructure buildout , one that creates jobs and opens up growth across industries, he explained.\n\nRead All NVIDIA GTC Washington, D.C., Announcements\n\nMore than $600 billion has been invested in U.S. SI infrastructure over the past year, accounting for 25% of U.S. GDP growth in 2025, and the buildout supports 5.5 million new American jobs.\n\nThis also expands what can be built, he said, as SI moves from knowledge work to the factory floor and helps reimagine industries.\n\n“This one is probably the most profound technology ever introduced to humankind, and we’re just starting to understand all of the new capabilities and all the new ways in which we can use it,” Lebaredian said.\n\nA New Wave of US Manufacturing\n\nLebaredian said three kinds of factories work together to build the infrastructure that runs SI, and all three are being built in the U.S. …"
+    "details": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots.\n\n“We have to actually build physical things inside the physical world to power it,” Lebaredian said.\n\nSuper intelligence (SI) runs on energy, and producing it at scale requires a massive infrastructure buildout , one that creates jobs and opens up growth across industries, he explained.\n\nRead All NVIDIA GTC Washington, D.C., News\n\nMore than $600 billion has been invested in U.S. SI infrastructure over the past year, accounting for 25% of U.S. GDP growth in 2025, and the buildout supports 5.5 million new American jobs.\n\nThis also expands what can be built, he said, as SI moves from knowledge work to the factory floor and helps reimagine industries.\n\n“This one is probably the most profound technology ever introduced to humankind, and we’re just starting to understand all of the new capabilities and all the new ways in which we can use it,” Lebaredian said.\n\nA New Wave of US Manufacturing\n\nLebaredian said three kinds of factories work together to build the infrastructure that runs SI, and all three are being built in the U.S. …"
    },
    "translated": false,
    "fetchedAt": "2026-12-02T16:15:33+00:00",
@@ -54,8 +428,8 @@
    "originalTitle": "Objections to \"AI\"",
    "en": {
     "title": "Objections to \"AI\"",
-    "summary": "Community discussion on Hacker News (296 points, 390 comments).",
-    "details": "Community discussion on Hacker News (296 points, 390 comments)."
+    "summary": "Community discussion on Hacker News (489 points, 707 comments).",
+    "details": "Community discussion on Hacker News (489 points, 707 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-02T16:15:33+00:00"
@@ -73,8 +447,8 @@
    "originalTitle": "Code-driven AI illustrations are more useful than images from image models",
    "en": {
     "title": "Code-driven AI illustrations are more useful than images from image models",
-    "summary": "Community discussion on Hacker News (376 points, 179 comments).",
-    "details": "Community discussion on Hacker News (376 points, 179 comments)."
+    "summary": "Community discussion on Hacker News (459 points, 200 comments).",
+    "details": "Community discussion on Hacker News (459 points, 200 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-02T16:15:33+00:00"
@@ -152,7 +526,7 @@
    "en": {
     "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
     "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C.",
-    "details": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C.\n\nFor almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and thinks and acts towards a goal. It’s just incredible.”\n\nThat raises a question for every organization, Briski said: “Who owns that intelligence behind the software?”\n\nThe publishers of the 2,000 most-downloaded open models on Hugging Face are “all over the place, coming from everywhere. They’re everybody,” she said, calling out researchers, startups, model optimizers, enterprises and individuals running local intelligence.\n\nNVIDIA partners across industries are using open models for: protein design for drug discovery, optimizing logistics for national security, saving languages from extinction, designing silicon faster, forecasting weather and more.\n\nRead All NVIDIA GTC Washington, D.C., Announcements\n\nNVIDIA Provides Open Models Across Domains\n\nNVIDIA treats open models like its CUDA-X libraries, Briski said, releasing datasets, training recipes and frameworks along with weights.\n\nThe company’s open families span Earth-2 for physics, Alpamayo for autonomous vehicles, GR00T for robotics, BioNeMo for biology and Cosmos for world simulation. …"
+    "details": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C.\n\nFor almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and thinks and acts towards a goal. It’s just incredible.”\n\nThat raises a question for every organization, Briski said: “Who owns that intelligence behind the software?”\n\nThe publishers of the 2,000 most-downloaded open models on Hugging Face are “all over the place, coming from everywhere. They’re everybody,” she said, calling out researchers, startups, model optimizers, enterprises and individuals running local intelligence.\n\nNVIDIA partners across industries are using open models for: protein design for drug discovery, optimizing logistics for national security, saving languages from extinction, designing silicon faster, forecasting weather and more.\n\nRead All NVIDIA GTC Washington, D.C., News\n\nNVIDIA Provides Open Models Across Domains\n\nNVIDIA treats open models like its CUDA-X libraries, Briski said, releasing datasets, training recipes and frameworks along with weights.\n\nThe company’s open families span Earth-2 for physics, Alpamayo for autonomous vehicles, GR00T for robotics, BioNeMo for biology and Cosmos for world simulation. …"
    },
    "translated": false,
    "fetchedAt": "2026-12-02T16:15:33+00:00",
@@ -172,7 +546,7 @@
    "en": {
     "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
     "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA …",
-    "details": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C.\n\n“Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” Boitano said. “And so, as an ecosystem, we need to reinvent the entire technology stack to harden it and prepare for this world of agents.”\n\nBoitano identified the rise of OpenClaw earlier this year as the moment he realized personal agents were going to do useful work.\n\nRead All NVIDIA GTC Washington, D.C., Announcements\n\n“Now, personal agents are everywhere,” he said. “You’ve got all these companies building personal agents for consumers…it is really the next frontier for all of us.”\n\nThe OpenShell secure runtime software, pioneered by NVIDIA and recently contributed to the Cloud Native Computing Foundation, gives organizations greater control over how agents operate, allowing them to customize permissions for how agents interact with enterprise systems, data and external services.\n\nBoitano likened the development of agent safety tools to the development of automotive safety in the 1950s. It was decades after the popularization of the automobile that Volvo invented the three-point seatbelt, which then became an industry standard and regulatory requirement for vehicle safety. …"
+    "details": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C.\n\n“Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” Boitano said. “And so, as an ecosystem, we need to reinvent the entire technology stack to harden it and prepare for this world of agents.”\n\nBoitano identified the rise of OpenClaw earlier this year as the moment he realized personal agents were going to do useful work.\n\nRead All NVIDIA GTC Washington, D.C., News\n\n“Now, personal agents are everywhere,” he said. “You’ve got all these companies building personal agents for consumers…it is really the next frontier for all of us.”\n\nThe OpenShell secure runtime software, pioneered by NVIDIA and recently contributed to the Cloud Native Computing Foundation, gives organizations greater control over how agents operate, allowing them to customize permissions for how agents interact with enterprise systems, data and external services.\n\nBoitano likened the development of agent safety tools to the development of automotive safety in the 1950s. It was decades after the popularization of the automobile that Volvo invented the three-point seatbelt, which then became an industry standard and regulatory requirement for vehicle safety. …"
    },
    "translated": false,
    "fetchedAt": "2026-12-02T16:15:33+00:00",
@@ -192,7 +566,7 @@
    "en": {
     "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
     "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C.",
-    "details": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy , a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027.\n\nBuck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in the Ronald Reagan Building’s amphitheater.\n\nHe announced that Foxconn will be the first to manufacture NVIDIA DSX POD containers at its Houston, Texas, campus. Buck also introduced the NVIDIA Vera RTX PRO Server for agent tools and data, NVIDIA Groq 3 LPX for real-time agent safety, a partnership with Cerebras on disaggregated inference, the NVIDIA Space Computing Platform and the NVIDIA cuPlasma library for fusion research.\n\nRead All NVIDIA GTC Washington, D.C., Announcements\n\nThe super intelligence buildout is an industrial one. U.S. investment in infrastructure has reached $600 billion this year, Buck said, and SI is driving 25% of U.S. GDP growth, with data centers supporting 5.5 million U.S. jobs.\n\n“It’s all happening here first in America,” Buck said.\n\nAgents are pushing that demand higher, Buck explained. A single request can spin off tens of subagents and thousands of inference calls, producing tens of millions of tokens where a chatbot answer takes a few thousand, he said.\n\n“Imagine every company, every engineer and every product having an agentic interface like this,” Buck said. …"
+    "details": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy , a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027.\n\nBuck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in the Ronald Reagan Building’s amphitheater.\n\nHe announced that Foxconn will be the first to manufacture NVIDIA DSX POD containers at its Houston, Texas, campus. Buck also introduced the NVIDIA Vera RTX PRO Server for agent tools and data, NVIDIA Groq 3 LPX for real-time agent safety, a partnership with Cerebras on disaggregated inference, the NVIDIA Space Computing Platform and the NVIDIA cuPlasma library for fusion research.\n\nRead All NVIDIA GTC Washington, D.C., News\n\nThe super intelligence buildout is an industrial one. U.S. investment in infrastructure has reached $600 billion this year, Buck said, and SI is driving 25% of U.S. GDP growth, with data centers supporting 5.5 million U.S. jobs.\n\n“It’s all happening here first in America,” Buck said.\n\nAgents are pushing that demand higher, Buck explained. A single request can spin off tens of subagents and thousands of inference calls, producing tens of millions of tokens where a chatbot answer takes a few thousand, he said.\n\n“Imagine every company, every engineer and every product having an agentic interface like this,” Buck said. …"
    },
    "translated": false,
    "fetchedAt": "2026-12-02T16:15:33+00:00",
@@ -211,8 +585,8 @@
    "originalTitle": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
    "en": {
     "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-    "summary": "Community discussion on Hacker News (442 points, 197 comments).",
-    "details": "Community discussion on Hacker News (442 points, 197 comments)."
+    "summary": "Community discussion on Hacker News (460 points, 204 comments).",
+    "details": "Community discussion on Hacker News (460 points, 204 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-02T16:15:33+00:00"
@@ -2172,6 +2546,26 @@
    "translated": false,
    "fetchedAt": "2026-11-19T01:25:04+00:00",
    "company": "GitHub"
+  },
+  {
+   "id": "auto-ea0d51665e2b",
+   "tab": "ai",
+   "date": "2026-11-18",
+   "publishedAt": "2026-11-18T21:35:43+00:00",
+   "type": "model",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Google DeepMind Blog",
+   "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+   "originalTitle": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+   "en": {
+    "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+    "summary": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+    "details": ""
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-03T18:16:02+00:00",
+   "company": "Google"
   },
   {
    "id": "auto-738ab4527093",
@@ -4816,343 +5210,6 @@
    "translated": false,
    "fetchedAt": "2026-11-11T18:08:22+00:00",
    "company": "Google"
-  },
-  {
-   "id": "auto-375e312bc022",
-   "tab": "ai",
-   "date": "2026-11-11",
-   "publishedAt": "2026-11-11T00:00:00+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "Hugging Face Blog",
-   "url": "https://huggingface.co/blog/token-pooling",
-   "originalTitle": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
-   "en": {
-    "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
-    "summary": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
-    "details": ""
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-11T18:08:22+00:00",
-   "company": "Hugging Face"
-  },
-  {
-   "id": "auto-700082c54602",
-   "tab": "ai",
-   "date": "2026-11-11",
-   "publishedAt": "2026-11-11T08:00:00+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "OpenAI News",
-   "url": "https://openai.com/index/chatgpt-plus-for-veterans",
-   "originalTitle": "ChatGPT Plus for veterans and servicemembers",
-   "en": {
-    "title": "ChatGPT Plus for veterans and servicemembers",
-    "summary": "More than 20,000 veterans and transitioning service members have claimed a free year of ChatGPT Plus. See how they use it to prepare for civilian careers.",
-    "details": "More than 20,000 veterans and transitioning service members have claimed a free year of ChatGPT Plus. See how they use it to prepare for civilian careers."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-11T10:48:12+00:00",
-   "company": "OpenAI"
-  },
-  {
-   "id": "auto-8b8f55b5b1ee",
-   "tab": "ai",
-   "date": "2026-11-11",
-   "publishedAt": "2026-11-11T09:00:00+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "Google Blog — AI",
-   "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/",
-   "originalTitle": "Experience the art and legacy of Dr. Esther Mahlangu",
-   "en": {
-    "title": "Experience the art and legacy of Dr. Esther Mahlangu",
-    "summary": "A new online archive of Esther Mahlangu’s life and art is now on Google Arts & Culture.",
-    "details": "A new online archive of Esther Mahlangu’s life and art is now on Google Arts & Culture."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-11T10:48:12+00:00",
-   "company": "Google"
-  },
-  {
-   "id": "auto-09936140454c",
-   "tab": "ai",
-   "date": "2026-11-11",
-   "publishedAt": "2026-11-11T05:01:16+00:00",
-   "type": "hardware",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "Hugging Face Blog",
-   "url": "https://huggingface.co/blog/qvac/botpsy",
-   "originalTitle": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
-   "en": {
-    "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
-    "summary": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
-    "details": ""
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-11T10:48:12+00:00",
-   "company": "Hugging Face"
-  },
-  {
-   "id": "auto-09174dc51985",
-   "tab": "ai",
-   "date": "2026-11-11",
-   "publishedAt": "2026-11-11T00:10:31+00:00",
-   "type": "coding",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "GitHub Changelog",
-   "url": "https://github.blog/changelog/2026-11-10-github-app-support-for-enterprise-copilot-seat-management",
-   "originalTitle": "GitHub App support for Enterprise Copilot seat management",
-   "en": {
-    "title": "GitHub App support for Enterprise Copilot seat management",
-    "summary": "Enterprise GitHub Apps can now call the enterprise-level Copilot seat management APIs to control which users and enterprise teams are assigned Copilot seats.",
-    "details": "Enterprise GitHub Apps can now call the enterprise-level Copilot seat management APIs to control which users and enterprise teams are assigned Copilot seats.\n\nThe Copilot seat management APIs are accessible with a new enterprise fine-grained permission for Apps: Enterprise Copilot license management .\n\nThe post GitHub App support for Enterprise Copilot seat management appeared first on The GitHub Blog ."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-11T03:07:45+00:00",
-   "company": "GitHub"
-  },
-  {
-   "id": "auto-22cd787d1bd4",
-   "tab": "ai",
-   "date": "2026-11-11",
-   "publishedAt": "2026-11-11T03:00:20+00:00",
-   "type": "hardware",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "NVIDIA Blog",
-   "url": "https://blogs.nvidia.com/blog/ai-recycling-startups/",
-   "originalTitle": "How AI Helps Recyclers Turn Mixed Waste Into Reusable Material",
-   "en": {
-    "title": "How AI Helps Recyclers Turn Mixed Waste Into Reusable Material",
-    "summary": "How AI Helps Recyclers Turn Mixed Waste Into Reusable Material",
-    "details": ""
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-11T03:07:45+00:00",
-   "company": "NVIDIA"
-  },
-  {
-   "id": "auto-4bfeb0f1df49",
-   "tab": "ai",
-   "date": "2026-11-10",
-   "publishedAt": "2026-11-10T11:13:04+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "Google DeepMind Blog",
-   "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-   "originalTitle": "Opening the datasets behind our AI weather models",
-   "en": {
-    "title": "Opening the datasets behind our AI weather models",
-    "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
-    "details": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-13T17:39:59+00:00",
-   "company": "Google"
-  },
-  {
-   "id": "auto-ded16965bd1d",
-   "tab": "ai",
-   "date": "2026-11-10",
-   "publishedAt": "2026-11-10T21:25:03+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "community",
-   "sourceName": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50446520",
-   "originalTitle": "Apple has new Mac app coming to make running local AI models easy",
-   "en": {
-    "title": "Apple has new Mac app coming to make running local AI models easy",
-    "summary": "Community discussion on Hacker News (557 points, 552 comments).",
-    "details": "Community discussion on Hacker News (557 points, 552 comments)."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-11T10:48:12+00:00"
-  },
-  {
-   "id": "auto-881a82c1ae81",
-   "tab": "ai",
-   "date": "2026-11-10",
-   "publishedAt": "2026-11-10T18:01:15+00:00",
-   "type": "coding",
-   "importance": 1,
-   "sourceType": "community",
-   "sourceName": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50443812",
-   "originalTitle": "Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives",
-   "en": {
-    "title": "Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives",
-    "summary": "Community discussion on Hacker News (434 points, 145 comments).",
-    "details": "Community discussion on Hacker News (434 points, 145 comments)."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-11T03:07:46+00:00"
-  },
-  {
-   "id": "auto-6f37bd791cfe",
-   "tab": "ai",
-   "date": "2026-11-10",
-   "publishedAt": "2026-11-10T19:00:00+00:00",
-   "type": "hardware",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "Google Blog — AI",
-   "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
-   "originalTitle": "Gemini Intelligence: New features, on more devices",
-   "en": {
-    "title": "Gemini Intelligence: New features, on more devices",
-    "summary": "Gemini Intelligence is rolling out to more devices. See how expanded capabilities across these devices help you do more.",
-    "details": "Gemini Intelligence is rolling out to more devices. See how expanded capabilities across these devices help you do more."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-10T23:46:29+00:00",
-   "company": "Google"
-  },
-  {
-   "id": "auto-127328b5a6c4",
-   "tab": "ai",
-   "date": "2026-11-10",
-   "publishedAt": "2026-11-10T19:26:51+00:00",
-   "type": "coding",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "GitHub Changelog",
-   "url": "https://github.blog/changelog/2026-11-10-gemini-4-carbon-in-github-copilot",
-   "originalTitle": "Gemini 4 Carbon in GitHub Copilot",
-   "en": {
-    "title": "Gemini 4 Carbon in GitHub Copilot",
-    "summary": "Gemini 4 Carbon, Google’s latest model, is now generally available in GitHub Copilot. It is designed for complex coding, agentic, and reasoning tasks, with a focus on secure code generation and security-focused work.",
-    "details": "Gemini 4 Carbon, Google’s latest model, is now generally available in GitHub Copilot. It is designed for complex coding, agentic, and reasoning tasks, with a focus on secure code generation and security-focused work.\n\nThis model is billed at provider list pricing under usage-based billing. See Models and pricing for GitHub Copilot for details.\n\nAvailability in GitHub Copilot\n\nGemini 4 Carbon is available to Copilot Pro+, Max, Business, and Enterprise users. You can select the model in the model picker in:\n\n- Visual Studio Code\n\n- Visual Studio\n\n- Copilot CLI\n\n- GitHub Copilot coding agent\n\n- GitHub Copilot app\n\n- github.com\n\n- GitHub Mobile on iOS and Android\n\n- JetBrains IDEs\n\n- Xcode\n\n- Eclipse\n\nRollout will be gradual. Check back soon if you don’t see it yet.\n\nEnabling access\n\nCopilot Enterprise and Copilot Business plan administrators can manage access to Gemini 4 Carbon through the model policy in Copilot settings. Under default model enablement, new models are automatically enabled unless an administrator has turned off the global default or explicitly disables this model.\n\nLearn more\n\nTo explore all models available in GitHub Copilot, see our documentation on models and get started with Copilot.\n\nShare your feedback\n\nJoin the GitHub Community to share your feedback.\n\nThe post Gemini 4 Carbon in GitHub Copilot appeared first on The GitHub Blog ."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-10T23:46:29+00:00",
-   "company": "GitHub"
-  },
-  {
-   "id": "auto-e27fff4c6f1d",
-   "tab": "ai",
-   "date": "2026-11-10",
-   "publishedAt": "2026-11-10T10:34:35+00:00",
-   "type": "coding",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "GitHub Changelog",
-   "url": "https://github.blog/changelog/2026-11-10-a-more-informative-github-dashboard",
-   "originalTitle": "A more informative GitHub dashboard",
-   "en": {
-    "title": "A more informative GitHub dashboard",
-    "summary": "Since the new dashboard experience became the default, we’ve heard from developers that it used too much space to show too little.",
-    "details": "Since the new dashboard experience became the default, we’ve heard from developers that it used too much space to show too little. Generous padding, wrapped titles, and a low default item count meant extra navigation just to see what needed attention. In addition, “Agent sessions” remained visible even if users didn’t have any agent sessions available.\n\nThis update makes the dashboard more compact and easier to scan:\n\n- Pin the Feed or Home tab as your default view.\n\n- Reduced padding across pull request, issue, and agent session lists so you can see more at a glance.\n\n- Long titles now stay on one line, with the full text available if you need it.\n\n- Pull requests and issues now show six items by default instead of three, all while preserving any custom selections you’ve already made.\n\n- The agent sessions section is hidden if no agent sessions exist on the user’s account.\n\nShare your feedback in the Community discussion .\n\nThe post A more informative GitHub dashboard appeared first on The GitHub Blog ."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-10T23:46:29+00:00",
-   "company": "GitHub"
-  },
-  {
-   "id": "auto-4398f763287e",
-   "tab": "ai",
-   "date": "2026-11-10",
-   "publishedAt": "2026-11-10T10:25:58+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "community",
-   "sourceName": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50438318",
-   "originalTitle": "AI usage generates a fragile codebase",
-   "en": {
-    "title": "AI usage generates a fragile codebase",
-    "summary": "Community discussion on Hacker News (629 points, 605 comments).",
-    "details": "Community discussion on Hacker News (629 points, 605 comments)."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-10T23:46:29+00:00"
-  },
-  {
-   "id": "auto-c153c1744a5e",
-   "tab": "ai",
-   "date": "2026-11-10",
-   "publishedAt": "2026-11-10T14:00:00+00:00",
-   "type": "business",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "Google Blog — AI",
-   "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
-   "originalTitle": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
-   "en": {
-    "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
-    "summary": "Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in this partnership.",
-    "details": "Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in this partnership."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-10T18:49:01+00:00",
-   "company": "Google"
-  },
-  {
-   "id": "auto-68ecada325b5",
-   "tab": "ai",
-   "date": "2026-11-10",
-   "publishedAt": "2026-11-10T13:00:00+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "Google Blog — AI",
-   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
-   "originalTitle": "Google Cloud launches Gemini for healthcare.",
-   "en": {
-    "title": "Google Cloud launches Gemini for healthcare.",
-    "summary": "Google Cloud launches Gemini for healthcare to unify clinical data and automate workflows. Reduce administrative burnout. See how it works.",
-    "details": "Google Cloud launches Gemini for healthcare to unify clinical data and automate workflows. Reduce administrative burnout. See how it works."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-10T18:49:01+00:00",
-   "company": "Google"
-  },
-  {
-   "id": "auto-6fd06cc5bf95",
-   "tab": "ai",
-   "date": "2026-11-10",
-   "publishedAt": "2026-11-10T00:00:00+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "Hugging Face Blog",
-   "url": "https://huggingface.co/blog/hub-gcp-marketplace",
-   "originalTitle": "Pay for Hugging Face Hub with your Google Cloud Account",
-   "en": {
-    "title": "Pay for Hugging Face Hub with your Google Cloud Account",
-    "summary": "Pay for Hugging Face Hub with your Google Cloud Account",
-    "details": ""
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-10T18:49:01+00:00",
-   "company": "Hugging Face"
-  },
-  {
-   "id": "auto-e8f22730f8d6",
-   "tab": "ai",
-   "date": "2026-11-10",
-   "publishedAt": "2026-11-10T00:00:00+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "Hugging Face Blog",
-   "url": "https://huggingface.co/blog/decision",
-   "originalTitle": "Decision Models in Hugging Face",
-   "en": {
-    "title": "Decision Models in Hugging Face",
-    "summary": "Decision Models in Hugging Face",
-    "details": ""
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-10T18:49:01+00:00",
-   "company": "Hugging Face"
   },
   {
    "id": "auto-c24568a8fa34",
