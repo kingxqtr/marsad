@@ -1,6 +1,180 @@
 {
- "updatedAt": "2026-12-04T09:43:42+00:00",
+ "updatedAt": "2026-12-04T18:25:15+00:00",
  "items": [
+  {
+   "id": "auto-82fd474c1cc8",
+   "tab": "ai",
+   "date": "2026-12-04",
+   "publishedAt": "2026-12-04T09:57:29+00:00",
+   "type": "coding",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
+   "originalTitle": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+   "en": {
+    "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+    "summary": "CodeQL is the static analysis engine behind GitHub code scanning , which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6.",
+    "details": "CodeQL is the static analysis engine behind GitHub code scanning , which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6. CodeQL 2.27.5 brings detection for unsafe deserialization in Rust and tracks input to Model Context Protocol (MCP) servers in JavaScript, TypeScript, and Python. CodeQL 2.27.6 updates the bundled JDK to Temurin jdk-25.0.5.1+2 to mitigate Java4Shell ( CVE-2026-114938 ). The Java extractor also disables HotSpot Base64 intrinsics when it uses the bundled JDK.\n\nLanguage and framework support\n\n- JavaScript/TypeScript and Python: If you enable the ai threat model, CodeQL now tracks model-generated arguments to tool, resource, and prompt handlers in the official MCP SDKs and fastmcp . The remote threat model tracks request headers and bearer tokens separately.\n\n- JavaScript/TypeScript: CodeQL now follows data from the input of Zod's parse , safeParse , and their asynchronous variants to the parsed result.\n\n- Java/Kotlin: CodeQL now tracks untrusted data through Reactor's Mono<T> .\n\n- C#: CodeQL now follows data through property patterns in is expressions and switch cases.\n\n- Go: CodeQL now tracks values through maps functions that don't use iter .\n\nQuery changes\n\n- Rust: The new rust/unsafe-deserialization query detects code that deserializes user-controlled data. The rust/access-after-lifetime-ended query also detects more invalid accesses through pointers to struct fields. …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-04T18:25:10+00:00",
+   "company": "GitHub"
+  },
+  {
+   "id": "auto-4f9ca2943ee2",
+   "tab": "once-human",
+   "date": "2026-12-04",
+   "publishedAt": "2026-12-04T10:16:11+00:00",
+   "type": "update",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Once Human — Steam News",
+   "url": "https://store.steampowered.com/news/app/2139460/view/1851095567577314",
+   "originalTitle": "3.2.2 Bug Fixes (December 4)",
+   "en": {
+    "title": "3.2.2 Bug Fixes (December 4)",
+    "summary": "December 4 The following issues are expected to be fixed by 04:00 PT. Actual completion time may vary: 1. Fixed an issue where Mitsuko's Marks were not awarded correctly when Wish Machine rewards were processed.",
+    "details": "December 4\n\nThe following issues are expected to be fixed by 04:00 PT. Actual completion time may vary:\n\n1. Fixed an issue where Mitsuko's Marks were not awarded correctly when Wish Machine rewards were processed. The affected rewards will be sent via in-game mail. Please check your mailbox to claim them.\n\n2. Fixed an issue where players could continue drowning after reaching the surface in certain bodies of water.\n\n3. Fixed an issue where the female bottoms in the \\ Set could occasionally clip.\n\n4. Fixed an issue where the \\[Two-Seater Aircraft] could bounce unexpectedly while players were riding in it.\n\n5. Fixed an issue where Mitsuko's Mark points from the December \\ were incorrectly reset to zero. We've also improved the unlock experience:\n\nAutomatic Return of Mitsuko's Mark Points: The Mitsuko's Mark points you earned from the December \\ will be restored automatically, regardless of whether you claimed rewards before the December 2 PT update or spent points to unlock rewards after the update.\n\nLower Unlock Requirements: The point requirements for unlocking Mod Crates with Mitsuko's Mark points via \\ have been lowered to 400/800 points, making the rewards easier to unlock.\n\nAdditionally, to help Metas better understand how Mitsuko's Mark points work on Permanent Servers, we'd also like to clarify the following: …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-04T18:25:10+00:00"
+  },
+  {
+   "id": "auto-c5d9d4531b48",
+   "tab": "star-citizen",
+   "date": "2026-12-04",
+   "publishedAt": "2026-12-04T16:25:10+00:00",
+   "type": "patch",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "RSI Comm-Link",
+   "url": "https://robertsspaceindustries.com/comm-link/transmission/21478-Behind-The-Ships",
+   "originalTitle": "Behind the Ships - Ground Vehicles in Alpha 5.0",
+   "en": {
+    "title": "Behind the Ships - Ground Vehicles in Alpha 5.0",
+    "summary": "Ground vehicles have an important role in the ‘verse, but they haven’t always lived up to their potential. Learn more about the next steps being taken in Alpha 5.0 to improve the terrestrial travel experience for everyone.",
+    "details": "Ground vehicles have an important role in the ‘verse, but they haven’t always lived up to their potential. Learn more about the next steps being taken in Alpha 5.0 to improve the terrestrial travel experience for everyone."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-04T18:25:10+00:00"
+  },
+  {
+   "id": "auto-446bf7c5ff79",
+   "tab": "ai",
+   "date": "2026-12-04",
+   "publishedAt": "2026-12-04T16:00:00+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "OpenAI News",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "originalTitle": "Expanding AI access for California’s public servants",
+   "en": {
+    "title": "Expanding AI access for California’s public servants",
+    "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "details": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-04T18:25:10+00:00",
+   "company": "OpenAI"
+  },
+  {
+   "id": "auto-f59a5ae1cd02",
+   "tab": "ai",
+   "date": "2026-12-04",
+   "publishedAt": "2026-12-04T15:30:06+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "originalTitle": "Ash: a leading Physical AI model built for the edge",
+   "en": {
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "summary": "Ash: a leading Physical AI model built for the edge",
+    "details": ""
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-04T18:25:10+00:00",
+   "company": "Hugging Face"
+  },
+  {
+   "id": "auto-80640cf5ef27",
+   "tab": "ai",
+   "date": "2026-12-04",
+   "publishedAt": "2026-12-04T16:00:11+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "community",
+   "sourceName": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50762585",
+   "originalTitle": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "en": {
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "summary": "Community discussion on Hacker News (325 points, 210 comments).",
+    "details": "Community discussion on Hacker News (325 points, 210 comments)."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-04T18:25:10+00:00"
+  },
+  {
+   "id": "auto-4f2ebe39171e",
+   "tab": "ai",
+   "date": "2026-12-04",
+   "publishedAt": "2026-12-04T13:35:38+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "community",
+   "sourceName": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50760520",
+   "originalTitle": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "en": {
+    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "summary": "Community discussion on Hacker News (429 points, 222 comments).",
+    "details": "Community discussion on Hacker News (429 points, 222 comments)."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-04T18:25:10+00:00"
+  },
+  {
+   "id": "auto-53509835f4dd",
+   "tab": "ai",
+   "date": "2026-12-04",
+   "publishedAt": "2026-12-04T07:24:44+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "community",
+   "sourceName": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50757517",
+   "originalTitle": "Intellectual Debt After Generative AI",
+   "en": {
+    "title": "Intellectual Debt After Generative AI",
+    "summary": "Community discussion on Hacker News (344 points, 279 comments).",
+    "details": "Community discussion on Hacker News (344 points, 279 comments)."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-04T18:25:10+00:00"
+  },
+  {
+   "id": "auto-4f7eb5d982ce",
+   "tab": "ai",
+   "date": "2026-12-04",
+   "publishedAt": "2026-12-04T04:14:12+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "community",
+   "sourceName": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50756365",
+   "originalTitle": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+   "en": {
+    "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+    "summary": "Community discussion on Hacker News (340 points, 313 comments).",
+    "details": "Community discussion on Hacker News (340 points, 313 comments)."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-04T18:25:10+00:00"
+  },
   {
    "id": "auto-707b979c6447",
    "tab": "ai",
@@ -34,8 +208,8 @@
    "originalTitle": "Qwen4-35B-A3B",
    "en": {
     "title": "Qwen4-35B-A3B",
-    "summary": "Community discussion on Hacker News (684 points, 150 comments).",
-    "details": "Community discussion on Hacker News (684 points, 150 comments)."
+    "summary": "Community discussion on Hacker News (922 points, 222 comments).",
+    "details": "Community discussion on Hacker News (922 points, 222 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-04T09:43:37+00:00"
@@ -53,8 +227,8 @@
    "originalTitle": "I quit big tech to build with AI",
    "en": {
     "title": "I quit big tech to build with AI",
-    "summary": "Community discussion on Hacker News (578 points, 281 comments).",
-    "details": "Community discussion on Hacker News (578 points, 281 comments)."
+    "summary": "Community discussion on Hacker News (803 points, 422 comments).",
+    "details": "Community discussion on Hacker News (803 points, 422 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-04T09:43:37+00:00"
@@ -2256,6 +2430,25 @@
    },
    "translated": false,
    "fetchedAt": "2026-11-21T11:42:38+00:00"
+  },
+  {
+   "id": "auto-f0d8f396c5b1",
+   "tab": "star-citizen",
+   "date": "2026-11-20",
+   "publishedAt": "2026-11-20T18:25:10+00:00",
+   "type": "ship",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "RSI Comm-Link",
+   "url": "https://robertsspaceindustries.com/comm-link/transmission/21462-Behind-The-Ships",
+   "originalTitle": "Behind the Ships - Gatac Hyūn",
+   "en": {
+    "title": "Behind the Ships - Gatac Hyūn",
+    "summary": "What is an Industrial Generalist and how does this first one work? Let our ship team take you on a tour of this alien anomaly.",
+    "details": "What is an Industrial Generalist and how does this first one work? Let our ship team take you on a tour of this alien anomaly."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-04T18:25:10+00:00"
   },
   {
    "id": "auto-f36697fd8983",
@@ -4999,25 +5192,6 @@
    "fetchedAt": "2026-11-14T02:52:08+00:00"
   },
   {
-   "id": "auto-ff349aa3be43",
-   "tab": "ai",
-   "date": "2026-11-12",
-   "publishedAt": "2026-11-12T23:06:17+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "community",
-   "sourceName": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50475713",
-   "originalTitle": "Edge0-145B: Frontier AI Capabilities on Your Own Computer",
-   "en": {
-    "title": "Edge0-145B: Frontier AI Capabilities on Your Own Computer",
-    "summary": "Community discussion on Hacker News (353 points, 105 comments).",
-    "details": "Community discussion on Hacker News (353 points, 105 comments)."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-13T17:40:00+00:00"
-  },
-  {
    "id": "auto-2b67a5e305e2",
    "tab": "once-human",
    "date": "2026-11-12",
@@ -5037,45 +5211,6 @@
    "fetchedAt": "2026-11-13T10:03:33+00:00"
   },
   {
-   "id": "auto-d94032b36502",
-   "tab": "ai",
-   "date": "2026-11-12",
-   "publishedAt": "2026-11-12T21:56:11+00:00",
-   "type": "hardware",
-   "importance": 1,
-   "sourceType": "community",
-   "sourceName": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50474883",
-   "originalTitle": "Chinese frontier AI models carry the fingerprint of export-controlled GPUs",
-   "en": {
-    "title": "Chinese frontier AI models carry the fingerprint of export-controlled GPUs",
-    "summary": "Community discussion on Hacker News (356 points, 152 comments).",
-    "details": "Community discussion on Hacker News (356 points, 152 comments)."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-13T10:03:32+00:00"
-  },
-  {
-   "id": "auto-720825c8bbb0",
-   "tab": "ai",
-   "date": "2026-11-12",
-   "publishedAt": "2026-11-12T18:00:50+00:00",
-   "type": "model",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "Google DeepMind Blog",
-   "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-   "originalTitle": "Introducing Gemini 4 Hydrogen",
-   "en": {
-    "title": "Introducing Gemini 4 Hydrogen",
-    "summary": "Introducing Gemini 4 Hydrogen",
-    "details": ""
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-12T22:18:30+00:00",
-   "company": "Google"
-  },
-  {
    "id": "auto-5fe3561e6b52",
    "tab": "star-citizen",
    "date": "2026-11-12",
@@ -5093,85 +5228,6 @@
    },
    "translated": false,
    "fetchedAt": "2026-11-12T22:18:30+00:00"
-  },
-  {
-   "id": "auto-f40ced1f11ea",
-   "tab": "ai",
-   "date": "2026-11-12",
-   "publishedAt": "2026-11-12T19:07:35+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "Hugging Face Blog",
-   "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-   "originalTitle": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-   "en": {
-    "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-    "summary": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-    "details": ""
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-12T22:18:30+00:00",
-   "company": "Hugging Face"
-  },
-  {
-   "id": "auto-a6f5ec08d2ec",
-   "tab": "ai",
-   "date": "2026-11-12",
-   "publishedAt": "2026-11-12T18:01:48+00:00",
-   "type": "model",
-   "importance": 1,
-   "sourceType": "community",
-   "sourceName": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50471431",
-   "originalTitle": "Gemini 4 Hydrogen",
-   "en": {
-    "title": "Gemini 4 Hydrogen",
-    "summary": "Community discussion on Hacker News (559 points, 349 comments).",
-    "details": "Community discussion on Hacker News (559 points, 349 comments)."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-12T22:18:30+00:00"
-  },
-  {
-   "id": "auto-e836720e11a9",
-   "tab": "ai",
-   "date": "2026-11-12",
-   "publishedAt": "2026-11-12T18:00:00+00:00",
-   "type": "model",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "Google Blog — AI",
-   "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-   "originalTitle": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-   "en": {
-    "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-    "summary": "We are bringing Gemini 4 Hydrogen to Google Search globally to provide you with more helpful, visual, and intuitive responses.",
-    "details": "We are bringing Gemini 4 Hydrogen to Google Search globally to provide you with more helpful, visual, and intuitive responses."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-12T22:18:30+00:00",
-   "company": "Google"
-  },
-  {
-   "id": "auto-ac8b7b1cd006",
-   "tab": "ai",
-   "date": "2026-11-12",
-   "publishedAt": "2026-11-12T17:00:03+00:00",
-   "type": "coding",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "Official Microsoft Blog",
-   "url": "https://blogs.microsoft.com/blog/2026/11/12/from-ai-ambition-to-business-impact/",
-   "originalTitle": "From AI ambition to business impact",
-   "en": {
-    "title": "From AI ambition to business impact",
-    "summary": "Most business leaders I meet no longer need to be convinced that AI works. They’ve seen the pilots, the demos and the copilots.",
-    "details": "Most business leaders I meet no longer need to be convinced that AI works. They’ve seen the pilots, the demos and the copilots. The question I hear in boardrooms now is different: How do we move from AI that impresses to AI that changes how the business actually runs?\n\nThat is the question Microsoft Frontier Company was built to answer, and to date, we have engaged on nearly 500 projects with over 200 customers across 28 countries.\n\nCustomers including 3M, Alaska Airlines, BMW, Core42, KT, Land O’Lakes, London Stock Exchange Group, Mastercard, McKesson, Northern Trust, Novo Nordisk, P&G, Publicis Groupe, Saint-Gobain, Siemens and Unilever are seeing real value from working side by side with our Forward Deployed Engineering teams.\n\nMore importantly, most customers where we have completed initial projects have returned for additional engagements, generating hundreds of follow-on projects. Customers don’t come back for engineers. They come back because the first engagement delivered something they could measure and they can see the next workflow worth redesigning.\n\nThe technology is ready. What slows AI down is everything around it. That means identifying where AI can deliver the greatest value, building in trust and governance, redesigning the operating models and helping people work in new ways. Technology and people have to move forward together.\n\nWhat this looks like in practice …"
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-12T22:18:29+00:00",
-   "company": "Microsoft"
   },
   {
    "id": "auto-4c4ad46fcefe",
