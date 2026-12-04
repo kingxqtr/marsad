@@ -1,6 +1,202 @@
 {
- "updatedAt": "2026-12-03T18:16:07+00:00",
+ "updatedAt": "2026-12-04T09:43:42+00:00",
  "items": [
+  {
+   "id": "auto-707b979c6447",
+   "tab": "ai",
+   "date": "2026-12-04",
+   "publishedAt": "2026-12-04T00:00:00+00:00",
+   "type": "model",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/qwen4",
+   "originalTitle": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "en": {
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "summary": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "details": ""
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-04T09:43:37+00:00",
+   "company": "Hugging Face"
+  },
+  {
+   "id": "auto-67d7124bdb72",
+   "tab": "ai",
+   "date": "2026-12-04",
+   "publishedAt": "2026-12-04T02:12:12+00:00",
+   "type": "model",
+   "importance": 1,
+   "sourceType": "community",
+   "sourceName": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50755448",
+   "originalTitle": "Qwen4-35B-A3B",
+   "en": {
+    "title": "Qwen4-35B-A3B",
+    "summary": "Community discussion on Hacker News (684 points, 150 comments).",
+    "details": "Community discussion on Hacker News (684 points, 150 comments)."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-04T09:43:37+00:00"
+  },
+  {
+   "id": "auto-4854a7c2cc54",
+   "tab": "ai",
+   "date": "2026-12-04",
+   "publishedAt": "2026-12-04T00:55:48+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "community",
+   "sourceName": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50754860",
+   "originalTitle": "I quit big tech to build with AI",
+   "en": {
+    "title": "I quit big tech to build with AI",
+    "summary": "Community discussion on Hacker News (578 points, 281 comments).",
+    "details": "Community discussion on Hacker News (578 points, 281 comments)."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-04T09:43:37+00:00"
+  },
+  {
+   "id": "auto-2520856c68ad",
+   "tab": "ai",
+   "date": "2026-12-04",
+   "publishedAt": "2026-12-04T01:29:34+00:00",
+   "type": "coding",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+   "originalTitle": "GitHub Copilot server-to-server authentication is now generally available",
+   "en": {
+    "title": "GitHub Copilot server-to-server authentication is now generally available",
+    "summary": "Server-to-server authentication for GitHub Copilot is now generally available.",
+    "details": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October , this capability lets services and agents built with the Copilot SDK use short-lived GitHub App installation tokens to make requests on behalf of an organization without relying on a signed-in user’s credentials.\n\nUsage is attributed and billed to the organization where the app is installed. Your organization’s model policies, budgets, and spending controls continue to apply. Organization owners can identify app-attributed usage in AI usage CSV reports and stop an app’s access by suspending or uninstalling it.\n\nIf you’re already using the public preview, no changes to your existing setup are required.\n\nTo get started, see server-to-server authentication for the Copilot SDK and managing GitHub App access to your organization’s Copilot .\n\nThe post GitHub Copilot server-to-server authentication is now generally available appeared first on The GitHub Blog ."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-04T09:43:37+00:00",
+   "company": "GitHub"
+  },
+  {
+   "id": "auto-2a768d4137d8",
+   "tab": "ai",
+   "date": "2026-12-03",
+   "publishedAt": "2026-12-03T15:52:34+00:00",
+   "type": "model",
+   "importance": 1,
+   "sourceType": "community",
+   "sourceName": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50747624",
+   "originalTitle": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+   "en": {
+    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+    "summary": "Community discussion on Hacker News (496 points, 169 comments).",
+    "details": "Community discussion on Hacker News (496 points, 169 comments)."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-04T09:43:37+00:00"
+  },
+  {
+   "id": "auto-ef6d20ee2fe9",
+   "tab": "ai",
+   "date": "2026-12-03",
+   "publishedAt": "2026-12-03T17:00:00+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Google Blog — AI",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+   "originalTitle": "The latest AI news we announced in November 2026",
+   "en": {
+    "title": "The latest AI news we announced in November 2026",
+    "summary": "Here are Google’s latest AI updates from November 2026",
+    "details": "Here are Google’s latest AI updates from November 2026"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-04T09:43:37+00:00",
+   "company": "Google"
+  },
+  {
+   "id": "auto-210abbc3c7f1",
+   "tab": "ai",
+   "date": "2026-12-03",
+   "publishedAt": "2026-12-03T14:00:00+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Google Blog — AI",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+   "originalTitle": "3 Gemini holiday trends — and prompts to try",
+   "en": {
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+    "details": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-04T09:43:37+00:00",
+   "company": "Google"
+  },
+  {
+   "id": "auto-8f971729d194",
+   "tab": "star-citizen",
+   "date": "2026-12-03",
+   "publishedAt": "2026-12-03T18:43:37+00:00",
+   "type": "event",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "RSI Comm-Link",
+   "url": "https://robertsspaceindustries.com/comm-link/transmission/21470-Twitch-Drops-Luminalia-2956",
+   "originalTitle": "Twitch Drops: Luminalia 2956",
+   "en": {
+    "title": "Twitch Drops: Luminalia 2956",
+    "summary": "The holiday season is here, and so are festive Twitch Drops! From December 10 to January 2, celebrate the season by watching any Drops-enabled Star Citizen stream for two hours to unlock the Piconalia Sweater, and four hours to add the …",
+    "details": "The holiday season is here, and so are festive Twitch Drops! From December 10 to January 2, celebrate the season by watching any Drops-enabled Star Citizen stream for two hours to unlock the Piconalia Sweater, and four hours to add the Good Gift Sweater to your wardrobe. Looking for something with a little more edge? During the same period, subscribe to a participating streamer to unlock the Myondo Knife, a distinctive Banu-crafted blade featuring a curved design, intricate forged textures, and a bejeweled pommel."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-04T09:43:37+00:00"
+  },
+  {
+   "id": "auto-fed64682694b",
+   "tab": "ai",
+   "date": "2026-12-03",
+   "publishedAt": "2026-12-03T23:47:58+00:00",
+   "type": "coding",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+   "originalTitle": "Copilot code review: Dependency vulnerability and license compliance scans",
+   "en": {
+    "title": "Copilot code review: Dependency vulnerability and license compliance scans",
+    "summary": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change.",
+    "details": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change.\n\nThey're available to Copilot Pro, Pro+, Max, Business, and Enterprise plans, and add to the AI credits a review uses.\n\n🛡️ Dependency vulnerabilities\n\nWhen a pull request adds or updates a package, Copilot checks it against advisories GitHub has reviewed in the GitHub Advisory Database. Each comment names the advisories, their severity, and the first patched version when one exists. Low-severity advisories aren't reported.\n\n📜 License compliance\n\nCopilot checks the license of each added or updated package against a built-in set of commonly allowed open source licenses, and comments when a license is outside that set. Packages without license information aren't flagged.\n\nThis scan doesn't use your enterprise's license policy. To enforce one, use open source license compliance . On branches where a ruleset requires its results before merging, this scan doesn't run.\n\n⚙️ Turn on the scans\n\nBoth scans are off by default. In your organization or repository Settings , click Copilot , then Code review , and turn on Dependency vulnerabilities , License compliance , or both. A repository's setting overrides its organization's default.\n\nTo get started, see Configuring dependency scans .\n\nThe post Copilot code review: Dependency vulnerability and license compliance scans appeared first on The GitHub Blog ."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-04T09:43:37+00:00",
+   "company": "GitHub"
+  },
+  {
+   "id": "auto-329cf3e5d618",
+   "tab": "ai",
+   "date": "2026-12-03",
+   "publishedAt": "2026-12-03T20:05:47+00:00",
+   "type": "coding",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+   "originalTitle": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+   "en": {
+    "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+    "summary": "You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers.",
+    "details": "You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you can already connect, like Slack, Figma, and Sentry. To see the full list, open Customize in the Copilot app or browse the Copilot customization page .\n\nNew services you can connect\n\n- Algolia : Search and analyze your indices.\n\n- Attio : Work with CRM records, tasks, and notes.\n\n- Azure DevOps : Access work items, boards, repositories, and pipelines.\n\n- BrowserStack : Access your test information.\n\n- ClickHouse : Explore schemas and query your ClickHouse Cloud services.\n\n- Cypress : Inspect Cypress Cloud test results and failures.\n\n- Evernote : Read and search your notes.\n\n- Fathom : Access your meeting data.\n\n- Fireflies : Access your meeting transcripts and insights.\n\n- Granola : Search and explore your meeting notes.\n\n- Klaviyo : Work with your campaigns and customer segments.\n\n- Plaid : Explore Plaid Dashboard diagnostics and analytics.\n\n- PlanetScale : Work with your databases and Insights.\n\n- Sanity : Query and manage content in your projects.\n\n- Semgrep : Scan your code for security issues.\n\n- Todoist : Read and manage tasks and projects.\n\n- Trello : Read and manage boards and cards.\n\nFor example, you can ask Copilot to implement an Azure DevOps work item, or have it find out why a test failed in Cypress Cloud and fix the code in the same session. …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-04T09:43:37+00:00",
+   "company": "GitHub"
+  },
   {
    "id": "auto-35cb701956ba",
    "tab": "ai",
@@ -13,9 +209,9 @@
    "url": "https://news.ycombinator.com/item?id=50742477",
    "originalTitle": "Anatomy of an AI Kill Chain",
    "en": {
-    "title": "Anatomy of an AI Kill Chain",
-    "summary": "Community discussion on Hacker News (478 points, 339 comments).",
-    "details": "Community discussion on Hacker News (478 points, 339 comments)."
+    "title": "A fictional, and simplified, account of an AI-enabled attack",
+    "summary": "Community discussion on Hacker News (539 points, 429 comments).",
+    "details": "Community discussion on Hacker News (539 points, 429 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-03T18:16:03+00:00"
@@ -72,7 +268,7 @@
    "en": {
     "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
     "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight …",
-    "details": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C.\n\nKelleher, senior director and global head of business development for life sciences at NVIDIA, opened by sharing why championing intelligence in healthcare is a cause close to home.\n\n“At the end of the day, like all of us in this room, I am a patient,” Kelleher said, sharing that he lost his mother to breast cancer. “The most important application of all is healthcare and life sciences. It’s personal for every single one of us.”\n\nRead All NVIDIA GTC Washington, D.C., News\n\nMaking an impact in the high-stakes healthcare environment requires more than general-purpose agents, Kelleher explained: The industry needs super agents, built for specialized, domain-specific tasks like designing hypotheses and running virtual experiments using molecular simulations.\n\nAmong the specialized, NVIDIA-accelerated tools available for healthcare and life sciences are:\n\n- Parabricks , a genomics analysis toolkit that provides GPU-accelerated versions of trusted, open source tools.\n\n- cuPotential , a library that accelerates molecular dynamics computations by up to 4x.\n\n- MONAI , a collection of medical imaging libraries with more than 13 million downloads. …"
+    "details": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C.\n\nKelleher, global director of healthcare and life sciences at NVIDIA, opened by sharing why championing intelligence in healthcare is a cause close to home.\n\n“At the end of the day, like all of us in this room, I am a patient,” Kelleher said, sharing that he lost his mother to breast cancer. “The most important application of all is healthcare and life sciences. It’s personal for every single one of us.”\n\nRead All NVIDIA GTC Washington, D.C., News\n\nMaking an impact in the high-stakes healthcare environment requires more than general-purpose agents, Kelleher explained: The industry needs super agents, built for specialized, domain-specific tasks like designing hypotheses and running virtual experiments using molecular simulations.\n\nAmong the specialized, NVIDIA-accelerated tools available for healthcare and life sciences are:\n\n- Parabricks , a genomics analysis toolkit that provides GPU-accelerated versions of trusted, open source tools.\n\n- cuPotential , a library that accelerates molecular dynamics computations by up to 4x.\n\n- MONAI , a collection of medical imaging libraries with more than 13 million downloads. …"
    },
    "translated": false,
    "fetchedAt": "2026-12-03T18:16:02+00:00",
@@ -191,8 +387,8 @@
    "originalTitle": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
    "en": {
     "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-    "summary": "Community discussion on Hacker News (969 points, 216 comments).",
-    "details": "Community discussion on Hacker News (969 points, 216 comments)."
+    "summary": "Community discussion on Hacker News (988 points, 231 comments).",
+    "details": "Community discussion on Hacker News (988 points, 231 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-03T18:16:03+00:00"
@@ -428,8 +624,8 @@
    "originalTitle": "Objections to \"AI\"",
    "en": {
     "title": "Objections to \"AI\"",
-    "summary": "Community discussion on Hacker News (489 points, 707 comments).",
-    "details": "Community discussion on Hacker News (489 points, 707 comments)."
+    "summary": "Community discussion on Hacker News (494 points, 719 comments).",
+    "details": "Community discussion on Hacker News (494 points, 719 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-02T16:15:33+00:00"
@@ -4978,66 +5174,6 @@
    "company": "Microsoft"
   },
   {
-   "id": "auto-041180e2b1f9",
-   "tab": "ai",
-   "date": "2026-11-12",
-   "publishedAt": "2026-11-12T16:00:02+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "Official Microsoft Blog",
-   "url": "https://blogs.microsoft.com/blog/2026/11/12/scaling-ai-value-without-losing-control-lessons-from-frontier-firms/",
-   "originalTitle": "Scaling AI value without losing control: Lessons from Frontier Firms",
-   "en": {
-    "title": "Scaling AI value without losing control: Lessons from Frontier Firms",
-    "summary": "Results are widespread. Value at scale is not, and that gap is what this year’s research from IDC , commissioned by Microsoft, set out to explain.",
-    "details": "Results are widespread. Value at scale is not, and that gap is what this year’s research from IDC , commissioned by Microsoft, set out to explain.\n\nIn our fourth year commissioning IDC, more than 5,200 senior IT and business leaders across 28 industries shared what it takes to maximize value as AI scales. The clearest lessons come from Frontier Firms, the group last year’s research introduced: the top 10% of organizations on IDC’s AI maturity scale.\n\nWhat the research found\n\n- Frontier Firms lead on return. They report an average 4x return on AI versus 2.7x for slow adopters (the bottom 30% on IDC’s scale), and 39% see returns of 5x or more versus 4% of slow adopters.\n\n- Measurement is the next test . Only 61% of organizations are highly confident they can measure AI’s business value and ROI, versus 93% of Frontier Firms.\n\n- Governance is in place, but confidence lags. 65% of organizations have an established process to govern agents, yet only 60% have high confidence in addressing AI security and governance risks.\n\n- Workforce readiness is uneven. 67% say their workforce reports high trust in AI, yet only 20% have a comprehensive, organization-wide skilling strategy.\n\n“Organizations that scale AI value aren’t simply spending more. They manage AI investments, models, agents, governance and skills as one discipline, and that is what turns early results into value they can repeat across the business,” says Kathy Lange, Research Director, AI, Data and Automation Software, IDC. …"
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-12T16:19:26+00:00",
-   "company": "Microsoft"
-  },
-  {
-   "id": "auto-851bd8cda7a9",
-   "tab": "ai",
-   "date": "2026-11-12",
-   "publishedAt": "2026-11-12T00:00:00+00:00",
-   "type": "media",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "Hugging Face Blog",
-   "url": "https://huggingface.co/blog/3d-lora-finetuning",
-   "originalTitle": "The Definitive Fine-Tuning Guide for 3D Generation Models",
-   "en": {
-    "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
-    "summary": "The Definitive Fine-Tuning Guide for 3D Generation Models",
-    "details": ""
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-12T16:19:26+00:00",
-   "company": "Hugging Face"
-  },
-  {
-   "id": "auto-5b135daab0e1",
-   "tab": "ai",
-   "date": "2026-11-12",
-   "publishedAt": "2026-11-12T00:00:00+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "OpenAI News",
-   "url": "https://openai.com/index/children-first-declaration",
-   "originalTitle": "Supporting research on AI and children’s safety",
-   "en": {
-    "title": "Supporting research on AI and children’s safety",
-    "summary": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.",
-    "details": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-12T16:19:26+00:00",
-   "company": "OpenAI"
-  },
-  {
    "id": "auto-4c4ad46fcefe",
    "tab": "once-human",
    "date": "2026-11-12",
@@ -5076,44 +5212,6 @@
    "fetchedAt": "2026-11-15T19:55:02+00:00"
   },
   {
-   "id": "auto-21262dd5598a",
-   "tab": "ai",
-   "date": "2026-11-11",
-   "publishedAt": "2026-11-11T18:32:42+00:00",
-   "type": "coding",
-   "importance": 1,
-   "sourceType": "community",
-   "sourceName": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50456791",
-   "originalTitle": "Gemini Decisions API",
-   "en": {
-    "title": "Gemini Decisions API",
-    "summary": "Community discussion on Hacker News (565 points, 160 comments).",
-    "details": "Community discussion on Hacker News (565 points, 160 comments)."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-12T07:41:47+00:00"
-  },
-  {
-   "id": "auto-df29be81f28a",
-   "tab": "ai",
-   "date": "2026-11-11",
-   "publishedAt": "2026-11-11T21:24:35+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "community",
-   "sourceName": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50458900",
-   "originalTitle": "United Airlines bans AI agents from booking flights on behalf of travelers",
-   "en": {
-    "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
-    "summary": "Community discussion on Hacker News (676 points, 698 comments).",
-    "details": "Community discussion on Hacker News (676 points, 698 comments)."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-12T00:36:27+00:00"
-  },
-  {
    "id": "auto-438e7dc7c3d4",
    "tab": "once-human",
    "date": "2026-11-11",
@@ -5131,85 +5229,6 @@
    },
    "translated": false,
    "fetchedAt": "2026-11-12T00:36:27+00:00"
-  },
-  {
-   "id": "auto-4b7190847ad2",
-   "tab": "ai",
-   "date": "2026-11-11",
-   "publishedAt": "2026-11-11T18:00:00+00:00",
-   "type": "coding",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "Google Blog — AI",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-   "originalTitle": "Gemini Decisions API: Fast, calibrated multimodal decisions",
-   "en": {
-    "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
-    "summary": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions.",
-    "details": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-12T00:36:26+00:00",
-   "company": "Google"
-  },
-  {
-   "id": "auto-75feeaa22656",
-   "tab": "ai",
-   "date": "2026-11-11",
-   "publishedAt": "2026-11-11T12:05:22+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "community",
-   "sourceName": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50452455",
-   "originalTitle": "Google SWE points 48 AI agents at NASA Lidar, finds unmapped Maya pyramid in 72h",
-   "en": {
-    "title": "My AI agents found an unmapped Maya site?",
-    "summary": "Community discussion on Hacker News (1032 points, 391 comments).",
-    "details": "Community discussion on Hacker News (1032 points, 391 comments)."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-11T18:08:23+00:00"
-  },
-  {
-   "id": "auto-273edab55eed",
-   "tab": "ai",
-   "date": "2026-11-11",
-   "publishedAt": "2026-11-11T16:00:00+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "Google Blog — AI",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/",
-   "originalTitle": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.",
-   "en": {
-    "title": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.",
-    "summary": "Tabletop is a new Google Labs experiment for group collaboration. Build interactive itineraries, polls, and brackets with your team. Join the waitlist.",
-    "details": "Tabletop is a new Google Labs experiment for group collaboration. Build interactive itineraries, polls, and brackets with your team. Join the waitlist."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-11T18:08:22+00:00",
-   "company": "Google"
-  },
-  {
-   "id": "auto-25575f358142",
-   "tab": "ai",
-   "date": "2026-11-11",
-   "publishedAt": "2026-11-11T15:00:15+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "Google DeepMind Blog",
-   "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-   "originalTitle": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-   "en": {
-    "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-    "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
-    "details": "Predicting how DNA sequences and their variations impact specific human cell types and disease."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-11T18:08:22+00:00",
-   "company": "Google"
   },
   {
    "id": "auto-c24568a8fa34",
