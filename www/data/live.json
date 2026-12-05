@@ -1,6 +1,46 @@
 {
- "updatedAt": "2026-12-04T18:25:15+00:00",
+ "updatedAt": "2026-12-05T01:09:46+00:00",
  "items": [
+  {
+   "id": "auto-296484c195e7",
+   "tab": "ai",
+   "date": "2026-12-04",
+   "publishedAt": "2026-12-04T22:38:42+00:00",
+   "type": "coding",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+   "originalTitle": "Copilot usage metrics API adds user pull request activity",
+   "en": {
+    "title": "Copilot usage metrics API adds user pull request activity",
+    "summary": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations.",
+    "details": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how many pull requests that user created, reviewed, and merged, and how much of that work involved Copilot cloud agent and Copilot code review.\n\nWhat's new\n\n- total_created : Pull requests the user created on the day. Pull requests created by Copilot cloud agent count for the user who started the agent.\n\n- total_created_by_copilot : The subset of total_created that Copilot cloud agent created for the user.\n\n- total_reviewed : Pull requests the user reviewed on the day, not counting their own.\n\n- total_reviewed_by_copilot : The user's pull requests that were reviewed by Copilot code review on the day.\n\n- total_merged : The user's pull requests merged on the day.\n\n- total_merged_created_by_copilot : The subset of total_merged that Copilot cloud agent created.\n\n- total_merged_reviewed_by_copilot : The subset of total_merged that was reviewed by Copilot code review.\n\nWhy this matters\n\nPull request metrics were only available in aggregate enterprise, organization, and repository reports. Per-user counts let you compare pull request throughput and Copilot-assisted work across users and teams without combining data from separate API calls.\n\nImportant notes …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-05T01:09:41+00:00",
+   "company": "GitHub"
+  },
+  {
+   "id": "auto-767405ad177a",
+   "tab": "ai",
+   "date": "2026-12-04",
+   "publishedAt": "2026-12-04T20:53:47+00:00",
+   "type": "coding",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+   "originalTitle": "GitHub Copilot in VS Code, November 2026 releases",
+   "en": {
+    "title": "GitHub Copilot in VS Code, November 2026 releases",
+    "summary": "This changelog highlights key updates from VS Code v1.145 , v1.146 , v1.147 , and v1.148 , shipped throughout November 2026.",
+    "details": "This changelog highlights key updates from VS Code v1.145 , v1.146 , v1.147 , and v1.148 , shipped throughout November 2026.\n\nThese releases expand how agents work with browsers and remote environments, while Inbox mode and chat windows make it easier to manage parallel tasks. Improvements to sandbox permissions and shell authentication help keep agent work moving while maintaining control over access and execution.\n\nLet agents use your browser and preview remote HTML\n\nThe integrated browser in VS Code makes it possible to preview and test applications without leaving the development environment. It now supports HTML files from remote workspaces, while Browser Use lets agents interact with external browsers.\n\nBrowser Use, now in preview, lets Copilot interact directly with the default Chrome or Edge browser, including existing signed-in sessions. For example, ask an agent to check an application's navigation or capture a screenshot.\n\nTo get started, install the GitHub Copilot browser extension , make sure Node.js 22 or later is on PATH , enable chat.agentHost.browserUse.enabled , and restart VS Code. In a local Copilot harness session, enter /plugin enable browser-use . Approve site access when prompted and complete sign-in and sensitive steps manually.\n\nFor remote development, the integrated browser can now preview applications running on remote agent hosts and open HTML files from remote workspaces, including SSH, WSL, and Dev Containers, without copying files locally. …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-05T01:09:41+00:00",
+   "company": "GitHub"
+  },
   {
    "id": "auto-82fd474c1cc8",
    "tab": "ai",
@@ -112,8 +152,8 @@
    "originalTitle": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
    "en": {
     "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-    "summary": "Community discussion on Hacker News (325 points, 210 comments).",
-    "details": "Community discussion on Hacker News (325 points, 210 comments)."
+    "summary": "Community discussion on Hacker News (748 points, 529 comments).",
+    "details": "Community discussion on Hacker News (748 points, 529 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-04T18:25:10+00:00"
@@ -131,8 +171,8 @@
    "originalTitle": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
    "en": {
     "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-    "summary": "Community discussion on Hacker News (429 points, 222 comments).",
-    "details": "Community discussion on Hacker News (429 points, 222 comments)."
+    "summary": "Community discussion on Hacker News (565 points, 319 comments).",
+    "details": "Community discussion on Hacker News (565 points, 319 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-04T18:25:10+00:00"
@@ -150,8 +190,8 @@
    "originalTitle": "Intellectual Debt After Generative AI",
    "en": {
     "title": "Intellectual Debt After Generative AI",
-    "summary": "Community discussion on Hacker News (344 points, 279 comments).",
-    "details": "Community discussion on Hacker News (344 points, 279 comments)."
+    "summary": "Community discussion on Hacker News (466 points, 343 comments).",
+    "details": "Community discussion on Hacker News (466 points, 343 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-04T18:25:10+00:00"
@@ -169,8 +209,8 @@
    "originalTitle": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
    "en": {
     "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-    "summary": "Community discussion on Hacker News (340 points, 313 comments).",
-    "details": "Community discussion on Hacker News (340 points, 313 comments)."
+    "summary": "Community discussion on Hacker News (356 points, 321 comments).",
+    "details": "Community discussion on Hacker News (356 points, 321 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-04T18:25:10+00:00"
@@ -208,8 +248,8 @@
    "originalTitle": "Qwen4-35B-A3B",
    "en": {
     "title": "Qwen4-35B-A3B",
-    "summary": "Community discussion on Hacker News (922 points, 222 comments).",
-    "details": "Community discussion on Hacker News (922 points, 222 comments)."
+    "summary": "Community discussion on Hacker News (967 points, 238 comments).",
+    "details": "Community discussion on Hacker News (967 points, 238 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-04T09:43:37+00:00"
@@ -227,8 +267,8 @@
    "originalTitle": "I quit big tech to build with AI",
    "en": {
     "title": "I quit big tech to build with AI",
-    "summary": "Community discussion on Hacker News (803 points, 422 comments).",
-    "details": "Community discussion on Hacker News (803 points, 422 comments)."
+    "summary": "Community discussion on Hacker News (836 points, 459 comments).",
+    "details": "Community discussion on Hacker News (836 points, 459 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-04T09:43:37+00:00"
@@ -5001,25 +5041,6 @@
    "company": "Hugging Face"
   },
   {
-   "id": "auto-4de8658a9149",
-   "tab": "ai",
-   "date": "2026-11-13",
-   "publishedAt": "2026-11-13T10:18:13+00:00",
-   "type": "coding",
-   "importance": 1,
-   "sourceType": "community",
-   "sourceName": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50481187",
-   "originalTitle": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
-   "en": {
-    "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
-    "summary": "Community discussion on Hacker News (493 points, 389 comments).",
-    "details": "Community discussion on Hacker News (493 points, 389 comments)."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-13T17:40:00+00:00"
-  },
-  {
    "id": "auto-dcace20b4800",
    "tab": "once-human",
    "date": "2026-11-13",
@@ -5151,26 +5172,6 @@
    },
    "translated": false,
    "fetchedAt": "2026-11-13T17:39:59+00:00"
-  },
-  {
-   "id": "auto-b75d22b73a0d",
-   "tab": "ai",
-   "date": "2026-11-13",
-   "publishedAt": "2026-11-13T15:00:00+00:00",
-   "type": "coding",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "OpenAI News",
-   "url": "https://openai.com/index/introducing-chatgpt-wallet",
-   "originalTitle": "Introducing ChatGPT Wallet",
-   "en": {
-    "title": "Introducing ChatGPT Wallet",
-    "summary": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.",
-    "details": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-13T17:39:59+00:00",
-   "company": "OpenAI"
   },
   {
    "id": "auto-5e6b94cb80ce",
