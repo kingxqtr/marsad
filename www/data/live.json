@@ -1,6 +1,25 @@
 {
- "updatedAt": "2026-12-06T13:42:13+00:00",
+ "updatedAt": "2026-12-06T21:31:14+00:00",
  "items": [
+  {
+   "id": "auto-83ba3694d870",
+   "tab": "ai",
+   "date": "2026-12-06",
+   "publishedAt": "2026-12-06T16:04:41+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "community",
+   "sourceName": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50784883",
+   "originalTitle": "Making open-source models reliable research assistants for mathematicians",
+   "en": {
+    "title": "Making open-source models reliable research assistants for mathematicians",
+    "summary": "Community discussion on Hacker News (642 points, 248 comments).",
+    "details": "Community discussion on Hacker News (642 points, 248 comments)."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-06T21:31:09+00:00"
+  },
   {
    "id": "auto-1adbe2c283a8",
    "tab": "ai",
@@ -14,8 +33,8 @@
    "originalTitle": "Mistral Vibe: The coding agent for chonky codebases",
    "en": {
     "title": "Mistral Vibe: The coding agent for chonky codebases",
-    "summary": "Community discussion on Hacker News (440 points, 152 comments).",
-    "details": "Community discussion on Hacker News (440 points, 152 comments)."
+    "summary": "Community discussion on Hacker News (476 points, 161 comments).",
+    "details": "Community discussion on Hacker News (476 points, 161 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-05T23:44:01+00:00"
@@ -171,8 +190,8 @@
    "originalTitle": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
    "en": {
     "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-    "summary": "Community discussion on Hacker News (987 points, 674 comments).",
-    "details": "Community discussion on Hacker News (987 points, 674 comments)."
+    "summary": "Community discussion on Hacker News (993 points, 676 comments).",
+    "details": "Community discussion on Hacker News (993 points, 676 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-04T18:25:10+00:00"
@@ -190,8 +209,8 @@
    "originalTitle": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
    "en": {
     "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-    "summary": "Community discussion on Hacker News (616 points, 350 comments).",
-    "details": "Community discussion on Hacker News (616 points, 350 comments)."
+    "summary": "Community discussion on Hacker News (620 points, 355 comments).",
+    "details": "Community discussion on Hacker News (620 points, 355 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-04T18:25:10+00:00"
@@ -209,8 +228,8 @@
    "originalTitle": "Intellectual Debt After Generative AI",
    "en": {
     "title": "Intellectual Debt After Generative AI",
-    "summary": "Community discussion on Hacker News (705 points, 480 comments).",
-    "details": "Community discussion on Hacker News (705 points, 480 comments)."
+    "summary": "Community discussion on Hacker News (714 points, 481 comments).",
+    "details": "Community discussion on Hacker News (714 points, 481 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-04T18:25:10+00:00"
@@ -228,8 +247,8 @@
    "originalTitle": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
    "en": {
     "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-    "summary": "Community discussion on Hacker News (371 points, 347 comments).",
-    "details": "Community discussion on Hacker News (371 points, 347 comments)."
+    "summary": "Community discussion on Hacker News (372 points, 347 comments).",
+    "details": "Community discussion on Hacker News (372 points, 347 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-04T18:25:10+00:00"
@@ -5018,26 +5037,6 @@
    "translated": false,
    "fetchedAt": "2026-11-13T17:40:00+00:00",
    "company": "NVIDIA"
-  },
-  {
-   "id": "auto-89f29999c796",
-   "tab": "ai",
-   "date": "2026-11-13",
-   "publishedAt": "2026-11-13T17:02:35+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "Hugging Face Blog",
-   "url": "https://huggingface.co/blog/allenai/xybench",
-   "originalTitle": "XYBench: Helping with the problem behind the question",
-   "en": {
-    "title": "XYBench: Helping with the problem behind the question",
-    "summary": "XYBench: Helping with the problem behind the question",
-    "details": ""
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-13T17:40:00+00:00",
-   "company": "Hugging Face"
   },
   {
    "id": "auto-dcace20b4800",
