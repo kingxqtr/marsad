@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-06T21:31:14+00:00",
+ "updatedAt": "2026-12-07T02:51:28+00:00",
  "items": [
+  {
+   "id": "auto-8cce0623c9cf",
+   "tab": "ai",
+   "date": "2026-12-07",
+   "publishedAt": "2026-12-07T00:00:00+00:00",
+   "type": "coding",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Cursor Changelog",
+   "url": "https://cursor.com/changelog/multiplayer-slack",
+   "originalTitle": "Multiplayer Agents Everywhere you Work",
+   "en": {
+    "title": "Multiplayer Agents Everywhere you Work",
+    "summary": "Cloud Agents are now built for multiplayer teamwork and steering by default. Mention `@Build` in any channel, thread, epic, or PR, and teammates can jump in, add context, or steer the agent as it works.",
+    "details": "Cloud Agents are now built for multiplayer teamwork and steering by default. Mention `@Build` in any channel, thread, epic, or PR, and teammates can jump in, add context, or steer the agent as it works.\n\nAcross shared surfaces like Slack, Microsoft Teams, Linear, GitHub, and Jira, agents run under team-owned service accounts and use each user's auth, attribution, and billing for the work. Personal credentials and resources are not exposed, allowing safe multiplayer steering by default.\n\nFaster, cleaner collaboration\n\nWorking with Grok Build in Slack and other shared surfaces is now purpose-built for multiplayer collaboration.\n\n- **Multiplayer steering:** Teammates can add context or steer a running agent in the thread instead of interrupting it.\n\n- **Instant replies and live progress:** `@Build` confirms what it's working on right away and posts live status updates as it goes.\n\n- **Concise replies and better channel etiquette:** Responses are shorter and easier to parse. Agents only wake on relevant messages.\n\n- **In-thread permissions:** When an agent needs clarification or permission, it asks the right person in the thread for auth or guidance while notifying the channel what it's waiting on. Agents resume when they get an appropriate answer or permissions.\n\nRunning as team-owned service accounts …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-07T02:51:23+00:00",
+   "company": "Anysphere",
+   "tool": "Cursor"
+  },
   {
    "id": "auto-83ba3694d870",
    "tab": "ai",
@@ -14,8 +35,8 @@
    "originalTitle": "Making open-source models reliable research assistants for mathematicians",
    "en": {
     "title": "Making open-source models reliable research assistants for mathematicians",
-    "summary": "Community discussion on Hacker News (642 points, 248 comments).",
-    "details": "Community discussion on Hacker News (642 points, 248 comments)."
+    "summary": "Community discussion on Hacker News (802 points, 295 comments).",
+    "details": "Community discussion on Hacker News (802 points, 295 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-06T21:31:09+00:00"
@@ -33,8 +54,8 @@
    "originalTitle": "Mistral Vibe: The coding agent for chonky codebases",
    "en": {
     "title": "Mistral Vibe: The coding agent for chonky codebases",
-    "summary": "Community discussion on Hacker News (476 points, 161 comments).",
-    "details": "Community discussion on Hacker News (476 points, 161 comments)."
+    "summary": "Community discussion on Hacker News (482 points, 161 comments).",
+    "details": "Community discussion on Hacker News (482 points, 161 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-05T23:44:01+00:00"
@@ -190,8 +211,8 @@
    "originalTitle": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
    "en": {
     "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-    "summary": "Community discussion on Hacker News (993 points, 676 comments).",
-    "details": "Community discussion on Hacker News (993 points, 676 comments)."
+    "summary": "Community discussion on Hacker News (996 points, 677 comments).",
+    "details": "Community discussion on Hacker News (996 points, 677 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-04T18:25:10+00:00"
@@ -209,8 +230,8 @@
    "originalTitle": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
    "en": {
     "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-    "summary": "Community discussion on Hacker News (620 points, 355 comments).",
-    "details": "Community discussion on Hacker News (620 points, 355 comments)."
+    "summary": "Community discussion on Hacker News (620 points, 356 comments).",
+    "details": "Community discussion on Hacker News (620 points, 356 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-04T18:25:10+00:00"
@@ -228,8 +249,8 @@
    "originalTitle": "Intellectual Debt After Generative AI",
    "en": {
     "title": "Intellectual Debt After Generative AI",
-    "summary": "Community discussion on Hacker News (714 points, 481 comments).",
-    "details": "Community discussion on Hacker News (714 points, 481 comments)."
+    "summary": "Community discussion on Hacker News (717 points, 485 comments).",
+    "details": "Community discussion on Hacker News (717 points, 485 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-04T18:25:10+00:00"
@@ -5017,26 +5038,6 @@
    },
    "translated": false,
    "fetchedAt": "2026-11-13T17:40:00+00:00"
-  },
-  {
-   "id": "auto-88726910c980",
-   "tab": "ai",
-   "date": "2026-11-13",
-   "publishedAt": "2026-11-13T13:00:42+00:00",
-   "type": "hardware",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "NVIDIA Blog",
-   "url": "https://blogs.nvidia.com/blog/how-ai-is-helping-care-teams/",
-   "originalTitle": "How AI Is Helping Care Teams Get Patients the Right Care, Sooner",
-   "en": {
-    "title": "How AI Is Helping Care Teams Get Patients the Right Care, Sooner",
-    "summary": "From pediatric research to smart hospitals, AI is helping care teams spend less time on routine tasks and more time with patients.",
-    "details": "From pediatric research to smart hospitals, AI is helping care teams spend less time on routine tasks and more time with patients.\n\nHealth systems and startups are putting it to work across healthcare, from matching patients to clinical trials to supporting radiologists, hospital teams and patients at home. Clinicians stay at the center, reviewing AI outputs and guiding decisions, while NVIDIA technologies provide the compute behind the applications.\n\nRead on to learn how healthcare teams are using AI to improve and speed patient care.\n\nFriday, Nov. 13, 5:00 a.m. PT\n\nDyania Health Uses AI to Turn Decades of Patient Records Into Better Care\n\nHospitals hold decades of patient history, most of it written in free text, as physicians’ notes, operative reports, imaging and pathology reads and discharge summaries. To understand one patient’s full story, a clinician would need to read through years of charts .\n\nDyania Health , a New Jersey-based clinical AI company, built Synapsis AI to do just that. Synapsis AI is a clinical reasoning engine: It works across every note, report and lab result in a patient’s record, connecting findings that may be years apart to answer clinical questions the way a specialist reviewing the chart would.\n\nThe output is a set of clinical signals, each traceable to its source in the record, that tells care teams which patients need attention and why. Clinicians review the evidence and make every decision.\n\nKeeping Patient Data Inside the Hospital Walls …"
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-13T17:40:00+00:00",
-   "company": "NVIDIA"
   },
   {
    "id": "auto-dcace20b4800",
