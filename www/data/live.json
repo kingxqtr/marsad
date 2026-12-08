@@ -1,6 +1,143 @@
 {
- "updatedAt": "2026-12-08T02:32:01+00:00",
+ "updatedAt": "2026-12-08T13:39:20+00:00",
  "items": [
+  {
+   "id": "auto-dd3e7424ae26",
+   "tab": "ai",
+   "date": "2026-12-08",
+   "publishedAt": "2026-12-08T12:00:02+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Official Microsoft Blog",
+   "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+   "originalTitle": "AI safety can’t wait We need bold action now to protect the public",
+   "en": {
+    "title": "AI safety can’t wait We need bold action now to protect the public",
+    "summary": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human …",
+    "details": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to keep the public safe.\n\nAI’s promise is enormous. From healthcare to education, to science and citizen services, AI capabilities are progressing more quickly than most people predicted. It’s understandable that everyone is focused on winning an AI race. This is true for both companies and countries. But there are risks as well. This race has no clear finish line and is being run without rules. It may be tempting to downplay the risks, but as unintended consequences multiply exponentially, leaders in Silicon Valley and world capitals will soon be outrun by an intelligence no one fully understands.\n\nThe time has come to wake up and recognize the obvious: we urgently need a bolder approach.\n\nAs part of the industry that is building AI, we share responsibility in changing course. That’s why today we’re publishing a white paper and convening leaders in Washington, D.C. Our aim is to support recent steps by the US Administration, encourage more international cooperation and ask Congress to pass comprehensive and ambitious AI safety legislation on a bipartisan basis in the first half of 2027. We propose five steps: …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-08T13:39:16+00:00",
+   "company": "Microsoft"
+  },
+  {
+   "id": "auto-383df296a234",
+   "tab": "ai",
+   "date": "2026-12-08",
+   "publishedAt": "2026-12-08T05:00:00+00:00",
+   "type": "business",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "OpenAI News",
+   "url": "https://openai.com/index/millennium-expands-openai-access",
+   "originalTitle": "Millennium expands access to OpenAI models and expertise",
+   "en": {
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+    "details": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-08T13:39:16+00:00",
+   "company": "OpenAI"
+  },
+  {
+   "id": "auto-9b1d71b2cb20",
+   "tab": "once-human",
+   "date": "2026-12-08",
+   "publishedAt": "2026-12-08T10:28:16+00:00",
+   "type": "update",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Once Human — Steam News",
+   "url": "https://store.steampowered.com/news/app/2139460/view/1851095567590731",
+   "originalTitle": "3.2.2 Bug Fixes (December 8)",
+   "en": {
+    "title": "3.2.2 Bug Fixes (December 8)",
+    "summary": "Dear Metas, If you encounter any issues while playing, please contact us using the following methods: PC: ESC Support & Feedback Submit Suggestion Mobile: Map left-side menu Headphones icon at bottom right Suggestions Submit Suggestion If …",
+    "details": "Dear Metas,\n\nIf you encounter any issues while playing, please contact us using the following methods:\n\nPC: ESC - Support & Feedback - Submit Suggestion\n\nMobile: Map left-side menu - Headphones icon at bottom right - Suggestions - Submit Suggestion\n\nIf you're offline, you can also report issues via our official email: oncehuman@global.netease.com. We'll investigate as soon as we receive your message.\n\nWe've been gathering community feedback and actively addressing your concerns.\n\nThe following are the ongoing/completed fixes:\n\nDecember 8\n\nThe following issues have been fixed:\n\n1. Fixed an issue on Custom Servers where setting the final circle's location in \\ caused the starting circle to appear in the wrong location.\n\n2. Fixed an issue where some tools and facilities (such as the Solar Drill and Rainwater Collection System) stopped working after the Vision became available during the event."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-08T13:39:16+00:00"
+  },
+  {
+   "id": "auto-0f5b27ca56df",
+   "tab": "ai",
+   "date": "2026-12-08",
+   "publishedAt": "2026-12-08T00:00:00+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/ssh-post-quantum",
+   "originalTitle": "Post-quantum SSH on the Hub",
+   "en": {
+    "title": "Post-quantum SSH on the Hub",
+    "summary": "Post-quantum SSH on the Hub",
+    "details": ""
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-08T13:39:16+00:00",
+   "company": "Hugging Face"
+  },
+  {
+   "id": "auto-b0fad9e538bc",
+   "tab": "ai",
+   "date": "2026-12-08",
+   "publishedAt": "2026-12-08T13:19:35+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Meta Newsroom",
+   "url": "https://about.fb.com/news/2026/12/aneet-padda-and-ahaan-panday-are-the-first-international-guests-on-instagrams-original-series-close-friends-only/",
+   "originalTitle": "Aneet Padda and Ahaan Panday are the first international guests on Instagram’s original series Close Friends Only",
+   "en": {
+    "title": "Aneet Padda and Ahaan Panday are the first international guests on Instagram’s original series Close Friends Only",
+    "summary": "Today Instagram dropped a new episode of its original series Close Friends Only with Indian actors Aneet Padda and Ahaan Panday .",
+    "details": "Today Instagram dropped a new episode of its original series Close Friends Only with Indian actors Aneet Padda and Ahaan Panday .\n\nClose Friends Only is Instagram’s original series, where your favorite duos and friend groups connect a little deeper, reveal a little more about themselves, and give you a glimpse into what — and who’s — inside their green circle of trust. Previous episodes have featured international artists and personalities like J Balvin & Ryan Castro, KATSEYE x Larray, Charli XCX x Kylie Jenner, and the cast of the series “The Summer I Turned Pretty.”\n\nIn the series’ first-ever episode featuring personalities from India, the actors had a laidback conversation over coffee about their pets, some of their favorite people and things, and what fuels their creativity. Timed for the holiday season, the episode gives fans a rare look at the actors’ friendship and off-screen dynamic.\n\nA Few Highlights From The Episode:\n\n- Who’s the Better Photographer? (1:07): Ahaan claims he’s the designated photographer between the two, saying, “I think everyone thinks it’s Aneet. But it’s me. It’s me by a mile.” He also recalls taking several pictures of Aneet while they were shooting Saiyaara .\n\n- The Stories Behind Their Pets (1:40): Aneet shares the story behind her cat’s name, saying, “ I named her Phoenix because she rose from the ashes. ” Ahaan adds about his dog Kibo and says, “ I got him from a foster home four years ago. He came with a broken leg. ” …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-08T13:39:16+00:00",
+   "company": "Meta"
+  },
+  {
+   "id": "auto-c70198cf0cbd",
+   "tab": "ai",
+   "date": "2026-12-07",
+   "publishedAt": "2026-12-07T15:39:06+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "community",
+   "sourceName": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50796504",
+   "originalTitle": "Ask HN: Is AI \"Skill\" Irrelevant?",
+   "en": {
+    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+    "summary": "Community discussion on Hacker News (409 points, 368 comments).",
+    "details": "Community discussion on Hacker News (409 points, 368 comments)."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-08T13:39:16+00:00"
+  },
+  {
+   "id": "auto-48a5d883de14",
+   "tab": "ai",
+   "date": "2026-12-07",
+   "publishedAt": "2026-12-07T07:08:03+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "community",
+   "sourceName": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50792109",
+   "originalTitle": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+   "en": {
+    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "summary": "Community discussion on Hacker News (254 points, 100 comments).",
+    "details": "Community discussion on Hacker News (254 points, 100 comments)."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-08T13:39:16+00:00"
+  },
   {
    "id": "auto-e1c51a6b7dd5",
    "tab": "ai",
@@ -173,8 +310,8 @@
    "originalTitle": "NSA weighing restrictions on AI-powered cryptography work",
    "en": {
     "title": "NSA weighing restrictions on AI-powered cryptography work",
-    "summary": "Community discussion on Hacker News (472 points, 494 comments).",
-    "details": "Community discussion on Hacker News (472 points, 494 comments)."
+    "summary": "Community discussion on Hacker News (475 points, 498 comments).",
+    "details": "Community discussion on Hacker News (475 points, 498 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-07T12:32:56+00:00"
@@ -192,8 +329,8 @@
    "originalTitle": "Making open-source models reliable research assistants for mathematicians",
    "en": {
     "title": "Making open-source models reliable research assistants for mathematicians",
-    "summary": "Community discussion on Hacker News (972 points, 340 comments).",
-    "details": "Community discussion on Hacker News (972 points, 340 comments)."
+    "summary": "Community discussion on Hacker News (976 points, 342 comments).",
+    "details": "Community discussion on Hacker News (976 points, 342 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-06T21:31:09+00:00"
@@ -211,8 +348,8 @@
    "originalTitle": "Mistral Vibe: The coding agent for chonky codebases",
    "en": {
     "title": "Mistral Vibe: The coding agent for chonky codebases",
-    "summary": "Community discussion on Hacker News (487 points, 167 comments).",
-    "details": "Community discussion on Hacker News (487 points, 167 comments)."
+    "summary": "Community discussion on Hacker News (487 points, 169 comments).",
+    "details": "Community discussion on Hacker News (487 points, 169 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-05T23:44:01+00:00"
@@ -4754,26 +4891,6 @@
    "company": "Apple"
   },
   {
-   "id": "auto-b769d3981376",
-   "tab": "ai",
-   "date": "2026-11-16",
-   "publishedAt": "2026-11-16T00:00:28+00:00",
-   "type": "coding",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "NVIDIA Blog",
-   "url": "https://blogs.nvidia.com/blog/ai-day-seoul-wrapup/",
-   "originalTitle": "AI Day Seoul Brings Together Korea’s Industry Leaders, Startups and Developer Communities",
-   "en": {
-    "title": "AI Day Seoul Brings Together Korea’s Industry Leaders, Startups and Developer Communities",
-    "summary": "Over two days at COEX, more than 2,000 attendees converged for AI Day Seoul, bringing together Korea’s industry leaders, startups and developer communities advancing physical AI and AI agents.",
-    "details": "Over two days at COEX, more than 2,000 attendees converged for AI Day Seoul, bringing together Korea’s industry leaders, startups and developer communities advancing physical AI and AI agents.\n\nAt the plenary sessions, Deepu Talla, vice president of robotics and edge AI at NVIDIA, said Korea is “punching above its weight,” with Doosan Robotics, Hyundai Motor Group, LG Electronics and SK Group — as well as startups like Real World and Luda Robotics — using NVIDIA platforms to bring general-purpose robotics into the real world.\n\nJonathan Cohen, vice president of applied research at NVIDIA, showed how enterprises can build agents they own and control. Breakout sessions featured speakers from Coupang Intelligent Cloud, Doosan Robotics, LG AI Research, LG Electronics, NAVER Cloud, SK Telecom and Upstage.\n\n“It was a genuinely enjoyable time to have candid conversations,” said Hyunho Yang, research engineer for omnimodal foundation models at SK Telecom. “Seeing the passion of fellow AI developers was a real source of inspiration for me.”\n\nCommunity leaders share how they build with open models and tools at AI Day Seoul. …"
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-16T03:13:43+00:00",
-   "company": "NVIDIA"
-  },
-  {
    "id": "auto-9fc2a93b0349",
    "tab": "once-human",
    "date": "2026-11-15",
@@ -4810,25 +4927,6 @@
    },
    "translated": false,
    "fetchedAt": "2026-11-16T03:13:52+00:00"
-  },
-  {
-   "id": "auto-141e223eb03f",
-   "tab": "ai",
-   "date": "2026-11-15",
-   "publishedAt": "2026-11-15T14:46:58+00:00",
-   "type": "coding",
-   "importance": 1,
-   "sourceType": "community",
-   "sourceName": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50507303",
-   "originalTitle": "All AI-generated code should be Open Source",
-   "en": {
-    "title": "All AI-generated code should be Open Source",
-    "summary": "Community discussion on Hacker News (1281 points, 670 comments).",
-    "details": "Community discussion on Hacker News (1281 points, 670 comments)."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-15T19:54:59+00:00"
   },
   {
    "id": "auto-d13311815154",
@@ -4888,25 +4986,6 @@
    "fetchedAt": "2026-11-15T19:54:59+00:00"
   },
   {
-   "id": "auto-5a21a1c2d8a9",
-   "tab": "ai",
-   "date": "2026-11-14",
-   "publishedAt": "2026-11-14T00:06:04+00:00",
-   "type": "model",
-   "importance": 1,
-   "sourceType": "community",
-   "sourceName": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50491980",
-   "originalTitle": "Unsloth Qwen3.8-27B Quantizations – Dynamic v3.1 Update",
-   "en": {
-    "title": "Unsloth Qwen3.8-27B Quantizations – Dynamic v3.1 Update",
-    "summary": "Community discussion on Hacker News (261 points, 86 comments).",
-    "details": "Community discussion on Hacker News (261 points, 86 comments)."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-15T14:29:08+00:00"
-  },
-  {
    "id": "auto-d48492f86d91",
    "tab": "once-human",
    "date": "2026-11-14",
@@ -4943,25 +5022,6 @@
    },
    "translated": false,
    "fetchedAt": "2026-11-14T16:09:04+00:00"
-  },
-  {
-   "id": "auto-cd7a725df94a",
-   "tab": "ai",
-   "date": "2026-11-14",
-   "publishedAt": "2026-11-14T02:52:59+00:00",
-   "type": "business",
-   "importance": 1,
-   "sourceType": "community",
-   "sourceName": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50493251",
-   "originalTitle": "Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs",
-   "en": {
-    "title": "Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs",
-    "summary": "Community discussion on Hacker News (1113 points, 650 comments).",
-    "details": "Community discussion on Hacker News (1113 points, 650 comments)."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-14T09:44:35+00:00"
   },
   {
    "id": "auto-61b8cb268f82",
@@ -5019,44 +5079,6 @@
    },
    "translated": false,
    "fetchedAt": "2026-11-15T19:55:02+00:00"
-  },
-  {
-   "id": "auto-54fabef2294d",
-   "tab": "ai",
-   "date": "2026-11-13",
-   "publishedAt": "2026-11-13T15:08:44+00:00",
-   "type": "media",
-   "importance": 1,
-   "sourceType": "community",
-   "sourceName": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50484658",
-   "originalTitle": "Jonathan Blow – If AI solved coding, why is my software still the same? [video]",
-   "en": {
-    "title": "Jonathan Blow – If AI solved coding, why is my software still the same? [video]",
-    "summary": "Community discussion on Hacker News (494 points, 747 comments).",
-    "details": "Community discussion on Hacker News (494 points, 747 comments)."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-14T09:44:35+00:00"
-  },
-  {
-   "id": "auto-69f8f849d550",
-   "tab": "ai",
-   "date": "2026-11-13",
-   "publishedAt": "2026-11-13T17:30:10+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "community",
-   "sourceName": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50486748",
-   "originalTitle": "AI unlocks Gödel's notebooks, said to contain hundreds of proved theorems",
-   "en": {
-    "title": "AI unlocks Gödel's notebooks, said to contain hundreds of proved theorems",
-    "summary": "Community discussion on Hacker News (444 points, 112 comments).",
-    "details": "Community discussion on Hacker News (444 points, 112 comments)."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-13T22:52:13+00:00"
   },
   {
    "id": "auto-6dfb1b59872a",
