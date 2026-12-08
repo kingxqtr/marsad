@@ -1,6 +1,125 @@
 {
- "updatedAt": "2026-12-07T12:33:00+00:00",
+ "updatedAt": "2026-12-08T02:32:01+00:00",
  "items": [
+  {
+   "id": "auto-e1c51a6b7dd5",
+   "tab": "ai",
+   "date": "2026-12-07",
+   "publishedAt": "2026-12-07T18:00:00+00:00",
+   "type": "business",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Google Blog — AI",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "originalTitle": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "en": {
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+    "details": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-08T02:31:56+00:00",
+   "company": "Google"
+  },
+  {
+   "id": "auto-3b42b3513dd2",
+   "tab": "ai",
+   "date": "2026-12-07",
+   "publishedAt": "2026-12-07T23:05:46+00:00",
+   "type": "hardware",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+   "originalTitle": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+   "en": {
+    "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+    "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt.",
+    "details": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible.\n\nBut all of that still requires what every prior step forward in the U.S. economy has needed — a skilled workforce.\n\nNVIDIA’s Vice President of Physical AI Simulation Rev Lebaredian led a discussion Wednesday, Dec. 2, at GTC Washington, D.C., about reindustrializing the U.S. with representatives from four of NVIDIA’s leading suppliers: Amkor, Corning, Micron Technology and Rockwell Automation. From all of their vantage points, the wave of investment bringing manufacturing capacity back to the U.S. is a huge opportunity for communities nationwide.\n\nRead All NVIDIA GTC Washington, D.C., News\n\n“Unlike the previous few decades, where the frontier of technology was mostly software, and mostly knowledge-based work, this one actually has a physical manifestation, which creates a great opportunity for us to build out manufacturing and these physical industries back in the United States,” Lebaredian said. “But not with the old techniques. We’re going to use the super intelligence that we’re manufacturing to reindustrialize and do it much better.” …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-08T02:31:56+00:00",
+   "company": "NVIDIA"
+  },
+  {
+   "id": "auto-013197624f0e",
+   "tab": "ai",
+   "date": "2026-12-07",
+   "publishedAt": "2026-12-07T22:09:17+00:00",
+   "type": "hardware",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+   "originalTitle": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+   "en": {
+    "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+    "summary": "Researchers are best equipped to solve the problems that have long stumped their fields.",
+    "details": "Researchers are best equipped to solve the problems that have long stumped their fields.\n\nAt NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta and Paris.\n\nNVIDIA is hosting events showcasing new models and tools for agents. The first live demonstration of NVIDIA Nemotron-Labs-Sigma reveals a new approach to text generation that unlocks speed for agents, while a workshop on NeMo User Sim features new ways to test them. And NVIDIA researchers won an award for best paper at NeurIPS for Nemotron-Cascade , a family of open reasoning models.\n\nIn physical AI , NVIDIA is presenting tools and datasets that tackle one of the field’s most stubborn problems: a shortage of real-world training data. At the same time, open models give researchers a foundation to advance navigation, manipulation and safety testing.\n\nResearchers will also present STRATA , an open model that lets scientists simulate the planet’s atmosphere with unprecedented energy efficiency.\n\nBeyond these highlights, NVIDIA researchers are presenting more than 150 papers, talks and workshops at the conference, featuring projects that span medical research, efficient reasoning, 3D vision and world models.\n\nFaster, Safer Agents …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-08T02:31:56+00:00",
+   "company": "NVIDIA"
+  },
+  {
+   "id": "auto-c297b423c1a8",
+   "tab": "star-citizen",
+   "date": "2026-12-07",
+   "publishedAt": "2026-12-07T23:31:56+00:00",
+   "type": "development",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "RSI Comm-Link",
+   "url": "https://robertsspaceindustries.com/comm-link/transmission/21481-This-Week-In-Star-Citizen",
+   "originalTitle": "This Week in Star Citizen - December 7, 2026",
+   "en": {
+    "title": "This Week in Star Citizen - December 7, 2026",
+    "summary": "Happy Monday, everyone! Let’s see what’s happening in and out of the ‘verse, This Week in Star Citizen.",
+    "details": "Happy Monday, everyone! Let’s see what’s happening in and out of the ‘verse, This Week in Star Citizen."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-08T02:31:56+00:00"
+  },
+  {
+   "id": "auto-d303a7da0158",
+   "tab": "ai",
+   "date": "2026-12-07",
+   "publishedAt": "2026-12-07T00:00:00+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/harness-adapters-for-all",
+   "originalTitle": "Harness Adapters for All, Now!",
+   "en": {
+    "title": "Harness Adapters for All, Now!",
+    "summary": "Harness Adapters for All, Now!",
+    "details": ""
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-08T02:31:56+00:00",
+   "company": "Hugging Face"
+  },
+  {
+   "id": "auto-1b135ac602aa",
+   "tab": "ai",
+   "date": "2026-12-07",
+   "publishedAt": "2026-12-07T14:00:55+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Meta Newsroom",
+   "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+   "originalTitle": "Meet Muse: Your Personal AI Agent, Now in the EU",
+   "en": {
+    "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+    "summary": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas markets to suit the people on your list – Muse can help you get it done.",
+    "details": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas markets to suit the people on your list – Muse can help you get it done. And from today, Meta’s personal AI agent is available in the EU.\n\nIt’s simple to use. Chat with Muse in the app or directly in WhatsApp, tell it what it needs to get done, check its output, and it takes action. Powered by Muse Spark – the first model from Meta Superintelligence Labs, built for real-world agentic work — Muse can turn your requests into plans, work through tasks across connected apps and websites, and keep working towards your goal.\n\nAnd with Muse, you’re in control. You choose what it can access, approve important actions before Muse carries them out , and can ask it to remember and or forget something. We built Muse to be private, safe, and secure by design. Every Muse gets its own virtual computer in the cloud, like a laptop that’s just for you. Your information and logins are kept there, not in Meta’s other services, and no one else’s Muse can access them.\n\nLet Muse Take Care of Your Tasks\n\nMuse works straight away, with no technical experience needed. Unlike other agents, Muse was built to work for billions of people worldwide, so there’s no learning curve. …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-08T02:31:56+00:00",
+   "company": "Meta"
+  },
   {
    "id": "auto-3926a9549a4b",
    "tab": "once-human",
@@ -33,8 +152,8 @@
    "originalTitle": "Multiplayer Agents Everywhere you Work",
    "en": {
     "title": "Multiplayer Agents Everywhere you Work",
-    "summary": "Cloud Agents are now built for multiplayer teamwork and steering by default. Mention `@Build` in any channel, thread, epic, or PR, and teammates can jump in, add context, or steer the agent as it works.",
-    "details": "Cloud Agents are now built for multiplayer teamwork and steering by default. Mention `@Build` in any channel, thread, epic, or PR, and teammates can jump in, add context, or steer the agent as it works.\n\nAcross shared surfaces like Slack, Microsoft Teams, Linear, GitHub, and Jira, agents run under team-owned service accounts and use each user's auth, attribution, and billing for the work. Personal credentials and resources are not exposed, allowing safe multiplayer steering by default.\n\nFaster, cleaner collaboration\n\nWorking with Grok Build in Slack and other shared surfaces is now purpose-built for multiplayer collaboration.\n\n- **Multiplayer steering:** Teammates can add context or steer a running agent in the thread instead of interrupting it.\n\n- **Instant replies and live progress:** `@Build` confirms what it's working on right away and posts live status updates as it goes.\n\n- **Concise replies and better channel etiquette:** Responses are shorter and easier to parse. Agents only wake on relevant messages.\n\n- **In-thread permissions:** When an agent needs clarification or permission, it asks the right person in the thread for auth or guidance while notifying the channel what it's waiting on. Agents resume when they get an appropriate answer or permissions.\n\nRunning as team-owned service accounts …"
+    "summary": "Cloud Agents are now built for multiplayer teamwork and steering by default.",
+    "details": "Cloud Agents are now built for multiplayer teamwork and steering by default. Mention `@Build` in any Slack or Microsoft Teams channel or thread, or `@cursor` on GitHub PRs, and teammates can jump in, add context, or steer the agent as it works.\n\nAcross shared surfaces like Slack, Microsoft Teams, Linear, GitHub, and Jira, agents run under team-owned service accounts and use each user's auth, attribution, and billing for the work. Personal credentials and resources are not exposed, allowing safe multiplayer steering by default.\n\nFaster, cleaner collaboration\n\nWorking with Grok Build in Slack and other shared surfaces is now purpose-built for multiplayer collaboration.\n\n- **Multiplayer steering:** Teammates can add context or steer a running agent in the thread instead of interrupting it.\n\n- **Instant replies and live progress:** `@Build` confirms what it's working on right away and posts live status updates as it goes.\n\n- **Concise replies and better channel etiquette:** Responses are shorter and easier to parse. Agents only wake on relevant messages.\n\n- **In-thread permissions:** When an agent needs clarification or permission, it asks the right person in the thread for auth or guidance while notifying the channel what it's waiting on. Agents resume when they get an appropriate answer or permissions.\n\nRunning as team-owned service accounts …"
    },
    "translated": false,
    "fetchedAt": "2026-12-07T02:51:23+00:00",
@@ -54,8 +173,8 @@
    "originalTitle": "NSA weighing restrictions on AI-powered cryptography work",
    "en": {
     "title": "NSA weighing restrictions on AI-powered cryptography work",
-    "summary": "Community discussion on Hacker News (363 points, 365 comments).",
-    "details": "Community discussion on Hacker News (363 points, 365 comments)."
+    "summary": "Community discussion on Hacker News (472 points, 494 comments).",
+    "details": "Community discussion on Hacker News (472 points, 494 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-07T12:32:56+00:00"
@@ -73,8 +192,8 @@
    "originalTitle": "Making open-source models reliable research assistants for mathematicians",
    "en": {
     "title": "Making open-source models reliable research assistants for mathematicians",
-    "summary": "Community discussion on Hacker News (936 points, 327 comments).",
-    "details": "Community discussion on Hacker News (936 points, 327 comments)."
+    "summary": "Community discussion on Hacker News (972 points, 340 comments).",
+    "details": "Community discussion on Hacker News (972 points, 340 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-06T21:31:09+00:00"
@@ -92,8 +211,8 @@
    "originalTitle": "Mistral Vibe: The coding agent for chonky codebases",
    "en": {
     "title": "Mistral Vibe: The coding agent for chonky codebases",
-    "summary": "Community discussion on Hacker News (486 points, 160 comments).",
-    "details": "Community discussion on Hacker News (486 points, 160 comments)."
+    "summary": "Community discussion on Hacker News (487 points, 167 comments).",
+    "details": "Community discussion on Hacker News (487 points, 167 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-05T23:44:01+00:00"
@@ -249,8 +368,8 @@
    "originalTitle": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
    "en": {
     "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-    "summary": "Community discussion on Hacker News (998 points, 678 comments).",
-    "details": "Community discussion on Hacker News (998 points, 678 comments)."
+    "summary": "Community discussion on Hacker News (1004 points, 680 comments).",
+    "details": "Community discussion on Hacker News (1004 points, 680 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-04T18:25:10+00:00"
@@ -268,8 +387,8 @@
    "originalTitle": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
    "en": {
     "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-    "summary": "Community discussion on Hacker News (622 points, 356 comments).",
-    "details": "Community discussion on Hacker News (622 points, 356 comments)."
+    "summary": "Community discussion on Hacker News (627 points, 356 comments).",
+    "details": "Community discussion on Hacker News (627 points, 356 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-04T18:25:10+00:00"
@@ -287,8 +406,8 @@
    "originalTitle": "Intellectual Debt After Generative AI",
    "en": {
     "title": "Intellectual Debt After Generative AI",
-    "summary": "Community discussion on Hacker News (724 points, 487 comments).",
-    "details": "Community discussion on Hacker News (724 points, 487 comments)."
+    "summary": "Community discussion on Hacker News (731 points, 491 comments).",
+    "details": "Community discussion on Hacker News (731 points, 491 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-04T18:25:10+00:00"
@@ -4938,105 +5057,6 @@
    },
    "translated": false,
    "fetchedAt": "2026-11-13T22:52:13+00:00"
-  },
-  {
-   "id": "auto-3712b94245bb",
-   "tab": "ai",
-   "date": "2026-11-13",
-   "publishedAt": "2026-11-13T11:13:46+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "community",
-   "sourceName": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50481870",
-   "originalTitle": "AI is destroying the trust between writers and readers",
-   "en": {
-    "title": "AI is destroying the trust between writers and readers",
-    "summary": "Community discussion on Hacker News (370 points, 234 comments).",
-    "details": "Community discussion on Hacker News (370 points, 234 comments)."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-13T22:52:13+00:00"
-  },
-  {
-   "id": "auto-e956ed049388",
-   "tab": "ai",
-   "date": "2026-11-13",
-   "publishedAt": "2026-11-13T18:00:39+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "Hugging Face Blog",
-   "url": "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place",
-   "originalTitle": "Build a Robot Pick-and-Place Simulation with SimReady Assets",
-   "en": {
-    "title": "Build a Robot Pick-and-Place Simulation with SimReady Assets",
-    "summary": "Build a Robot Pick-and-Place Simulation with SimReady Assets",
-    "details": ""
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-13T22:52:12+00:00",
-   "company": "Hugging Face"
-  },
-  {
-   "id": "auto-356ec275839b",
-   "tab": "ai",
-   "date": "2026-11-13",
-   "publishedAt": "2026-11-13T20:40:05+00:00",
-   "type": "coding",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "GitHub Changelog",
-   "url": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december",
-   "originalTitle": "Upcoming deprecation of selected GitHub Copilot models in December",
-   "en": {
-    "title": "Upcoming deprecation of selected GitHub Copilot models in December",
-    "summary": "We will deprecate the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions) on December 14, 2026: Model Deprecation date Suggested alternative Claude Fable …",
-    "details": "We will deprecate the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions) on December 14, 2026:\n\nModel\nDeprecation date\nSuggested alternative\n\nClaude Fable 5\n2026-12-14\nClaude Fable 5.2\n\nClaude Haiku 4.5*\n2026-12-14\nClaude Haiku 5.5\n\nGemini 3.8 Flash\n2026-12-14\nGemini 4 Hydrogen\n\nGemini 4 Argon\n2026-12-14\nGemini 4 Carbon\n\nGrok 4.6\n2026-12-14\nGrok 4.7\n\nKimi K3\n2026-12-14\nTo be announced\n\n*Claude Haiku 4.5 will remain available to individual GitHub Copilot subscribers on annual plans. The deprecation of Claude Haiku 4.5 does not apply to these customers.\n\nPlease update your workflows and integrations to use the supported models before this date. Under default model enablement, the suggested alternatives are automatically enabled for Copilot Enterprise and Copilot Business customers unless an administrator has turned off the global default or explicitly disabled the model. If you’ve turned off the global default, you can enable access to the alternative models through their model policies in Copilot settings.\n\nOnce enabled, users will see the model in the Copilot Chat model selector in supported GitHub Copilot experiences. No action is required to remove the models after they have been deprecated.\n\nGitHub Enterprise customers with questions or concerns are encouraged to contact their account team for assistance.\n\nShare your feedback …"
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-13T22:52:12+00:00",
-   "company": "GitHub"
-  },
-  {
-   "id": "auto-912d94762bdd",
-   "tab": "ai",
-   "date": "2026-11-13",
-   "publishedAt": "2026-11-13T18:27:13+00:00",
-   "type": "coding",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "GitHub Changelog",
-   "url": "https://github.blog/changelog/2026-11-13-github-enterprise-server-support-in-the-github-copilot-app",
-   "originalTitle": "GitHub Enterprise Server support in the GitHub Copilot app",
-   "en": {
-    "title": "GitHub Enterprise Server support in the GitHub Copilot app",
-    "summary": "You can now bring your work on GitHub Enterprise Server (GHES) into the GitHub Copilot app. Add your GHES account to work with remote repositories, issues, and pull requests.",
-    "details": "You can now bring your work on GitHub Enterprise Server (GHES) into the GitHub Copilot app. Add your GHES account to work with remote repositories, issues, and pull requests. This feature was previously an opt-in preview, and is now generally available.\n\nYou’ll need to sign in with a GitHub.com or GHE.com account first. Then, go to Settings > Accounts > Add account and choose GitHub Enterprise Server .\n\nAvailable in GitHub Copilot app 1.2.0 and later. Cloud sessions aren’t available for GHES. Learn more in our Copilot GHES documentation .\n\nThe post GitHub Enterprise Server support in the GitHub Copilot app appeared first on The GitHub Blog ."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-13T22:52:12+00:00",
-   "company": "GitHub"
-  },
-  {
-   "id": "auto-e1cd1aa77e0e",
-   "tab": "ai",
-   "date": "2026-11-13",
-   "publishedAt": "2026-11-13T18:23:48+00:00",
-   "type": "coding",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "GitHub Changelog",
-   "url": "https://github.blog/changelog/2026-11-13-gemini-4-hydrogen-in-github-copilot",
-   "originalTitle": "Gemini 4 Hydrogen in GitHub Copilot",
-   "en": {
-    "title": "Gemini 4 Hydrogen in GitHub Copilot",
-    "summary": "Gemini 4 Hydrogen, Google’s latest Flash model, is now generally available in GitHub Copilot. It is designed for fast, efficient agentic coding, tool use, and multistep workflows, with improved instruction following over Gemini 3.8 Flash.",
-    "details": "Gemini 4 Hydrogen, Google’s latest Flash model, is now generally available in GitHub Copilot. It is designed for fast, efficient agentic coding, tool use, and multistep workflows, with improved instruction following over Gemini 3.8 Flash.\n\nThis model is billed at provider list pricing under usage-based billing. See Models and pricing for GitHub Copilot for details.\n\nAvailability in GitHub Copilot\n\nGemini 4 Hydrogen is available to Copilot Pro, Pro+, Max, Business, and Enterprise users. You can select the model in the model picker in:\n\n- Visual Studio Code\n\n- Visual Studio\n\n- Copilot CLI\n\n- GitHub Copilot coding agent\n\n- GitHub Copilot app\n\n- github.com\n\n- GitHub Mobile on iOS and Android\n\n- JetBrains IDEs\n\n- Xcode\n\n- Eclipse\n\n- Copilot SDK\n\nRollout will be gradual. Check back soon if you don’t see it yet.\n\nEnabling access\n\nCopilot Enterprise and Copilot Business plan administrators can manage access to Gemini 4 Hydrogen through the model policy in Copilot settings. Under default model enablement, new models are automatically enabled unless an administrator has turned off the global default or explicitly disables this model.\n\nLearn more\n\nTo explore all models available in GitHub Copilot, see our documentation on models and get started with Copilot.\n\nShare your feedback\n\nJoin the GitHub Community to share your feedback.\n\nThe post Gemini 4 Hydrogen in GitHub Copilot appeared first on The GitHub Blog ."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-13T22:52:12+00:00",
-   "company": "GitHub"
   },
   {
    "id": "auto-6dfb1b59872a",
