@@ -1,6 +1,125 @@
 {
- "updatedAt": "2026-12-08T13:39:20+00:00",
+ "updatedAt": "2026-12-09T00:18:47+00:00",
  "items": [
+  {
+   "id": "auto-3dc521b05d2e",
+   "tab": "ai",
+   "date": "2026-12-08",
+   "publishedAt": "2026-12-08T14:20:38+00:00",
+   "type": "media",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Google DeepMind Blog",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "originalTitle": "Nano Banana 3 brings precise creative control to your images",
+   "en": {
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "summary": "Nano Banana 3 brings precise creative control to your images",
+    "details": ""
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-09T00:18:42+00:00",
+   "company": "Google"
+  },
+  {
+   "id": "auto-928d6ddf36cb",
+   "tab": "ai",
+   "date": "2026-12-08",
+   "publishedAt": "2026-12-08T16:12:03+00:00",
+   "type": "hardware",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+   "originalTitle": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+   "en": {
+    "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+    "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
+    "details": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.\n\nInside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following global internal availability, NVIDIA hosted a hybrid kickoff event that brought employees together to share workflows, best practices and live demos, driving thousands of sign-ups within four days.\n\nPerplexity’s agents run on NVIDIA GPUs in the cloud and, through Portable Computer, locally on NVIDIA DGX Spark, RTX Spark PCs and RTX GPUs, with NVIDIA Nemotron powering multi-model orchestration and the on-device agent.\n\nFor enterprises, each layer handles a distinct part of the job: generating answers, choosing where work runs and controlling what an agent can access.\n\nRunning Agents in the Cloud and on Device\n\nOrchestrating and running models at scale requires high-throughput, low-latency infrastructure across both the data center and the desktop. Perplexity uses NVIDIA technology for each: …"
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-09T00:18:42+00:00",
+   "company": "NVIDIA"
+  },
+  {
+   "id": "auto-a1d3a0c6be97",
+   "tab": "ai",
+   "date": "2026-12-08",
+   "publishedAt": "2026-12-08T17:00:16+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "community",
+   "sourceName": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50810899",
+   "originalTitle": "State of AI, 2026",
+   "en": {
+    "title": "State of AI, 2026",
+    "summary": "Community discussion on Hacker News (277 points, 107 comments).",
+    "details": "Community discussion on Hacker News (277 points, 107 comments)."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-09T00:18:42+00:00"
+  },
+  {
+   "id": "auto-6d6f374bf2b4",
+   "tab": "ai",
+   "date": "2026-12-08",
+   "publishedAt": "2026-12-08T17:00:00+00:00",
+   "type": "media",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Google Blog — AI",
+   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "originalTitle": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+   "en": {
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+    "details": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-09T00:18:42+00:00",
+   "company": "Google"
+  },
+  {
+   "id": "auto-132faca37087",
+   "tab": "ai",
+   "date": "2026-12-08",
+   "publishedAt": "2026-12-08T17:00:00+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Google Blog — AI",
+   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "originalTitle": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+   "en": {
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+    "details": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-09T00:18:42+00:00",
+   "company": "Google"
+  },
+  {
+   "id": "auto-7b67e495f780",
+   "tab": "ai",
+   "date": "2026-12-08",
+   "publishedAt": "2026-12-08T20:06:21+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/allenai/specter3",
+   "originalTitle": "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "en": {
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "summary": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "details": ""
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-09T00:18:42+00:00",
+   "company": "Hugging Face"
+  },
   {
    "id": "auto-dd3e7424ae26",
    "tab": "ai",
@@ -13,7 +132,7 @@
    "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
    "originalTitle": "AI safety can’t wait We need bold action now to protect the public",
    "en": {
-    "title": "AI safety can’t wait We need bold action now to protect the public",
+    "title": "AI safety can’t wait—We need bold action now to protect the public",
     "summary": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human …",
     "details": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to keep the public safe.\n\nAI’s promise is enormous. From healthcare to education, to science and citizen services, AI capabilities are progressing more quickly than most people predicted. It’s understandable that everyone is focused on winning an AI race. This is true for both companies and countries. But there are risks as well. This race has no clear finish line and is being run without rules. It may be tempting to downplay the risks, but as unintended consequences multiply exponentially, leaders in Silicon Valley and world capitals will soon be outrun by an intelligence no one fully understands.\n\nThe time has come to wake up and recognize the obvious: we urgently need a bolder approach.\n\nAs part of the industry that is building AI, we share responsibility in changing course. That’s why today we’re publishing a white paper and convening leaders in Washington, D.C. Our aim is to support recent steps by the US Administration, encourage more international cooperation and ask Congress to pass comprehensive and ambitious AI safety legislation on a bipartisan basis in the first half of 2027. We propose five steps: …"
    },
@@ -113,8 +232,8 @@
    "originalTitle": "Ask HN: Is AI \"Skill\" Irrelevant?",
    "en": {
     "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-    "summary": "Community discussion on Hacker News (409 points, 368 comments).",
-    "details": "Community discussion on Hacker News (409 points, 368 comments)."
+    "summary": "Community discussion on Hacker News (477 points, 430 comments).",
+    "details": "Community discussion on Hacker News (477 points, 430 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-08T13:39:16+00:00"
@@ -132,8 +251,8 @@
    "originalTitle": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
    "en": {
     "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-    "summary": "Community discussion on Hacker News (254 points, 100 comments).",
-    "details": "Community discussion on Hacker News (254 points, 100 comments)."
+    "summary": "Community discussion on Hacker News (259 points, 106 comments).",
+    "details": "Community discussion on Hacker News (259 points, 106 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-08T13:39:16+00:00"
@@ -310,8 +429,8 @@
    "originalTitle": "NSA weighing restrictions on AI-powered cryptography work",
    "en": {
     "title": "NSA weighing restrictions on AI-powered cryptography work",
-    "summary": "Community discussion on Hacker News (475 points, 498 comments).",
-    "details": "Community discussion on Hacker News (475 points, 498 comments)."
+    "summary": "Community discussion on Hacker News (478 points, 499 comments).",
+    "details": "Community discussion on Hacker News (478 points, 499 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-07T12:32:56+00:00"
@@ -329,8 +448,8 @@
    "originalTitle": "Making open-source models reliable research assistants for mathematicians",
    "en": {
     "title": "Making open-source models reliable research assistants for mathematicians",
-    "summary": "Community discussion on Hacker News (976 points, 342 comments).",
-    "details": "Community discussion on Hacker News (976 points, 342 comments)."
+    "summary": "Community discussion on Hacker News (977 points, 347 comments).",
+    "details": "Community discussion on Hacker News (977 points, 347 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-06T21:31:09+00:00"
@@ -348,8 +467,8 @@
    "originalTitle": "Mistral Vibe: The coding agent for chonky codebases",
    "en": {
     "title": "Mistral Vibe: The coding agent for chonky codebases",
-    "summary": "Community discussion on Hacker News (487 points, 169 comments).",
-    "details": "Community discussion on Hacker News (487 points, 169 comments)."
+    "summary": "Community discussion on Hacker News (489 points, 170 comments).",
+    "details": "Community discussion on Hacker News (489 points, 170 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-05T23:44:01+00:00"
@@ -4734,46 +4853,6 @@
    "company": "NVIDIA"
   },
   {
-   "id": "auto-7b249ee02257",
-   "tab": "ai",
-   "date": "2026-11-16",
-   "publishedAt": "2026-11-16T16:00:11+00:00",
-   "type": "coding",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "NVIDIA Blog",
-   "url": "https://blogs.nvidia.com/blog/20-years-cuda/",
-   "originalTitle": "CUDA at 20: How the Platform Transformed Scientific Computing",
-   "en": {
-    "title": "CUDA at 20: How the Platform Transformed Scientific Computing",
-    "summary": "This week at SC26, NVIDIA is marking two decades of CUDA by honoring the researchers, developers and engineers who helped make GPU computing a foundation for modern science and AI.",
-    "details": "This week at SC26, NVIDIA is marking two decades of CUDA by honoring the researchers, developers and engineers who helped make GPU computing a foundation for modern science and AI.\n\nCUDA’s 20th anniversary presents an occasion to reflect across computing eras, from the people who wrote the very first CUDA programs to the AI developers building on their work today.\n\nAt the platform’s core is this developer community whose experiments, tools and persistence expanded what accelerated computing could do.\n\nFrom SC06 to SC26\n\nNVIDIA announced CUDA in November 2006 and brought it to the scientific community at SC06, giving scientists and developers a familiar, high-level programming model for using GPUs. It fundamentally extended accelerated computing beyond graphics use cases to accelerate demanding applications for science, simulation and more.\n\nIn the two decades since, developers have used CUDA to advance Nobel Prize-winning AI research , accelerate scientific applications on supercomputers and support visual effects in Oscar-winning films .\n\nToday, more than 11 million developers build on CUDA across the computing stack.\n\nRead All NVIDIA Announcements From SC26\n\nHonoring the Architects of Progress\n\nNow, at SC26, NVIDIA is looking back at some of the CUDA luminaries who’ve spearheaded breakthroughs in science and AI: …"
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-16T21:13:16+00:00",
-   "company": "NVIDIA"
-  },
-  {
-   "id": "auto-1bb7ce0ebad7",
-   "tab": "ai",
-   "date": "2026-11-16",
-   "publishedAt": "2026-11-16T16:00:01+00:00",
-   "type": "media",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "NVIDIA Blog",
-   "url": "https://blogs.nvidia.com/blog/rubin-hpc/",
-   "originalTitle": "NVIDIA Announces Rubin HPC — A New GPU to Accelerate Agents for Science, Engineering and Analytics",
-   "en": {
-    "title": "NVIDIA Announces Rubin HPC — A New GPU to Accelerate Agents for Science, Engineering and Analytics",
-    "summary": "Announced today at SC26, NVIDIA Rubin HPC is a new GPU in the NVIDIA Vera Rubin platform designed to accelerate simulation and data processing for science, engineering and analytics workflows.",
-    "details": "Announced today at SC26, NVIDIA Rubin HPC is a new GPU in the NVIDIA Vera Rubin platform designed to accelerate simulation and data processing for science, engineering and analytics workflows.\n\nAs agents help scientists and engineers explore more candidate materials, molecules and designs, they rely on simulations to test those ideas and guide their next steps. Rubin HPC will accelerate those simulations, shortening the path from exploration to scientific discovery and industrial design.\n\nThe Rubin HPC GPU features a record number of CUDA cores — more than 50,000 on a single GPU — as well as a sparse data acceleration capability that keeps those cores fed with data, and accelerates GPU-to-GPU connectivity with seventh-generation NVIDIA NVLink interconnect technology.\n\nRead All NVIDIA Announcements From SC26\n\nScientists and engineers rely on simulation to understand complex systems before committing to experiments or physical prototypes. Working with agents, these teams can explore more candidate materials, molecules and designs. This increases demand for the GPU-accelerated simulations needed to evaluate those ideas and guide next steps. …"
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-16T21:13:16+00:00",
-   "company": "NVIDIA"
-  },
-  {
    "id": "auto-d52618036e51",
    "tab": "star-citizen",
    "date": "2026-11-16",
@@ -4810,85 +4889,6 @@
    },
    "translated": false,
    "fetchedAt": "2026-11-16T21:13:15+00:00"
-  },
-  {
-   "id": "auto-1319013831a5",
-   "tab": "ai",
-   "date": "2026-11-16",
-   "publishedAt": "2026-11-16T02:14:44+00:00",
-   "type": "model",
-   "importance": 1,
-   "sourceType": "community",
-   "sourceName": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50513215",
-   "originalTitle": "Qwen4-Max",
-   "en": {
-    "title": "Qwen4-Max",
-    "summary": "Community discussion on Hacker News (879 points, 487 comments).",
-    "details": "Community discussion on Hacker News (879 points, 487 comments)."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-16T11:32:15+00:00"
-  },
-  {
-   "id": "auto-83aa2fcde358",
-   "tab": "ai",
-   "date": "2026-11-16",
-   "publishedAt": "2026-11-16T06:25:27+00:00",
-   "type": "policy",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "Meta Newsroom",
-   "url": "https://about.fb.com/news/2026/11/94-of-singapore-small-business-owners-surveyed-say-more-ai-guidance-is-needed/",
-   "originalTitle": "94% of Singapore Small Business Owners Surveyed Say More AI Guidance Is Needed",
-   "en": {
-    "title": "94% of Singapore Small Business Owners Surveyed Say More AI Guidance Is Needed",
-    "summary": "Takeaways: 94% of Singapore small business owners surveyed agree that small businesses need more guidance to gain the full benefits of AI, according to YouGov research commissioned by Meta.",
-    "details": "Takeaways:\n\n- 94% of Singapore small business owners surveyed agree that small businesses need more guidance to gain the full benefits of AI, according to YouGov research commissioned by Meta.\n\n- Meta Upskill Day 2026 brought Singapore small businesses, heartland merchants and creator-entrepreneurs together for practical training on Meta Business Agents and AI-powered business tools.\n\n- Meta Upskill Day forms part of the Met a Small Business Growth Academy , which helps small businesses build practical digital and AI skills.\n\nToday, Meta brought over 180 small businesses, heartland merchants and creator-entrepreneurs together at Meta Upskill Day 2026 in Singapore, part of its Small Business Growth Academy , with Guest of Honor Ms Low Yen Ling, Senior Minister of State, Ministry of Culture, Community and Youth & Ministry of Energy, Trade and Industry, in attendance. The Academy helps owners use Meta’s digital and AI-enabled tools to find customers, improve productivity and grow. Through hands-on Business Agent training, demonstrations and discussions with Meta experts, participants explored how to apply these tools to their everyday business needs. …"
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-16T11:32:14+00:00",
-   "company": "Meta"
-  },
-  {
-   "id": "auto-8f9bc1e31d81",
-   "tab": "ai",
-   "date": "2026-11-16",
-   "publishedAt": "2026-11-16T09:00:00+00:00",
-   "type": "business",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "OpenAI News",
-   "url": "https://openai.com/index/lvmh-media-division-partnership",
-   "originalTitle": "LVMH’s Media Division announces strategic partnership with OpenAI",
-   "en": {
-    "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
-    "summary": "LVMH’s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT.",
-    "details": "LVMH’s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-16T11:32:14+00:00",
-   "company": "OpenAI"
-  },
-  {
-   "id": "auto-bb8abd0732b2",
-   "tab": "ai",
-   "date": "2026-11-16",
-   "publishedAt": "2026-11-16T01:18:33+00:00",
-   "type": "product",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "Apple Newsroom",
-   "url": "https://www.apple.com/newsroom/2026/11/apple-launches-research-study-to-explore-the-use-of-ai-for-health/",
-   "originalTitle": "Apple launches research study to explore the use of AI for health",
-   "en": {
-    "title": "Apple launches research study to explore the use of AI for health",
-    "summary": "Apple today announced the launch of the Apple Health AI Usage Study in the United States, which includes a virtual research study and associated app.",
-    "details": "Apple today announced the launch of the Apple Health AI Usage Study in the United States, which includes a virtual research study and associated app."
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-16T03:13:43+00:00",
-   "company": "Apple"
   },
   {
    "id": "auto-9fc2a93b0349",
