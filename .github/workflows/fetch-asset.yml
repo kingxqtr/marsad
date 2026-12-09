@@ -1,0 +1,40 @@
+# Manually started: downloads an image from a given URL (for example a Canva export),
+# resizes it for the web and saves it into www/assets/ so the site can use it.
+name: Fetch an image asset
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "Image URL to download"
+        required: true
+      name:
+        description: "File name to save under www/assets/ (e.g. bg-xmas.jpg)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and resize
+        env:
+          URL: ${{ inputs.url }}
+          NAME: ${{ inputs.name }}
+        run: |
+          case "$NAME" in *[!A-Za-z0-9._-]*|"") echo "bad name"; exit 1;; esac
+          curl -fsSL "$URL" -o /tmp/src
+          sudo apt-get install -y -qq imagemagick >/dev/null 2>&1 || true
+          convert /tmp/src -resize '1920x1920>' -strip -quality 72 "www/assets/$NAME"
+          ls -la "www/assets/$NAME"
+      - name: Save
+        run: |
+          git config user.name "marsad-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add www/assets
+          git commit -m "Add image asset ${{ inputs.name }}" || exit 0
+          git pull --rebase origin main
+          git push origin HEAD:main
