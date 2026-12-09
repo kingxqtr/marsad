@@ -18,7 +18,7 @@
 
 ## الأرقام المباشرة من ستيم
 - `.github/workflows/steam.yml` يقرأ عدد لاعبي Once Human وAION 2 من واجهة ستيم الرسمية كل دقيقة، ويحفظها في الفرع `steam-data` (`steam.json`)، والصفحة تجلبها كل دقيقة.
-- `www/index.html` نسخة من صفحة «مرصد الأخبار» على claude.ai، والنسخة القديمة من الموقع صارت `www/legacy.html`.
+- `www/index.html` هي صفحة «مرصد الأخبار» الوحيدة، ويحدّثها مهمة Claude المجدولة كل 12 ساعة (7 صباحاً و7 مساءً بتوقيت بريطانيا).
 
 ## Layout
 - `plugins/marsad-ships/` — the Claude plugin (skill, scripts, report template); `.claude-plugin/marketplace.json` lists it.
