@@ -347,7 +347,10 @@ img,svg,video,canvas{max-width:100%}
 @media (min-width:700px){.wrap{padding-left:24px;padding-right:24px}}
 /* v9.66 use wide screens */
 @media (min-width:1400px){.wrap{max-width:min(1680px,93vw);padding-left:32px;padding-right:32px}}
-@media (min-width:2200px){.wrap{max-width:2000px}}
+/* big monitors (27" QHD / 4K): scale the whole page up so text and cards stay comfortable */
+@media (min-width:2000px){html{zoom:1.15}.wrap{max-width:1600px}}
+@media (min-width:2400px){html{zoom:1.25}.wrap{max-width:1800px}}
+@media (min-width:3200px){html{zoom:1.6}.wrap{max-width:1900px}}
 .ohdot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--live);vertical-align:middle;animation:ohP 1.4s infinite}
 @keyframes ohP{0%{box-shadow:0 0 0 0 rgba(192,57,43,.6)}100%{box-shadow:0 0 0 9px rgba(192,57,43,0)}}
 .ohpop{position:fixed;inset:0;z-index:2000;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.5);padding:16px;animation:ohF .15s ease}
@@ -2357,7 +2360,7 @@ function seasonScene(s){
   if(s.id==='qnd')return`<svg class="sz-scene" viewBox="0 0 1040 100" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 100 Q 180 60 360 86 T 720 80 T 1040 84 V100Z" fill="#d9b382" opacity=".7"/><path d="M0 100 Q 260 80 520 94 T 1040 92 V100Z" fill="#c69a63"/></svg>`;return''}
 function szDark(){const t=document.documentElement.dataset.theme;return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
 function seasonCanvas(s){const c=document.createElement('canvas');c.id='seasonFx';c.setAttribute('aria-hidden','true');document.body.appendChild(c);const x=c.getContext('2d');let W,H,P=[],last=0,boom=0;
-  const fit=()=>{const r=Math.min(2,devicePixelRatio||1);W=c.width=innerWidth*r;H=c.height=innerHeight*r;c.style.width=innerWidth+'px';c.style.height=innerHeight+'px'};fit();addEventListener('resize',fit);
+  const fit=()=>{const r=Math.min(2,devicePixelRatio||1);W=c.width=innerWidth*r;H=c.height=innerHeight*r;c.style.width='100%';c.style.height='100%'};fit();addEventListener('resize',fit);
   const R=(a,b)=>a+Math.random()*(b-a),n=innerWidth<600?40:80,col={eid:['#ffd36b','#fff3c4','#e0b84a'],qnd:['#8A1538','#ffffff','#b0284f'],newyear:['#ffd36b','#ff6b6b','#6bd5ff','#b388ff','#fff']}[s.id];
   const mk=()=>s.id==='xmas'?{x:R(0,W),y:R(-H,0),r:R(1,3.2)*(W/innerWidth),vy:R(.4,1.2),vx:R(-.3,.3),p:R(0,6)}:s.id==='ramadan'?{x:R(0,W),y:R(0,H*.6),r:R(.6,1.8)*(W/innerWidth),t:R(0,6)}:{x:R(0,W),y:R(-H,0),w:R(4,8),h:R(8,14),vy:R(.8,2),vx:R(-.5,.5),a:R(0,6),va:R(-.05,.05),c:col[(Math.random()*col.length)|0]};
   if(s.id!=='newyear')for(let i=0;i<(s.id==='ramadan'?n*1.2:n*(s.id==='xmas'?1:.5));i++)P.push(mk());
