@@ -345,6 +345,9 @@ body[class*="season-"] .masthead .brief>*,body[class*="season-"] .masthead .sinc
 img,svg,video,canvas{max-width:100%}
 .wrap{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 @media (min-width:700px){.wrap{padding-left:24px;padding-right:24px}}
+/* v9.66 use wide screens */
+@media (min-width:1400px){.wrap{max-width:min(1680px,93vw);padding-left:32px;padding-right:32px}}
+@media (min-width:2200px){.wrap{max-width:2000px}}
 .ohdot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--live);vertical-align:middle;animation:ohP 1.4s infinite}
 @keyframes ohP{0%{box-shadow:0 0 0 0 rgba(192,57,43,.6)}100%{box-shadow:0 0 0 9px rgba(192,57,43,0)}}
 .ohpop{position:fixed;inset:0;z-index:2000;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.5);padding:16px;animation:ohF .15s ease}
