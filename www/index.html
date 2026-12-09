@@ -334,6 +334,17 @@ html[dir="rtl"] .og .bar i{transform-origin:100% 50%}
 .ohc.live{border-inline-start-color:var(--live);box-shadow:0 0 0 1px var(--live) inset}.ohc.live .v{color:var(--live)}
 .ohc.badge{background:linear-gradient(135deg,#4A2377,#1B5FA3);color:#fff;border:0;min-width:190px;position:sticky;inset-inline-start:0;z-index:1}
 .ohc.badge .l{color:#E3D7F7}
+@media (max-width:700px){.ohc.badge{position:static;min-width:150px}}
+/* v9.65 responsive: every screen from 320px folds to 4K */
+html,body{max-width:100%;overflow-x:clip}
+body[class*="season-"] .masthead .brief,body[class*="season-"] .masthead .since{color:var(--ink)}
+body[class*="season-"] .masthead .brief>*,body[class*="season-"] .masthead .since>*{background:var(--surface);color:var(--ink)}
+.tabs{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}.tabs::-webkit-scrollbar{display:none}
+.tab{flex:1 0 auto;white-space:nowrap}
+@media (max-width:1100px){.tab{font-size:14px;padding:10px 8px;gap:6px}.tab .count{font-size:11px;padding:1px 6px}}
+img,svg,video,canvas{max-width:100%}
+.wrap{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+@media (min-width:700px){.wrap{padding-left:24px;padding-right:24px}}
 .ohdot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--live);vertical-align:middle;animation:ohP 1.4s infinite}
 @keyframes ohP{0%{box-shadow:0 0 0 0 rgba(192,57,43,.6)}100%{box-shadow:0 0 0 9px rgba(192,57,43,0)}}
 .ohpop{position:fixed;inset:0;z-index:2000;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.5);padding:16px;animation:ohF .15s ease}
