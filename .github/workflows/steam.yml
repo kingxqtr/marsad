@@ -2,7 +2,8 @@
 # Each run reads Steam's official player-count API once a minute for about 55 minutes and
 # force-pushes the result to the one-commit `steam-data` branch; the page fetches
 # steam.json from there every minute. A new run starts every 15 minutes and queues behind
-# the running one, so the readings never stop.
+# the running one, and each run also starts the next one before it ends, so the
+# readings never stop even when GitHub's scheduler is late.
 name: Steam live player counts
 
 on:
@@ -12,6 +13,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: steam-live
@@ -32,3 +34,5 @@ jobs:
           git -C steam-data config user.name "marsad-bot"
           git -C steam-data config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python3 scripts/steam_live.py steam-data
+        env:
+          GITHUB_TOKEN: ${{ github.token }}

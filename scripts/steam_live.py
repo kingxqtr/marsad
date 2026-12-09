@@ -56,10 +56,31 @@ def tick():
     subprocess.run(git + ["push", "-q", "-f", "origin", "HEAD:steam-data"], check=False)
 
 
+def dispatch_next():
+    """Start the next run before this one ends, so readings never stop
+    (GitHub's own cron for this workflow is only a backup)."""
+    token, repo = os.environ.get("GITHUB_TOKEN"), os.environ.get("GITHUB_REPOSITORY")
+    if not token or not repo:
+        return
+    req = urllib.request.Request(
+        f"https://api.github.com/repos/{repo}/actions/workflows/steam.yml/dispatches",
+        data=json.dumps({"ref": "main"}).encode(), method="POST",
+        headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"})
+    try:
+        urllib.request.urlopen(req, timeout=20)
+        print("next run dispatched", flush=True)
+    except Exception as ex:
+        print("dispatch error:", ex, flush=True)
+
+
 end = time.time() + RUN_SECONDS
+dispatched = False
 while True:
     started = time.time()
     tick()
+    if not dispatched and time.time() + 180 > end:
+        dispatch_next()  # queues behind this run (same concurrency group)
+        dispatched = True
     if time.time() + 60 > end:
         break
     time.sleep(max(1, 60 - (time.time() - started)))
