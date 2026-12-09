@@ -361,6 +361,47 @@ body.ohlock{overflow:hidden}
 .ohin{display:flex;flex-direction:column;gap:2px;font-size:12px;color:var(--ink-2)}.ohin input{width:76px}
 .ohcal{border:1px dashed var(--border);border-radius:10px;padding:8px 10px;margin-top:10px}.ohcal .ohsub{margin-top:0}.ohtime{width:auto;padding:6px 8px;font-size:16px}.ohft .ohsel{margin-inline-start:0}
 .select{max-width:100%;min-width:0;text-overflow:ellipsis}
+/* v9.62 seasonal themes */
+#seasonFx{position:fixed;inset:0;pointer-events:none;z-index:60}
+body[class*="season-"] .masthead{position:relative;overflow:hidden;border-radius:16px;padding-top:56px;padding-bottom:84px;isolation:isolate}
+body[class*="season-"] .masthead>*:not(.sz-wrap){position:relative;z-index:1}
+.sz-wrap{position:absolute;inset:0;z-index:0;pointer-events:none}
+.sz-top{position:absolute;top:0;left:0;width:100%;height:60px;overflow:visible}
+.sz-scene{position:absolute;bottom:0;left:0;width:100%;height:96px}
+.sz-badge{display:inline-flex;align-items:center;gap:6px;margin-bottom:10px;padding:6px 16px;border-radius:999px;font-weight:700;font-size:14px;border:1.5px solid currentColor;animation:szIn .8s ease both,szPulse 3s ease-in-out 1s infinite}
+@keyframes szIn{from{opacity:0;transform:translateY(-8px)}}
+@keyframes szPulse{50%{box-shadow:0 0 18px 2px color-mix(in srgb,currentColor 35%,transparent)}}
+.sl{animation:szBlink 1.8s ease-in-out infinite}
+@keyframes szBlink{50%{opacity:.35}}
+.lan>g,.lan{animation:szSwing 4s ease-in-out infinite}
+@keyframes szSwing{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+.lan .glow{animation:szGlow 2.4s ease-in-out infinite}
+@keyframes szGlow{50%{fill:#fff1b8;filter:drop-shadow(0 0 6px #ffcc4d)}}
+.sz-lan{height:140px}
+.cres{filter:drop-shadow(0 0 10px #ffd36b)}
+.season-xmas .masthead{background:#0E2A4A;color:#fff;padding-bottom:110px}
+.season-xmas .masthead .sz-scene{height:100%;top:0;bottom:auto}
+.season-xmas .masthead h1 span,.season-xmas .masthead h1 em{color:#85B7EB}
+.sz-page{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.13}
+.sz-page .sz-sky,.sz-page .sz-stars{display:none}
+:root[data-theme=dark] .sz-page .sz-sky,:root[data-theme=dark] .sz-page .sz-stars{display:inline}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .sz-page .sz-sky,:root:not([data-theme=light]) .sz-page .sz-stars{display:inline}}
+.sz-page .sz-scene{position:absolute;inset:0;width:100%;height:100%}
+:root[data-theme=dark] .sz-page{opacity:.5}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .sz-page{opacity:.5}}
+.sz-star{animation:szBlink 3s ease-in-out infinite}.sz-win{animation:szBlink 2.6s ease-in-out infinite}
+.season-xmas .sz-badge{color:#ffd36b;background:rgba(160,30,40,.55)}
+.season-ramadan .masthead,.season-eid .masthead{--sz-sky:#0f1730;background:radial-gradient(120% 100% at 80% 0%,#273a6b 0%,#141f3d 50%,#0f1730 100%);color:#fbf3dc}
+.season-ramadan .sz-badge,.season-eid .sz-badge{color:#ffd36b;background:rgba(20,30,60,.6)}
+.season-eid .masthead{background:radial-gradient(120% 100% at 50% 0%,#3a2d6b 0%,#1d1840 55%,#120f2a 100%);--sz-sky:#120f2a}
+.season-newyear .masthead{background:radial-gradient(120% 100% at 50% 0%,#2a2f4a 0%,#14172a 60%,#0b0d18 100%);color:#f6f2e6}
+.season-newyear .sz-badge{color:#ffd36b;background:rgba(0,0,0,.4)}
+.season-qnd .masthead{background:linear-gradient(160deg,#8A1538 0%,#5e0e26 70%,#3f0919 100%);color:#fff}
+.season-qnd .sz-badge{color:#fff;background:rgba(255,255,255,.12)}
+body[class*="season-"] .masthead .brand,body[class*="season-"] .masthead .brand p{color:inherit}
+body[class*="season-"] .masthead .status{color:var(--ink)}
+@media (max-width:600px){body[class*="season-"] .masthead{padding-top:48px;padding-bottom:70px}.sz-scene{height:70px}.sz-lan{height:110px}}
+@media (prefers-reduced-motion:reduce){.sl,.lan,.lan .glow,.sz-badge,.sz-star,.sz-win{animation:none!important}}
 </style>
 </head>
 <body>
@@ -2269,6 +2310,56 @@ document.addEventListener('click',e=>{const c=e.target.closest('[data-ohc]');if(
 document.addEventListener('change',e=>{const s=e.target.closest('[data-ohreg]');if(!s)return;ohReg=s.value;try{localStorage.setItem('oh_region',ohReg)}catch(err){}ohFlip=0;ohRerender()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&ohOpen)ohClose()});
 
+/* ===== v9.62 Seasonal themes (Christmas, New Year, Qatar National Day, Ramadan, Eids) ===== */
+const SEASONS=[
+ {id:'xmas',from:'12-01',to:'12-30',name:{ar:'عيد ميلاد مجيد',en:'Merry Christmas'},icon:'🎄'},
+ {id:'qnd',from:'12-17',to:'12-18',name:{ar:'اليوم الوطني القطري',en:'Qatar National Day'},icon:'🇶🇦',pri:2},
+ {id:'newyear',from:'12-31',to:'01-02',name:{ar:'سنة جديدة سعيدة',en:'Happy New Year'},icon:'🎆',pri:2},
+ {id:'ramadan',start:'2027-02-07',end:'2027-03-08',name:{ar:'رمضان كريم',en:'Ramadan Kareem'},icon:'🌙',pri:3},
+ {id:'eid',start:'2027-03-09',end:'2027-03-12',name:{ar:'عيد فطر مبارك',en:'Eid Mubarak'},icon:'✨',pri:3},
+ {id:'eid',start:'2027-05-15',end:'2027-05-19',name:{ar:'عيد أضحى مبارك',en:'Eid al-Adha Mubarak'},icon:'🐑',pri:3}];
+function seasonNow(d){const h=(location.hash.match(/^#season-(\w+)/)||[])[1];if(h){const s=SEASONS.find(x=>x.id===h);if(s)return s}
+  d=d||new Date();const p=n=>String(n).padStart(2,'0'),md=p(d.getMonth()+1)+'-'+p(d.getDate()),ymd=d.getFullYear()+'-'+md;let best=null;
+  for(const s of SEASONS){const on=s.start?(ymd>=s.start&&ymd<=s.end):(s.from<=s.to?(md>=s.from&&md<=s.to):(md>=s.from||md<=s.to));if(on&&(!best||(s.pri||1)>(best.pri||1)))best=s}return best}
+let seasonFx=(()=>{try{return localStorage.getItem('season_fx')!=='off'}catch(e){return true}})(),seasonRAF=0,seasonCur=null;
+function seasonLights(n,cols){let o='';for(let i=0;i<n;i++){const x=(i+.5)/n*100,y=28+Math.sin(i*1.3)*6;o+=`<g class="sl" style="animation-delay:${(i%5)*.35}s"><line x1="${x}%" y1="${y-8}" x2="${x}%" y2="${y-2}" stroke="#2f5d2a" stroke-width="2"/><ellipse cx="${x}%" cy="${y+5}" rx="5" ry="7" fill="${cols[i%cols.length]}"/></g>`}return o}
+function szVillage(full){let r=n=>{const x=Math.sin(n*12.9898)*43758.5453;return x-Math.floor(x)};let st='',tr='',hs='';
+  for(let i=0;i<70;i++)st+=`<circle cx="${(r(i)*1200).toFixed(1)}" cy="${(r(i+99)*260).toFixed(1)}" r="${(.5+r(i+7)*1.1).toFixed(2)}" class="sz-star" style="animation-delay:${(r(i+3)*3).toFixed(1)}s"/>`;
+  for(let i=0;i<34;i++){const x=i*36+r(i+40)*14-6,h=70+r(i+50)*70,w=h*.42,y=548+r(i+60)*10;tr+=`<path d="M${x} ${y} L${x+w/2} ${y-h} L${x+w} ${y}Z"/><path d="M${x+w*.1} ${y-h*.38} L${x+w/2} ${y-h*1.04} L${x+w*.9} ${y-h*.38}Z" opacity=".85"/><path d="M${x+w*.35} ${y-h*.72} L${x+w/2} ${y-h} L${x+w*.65} ${y-h*.72}Z" fill="#e6eef8"/>`}
+  [[330,40,28],[392,30,22],[760,44,30],[826,32,22],[1010,38,26]].forEach(([x,w,h],i)=>{hs+=`<rect x="${x}" y="${560-h}" width="${w}" height="${h}" fill="#0a213b"/><path d="M${x-5} ${562-h} L${x+w/2} ${540-h} L${x+w+5} ${562-h}Z" fill="#eef4fb"/><rect x="${x+w*.22}" y="${568-h}" width="8" height="8" fill="#FDE9C4" class="sz-win" style="animation-delay:${i*.7}s"/>${w>28?`<rect x="${x+w*.6}" y="${568-h}" width="8" height="8" fill="#FDE9C4"/>`:''}`});
+  return`<svg class="sz-scene sz-village" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><radialGradient id="szSky" cx=".18" cy=".12" r=".7"><stop offset="0" stop-color="#2c5d93"/><stop offset="1" stop-color="#0E2A4A"/></radialGradient><radialGradient id="szMoon"><stop offset=".55" stop-color="#FDF4DC"/><stop offset="1" stop-color="#FDF4DC" stop-opacity="0"/></radialGradient></defs><rect class="sz-sky" width="1200" height="600" fill="url(#szSky)"/><circle cx="215" cy="96" r="78" fill="url(#szMoon)" opacity=".35"/><circle cx="215" cy="96" r="40" fill="#FDF4DC"/><g class="sz-stars" fill="#fff">${st}</g><path d="M0 420 L140 300 L250 380 L390 250 L520 360 L640 280 L780 370 L900 300 L1040 380 L1200 320 V600 H0Z" fill="#163a63"/><path d="M390 250 L420 278 L362 278Z M640 280 L668 304 L612 304Z M900 300 L926 322 L874 322Z" fill="#dfe9f5"/><path d="M0 470 L120 420 L260 460 L420 410 L600 455 L760 415 L940 460 L1080 425 L1200 450 V600 H0Z" fill="#11304f"/><g fill="#081d33">${tr}</g>${hs}<path d="M0 560 Q300 538 600 560 T1200 556 V600 H0Z" fill="#dfe9f5"/></svg>`}
+function seasonTop(s){const W='100%';
+  if(s.id==='ramadan'||s.id==='eid'){let o='';const L=[[8,46],[20,74],[33,40],[50,88],[67,40],[80,74],[92,46]];L.forEach(([x,h],i)=>{o+=`<g class="lan" style="transform-origin:${x}% 0;animation-delay:${i*.4}s"><line x1="${x}%" y1="0" x2="${x}%" y2="${h}" stroke="#c9a227" stroke-width="1.5"/><svg x="calc(${x}% - 14px)" y="${h}" width="28" height="46" viewBox="0 0 28 46" overflow="visible"><path d="M14 0 L20 6 H8 Z" fill="#c9a227"/><rect x="5" y="6" width="18" height="4" rx="1" fill="#e0b84a"/><path d="M5 10 Q3 24 7 34 H21 Q25 24 23 10 Z" fill="#7a4b12" stroke="#e0b84a" stroke-width="1.5"/><path d="M9 13 Q8 24 10 31 H18 Q20 24 19 13 Z" fill="#ffcc4d" class="glow"/><rect x="6" y="34" width="16" height="4" rx="1" fill="#e0b84a"/><path d="M11 38 H17 L14 46 Z" fill="#c9a227"/></svg></g>`});
+    return`<svg class="sz-top sz-lan" width="100%" height="140" aria-hidden="true">${o}</svg>`}
+  if(s.id==='qnd')return`<svg class="sz-top" viewBox="0 0 1000 26" preserveAspectRatio="none" aria-hidden="true"><rect width="1000" height="26" fill="#8A1538"/><path d="${Array.from({length:40},(_,i)=>`M${i*25} 26 L${i*25+12.5} 12 L${i*25+25} 26`).join(' ')}" fill="#fff"/></svg>`;
+  if(s.id==='newyear')return`<svg class="sz-top" viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 8 Q 250 34 500 8 T 1000 8" fill="none" stroke="#d4af37" stroke-width="3" stroke-dasharray="1 9" stroke-linecap="round"/></svg>`;return''}
+function seasonScene(s){
+  if(s.id==='xmas')return szVillage();
+  if(s.id==='ramadan'||s.id==='eid')return`<svg class="sz-scene" viewBox="0 0 1040 100" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g fill="#1a2440" opacity=".85"><rect x="60" y="40" width="10" height="60"/><circle cx="65" cy="36" r="6"/><path d="M140 100 V70 Q 190 30 240 70 V100Z"/><rect x="250" y="30" width="12" height="70"/><path d="M256 18 L262 30 H250Z"/><path d="M420 100 V64 Q 500 10 580 64 V100Z"/><rect x="595" y="22" width="14" height="78"/><path d="M602 8 L609 22 H595Z"/><rect x="380" y="34" width="12" height="66"/><path d="M386 22 L392 34 H380Z"/><path d="M700 100 V74 Q 745 44 790 74 V100Z"/><rect x="880" y="44" width="10" height="56"/><circle cx="885" cy="40" r="6"/><rect x="0" y="92" width="1040" height="8"/></g><g class="cres"><circle cx="960" cy="26" r="16" fill="#ffd36b"/><circle cx="967" cy="21" r="14" fill="var(--sz-sky,#0f1730)"/></g></svg>`;
+  if(s.id==='newyear')return`<svg class="sz-scene" viewBox="0 0 1040 100" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g fill="#1b1f2e" opacity=".85">${Array.from({length:30},(_,i)=>`<rect x="${i*35}" y="${100-20-((i*53)%60)}" width="30" height="${20+((i*53)%60)}"/>`).join('')}</g></svg>`;
+  if(s.id==='qnd')return`<svg class="sz-scene" viewBox="0 0 1040 100" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 100 Q 180 60 360 86 T 720 80 T 1040 84 V100Z" fill="#d9b382" opacity=".7"/><path d="M0 100 Q 260 80 520 94 T 1040 92 V100Z" fill="#c69a63"/></svg>`;return''}
+function szDark(){const t=document.documentElement.dataset.theme;return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
+function seasonCanvas(s){const c=document.createElement('canvas');c.id='seasonFx';c.setAttribute('aria-hidden','true');document.body.appendChild(c);const x=c.getContext('2d');let W,H,P=[],last=0,boom=0;
+  const fit=()=>{const r=Math.min(2,devicePixelRatio||1);W=c.width=innerWidth*r;H=c.height=innerHeight*r;c.style.width=innerWidth+'px';c.style.height=innerHeight+'px'};fit();addEventListener('resize',fit);
+  const R=(a,b)=>a+Math.random()*(b-a),n=innerWidth<600?40:80,col={eid:['#ffd36b','#fff3c4','#e0b84a'],qnd:['#8A1538','#ffffff','#b0284f'],newyear:['#ffd36b','#ff6b6b','#6bd5ff','#b388ff','#fff']}[s.id];
+  const mk=()=>s.id==='xmas'?{x:R(0,W),y:R(-H,0),r:R(1,3.2)*(W/innerWidth),vy:R(.4,1.2),vx:R(-.3,.3),p:R(0,6)}:s.id==='ramadan'?{x:R(0,W),y:R(0,H*.6),r:R(.6,1.8)*(W/innerWidth),t:R(0,6)}:{x:R(0,W),y:R(-H,0),w:R(4,8),h:R(8,14),vy:R(.8,2),vx:R(-.5,.5),a:R(0,6),va:R(-.05,.05),c:col[(Math.random()*col.length)|0]};
+  if(s.id!=='newyear')for(let i=0;i<(s.id==='ramadan'?n*1.2:n*(s.id==='xmas'?1:.5));i++)P.push(mk());
+  const burst=()=>{const cx=R(W*.15,W*.85),cy=R(H*.1,H*.45),cc=col[(Math.random()*col.length)|0];for(let i=0;i<60;i++){const a=i/60*Math.PI*2,v=R(1.5,4)*(W/innerWidth);P.push({x:cx,y:cy,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,c:cc})}};
+  const step=ts=>{seasonRAF=requestAnimationFrame(step);if(document.hidden||ts-last<33)return;last=ts;x.clearRect(0,0,W,H);
+    if(s.id==='xmas'){x.fillStyle=szDark()?'rgba(255,255,255,.85)':'rgba(120,160,205,.55)';for(const p of P){p.y+=p.vy*(W/innerWidth);p.p+=.02;p.x+=p.vx+Math.sin(p.p)*.4;if(p.y>H){p.y=-5;p.x=R(0,W)}x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()}}
+    else if(s.id==='ramadan'){for(const p of P){p.t+=.04;x.globalAlpha=.35+.65*Math.abs(Math.sin(p.t));x.fillStyle='#ffe9a8';x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()}x.globalAlpha=1;
+      if(Math.random()<.004)P.push({sh:1,x:R(W*.2,W),y:R(0,H*.3),v:R(8,12),l:1});P=P.filter(p=>{if(!p.sh)return true;p.x-=p.v;p.y+=p.v*.35;p.l-=.03;x.strokeStyle=`rgba(255,233,168,${p.l})`;x.lineWidth=2;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(p.x+40,p.y-14);x.stroke();return p.l>0})}
+    else if(s.id==='newyear'){if(ts-boom>900){boom=ts;burst()}P=P.filter(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.05;p.l-=.015;x.globalAlpha=Math.max(0,p.l);x.fillStyle=p.c;x.beginPath();x.arc(p.x,p.y,2*(W/innerWidth),0,7);x.fill();return p.l>0});x.globalAlpha=1}
+    else{for(const p of P){p.y+=p.vy;p.x+=p.vx;p.a+=p.va;if(p.y>H){p.y=-10;p.x=R(0,W)}x.save();x.translate(p.x,p.y);x.rotate(p.a);x.fillStyle=p.c;x.globalAlpha=.8;x.fillRect(-p.w/2,-p.h/2,p.w,p.h);x.restore()}}};
+  if(!matchMedia('(prefers-reduced-motion:reduce)').matches)seasonRAF=requestAnimationFrame(step)}
+function seasonApply(){const s=seasonNow();document.querySelectorAll('#seasonFx,.sz-wrap,.sz-badge,#seasonBg').forEach(e=>e.remove());cancelAnimationFrame(seasonRAF);document.body.className=document.body.className.replace(/\bseason-\w+/g,'').trim();seasonCur=s;
+  const b=document.getElementById('seasonBtn');if(b){b.hidden=!s;b.setAttribute('aria-pressed',String(seasonFx))}
+  if(!s||!seasonFx)return;document.body.classList.add('season-'+s.id);const m=document.querySelector('.masthead');
+  if(m){const w=document.createElement('div');w.className='sz-wrap';w.innerHTML=seasonTop(s)+seasonScene(s);m.prepend(w);}
+  if(s.id==='xmas'){const g=document.createElement('div');g.id='seasonBg';g.className='sz-wrap sz-page';g.innerHTML=szVillage();document.body.prepend(g)}
+  seasonCanvas(s)}
+(function seasonInit(){const tb=document.querySelector('.topbar > div:last-child');if(tb&&!document.getElementById('seasonBtn')){const b=document.createElement('button');b.className='btn icon';b.id='seasonBtn';b.title='✨';b.setAttribute('aria-label',lang==='ar'?'زينة المناسبات':'Seasonal effects');b.textContent='✨';b.onclick=()=>{seasonFx=!seasonFx;try{localStorage.setItem('season_fx',seasonFx?'on':'off')}catch(e){}seasonApply()};tb.prepend(b)}
+  seasonApply();addEventListener('hashchange',seasonApply);document.getElementById('langAr')?.addEventListener('click',()=>setTimeout(seasonApply,50));document.getElementById('langEn')?.addEventListener('click',()=>setTimeout(seasonApply,50))})();
 /* ===== المؤقتات والبداية ===== */
 setInterval(()=>{if(Date.now()>=nextRefreshAt&&!refreshing)refresh();tick()},1000);
 setInterval(()=>{if(convertEvents())render();else{renderUpcoming();tick()}},60000);
