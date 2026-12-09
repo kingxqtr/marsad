@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T00:18:47+00:00",
+ "updatedAt": "2026-12-09T11:41:50+00:00",
  "items": [
   {
    "id": "auto-3dc521b05d2e",
@@ -54,8 +54,8 @@
    "originalTitle": "State of AI, 2026",
    "en": {
     "title": "State of AI, 2026",
-    "summary": "Community discussion on Hacker News (277 points, 107 comments).",
-    "details": "Community discussion on Hacker News (277 points, 107 comments)."
+    "summary": "Community discussion on Hacker News (490 points, 167 comments).",
+    "details": "Community discussion on Hacker News (490 points, 167 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-09T00:18:42+00:00"
@@ -232,8 +232,8 @@
    "originalTitle": "Ask HN: Is AI \"Skill\" Irrelevant?",
    "en": {
     "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-    "summary": "Community discussion on Hacker News (477 points, 430 comments).",
-    "details": "Community discussion on Hacker News (477 points, 430 comments)."
+    "summary": "Community discussion on Hacker News (487 points, 439 comments).",
+    "details": "Community discussion on Hacker News (487 points, 439 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-08T13:39:16+00:00"
@@ -251,8 +251,8 @@
    "originalTitle": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
    "en": {
     "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-    "summary": "Community discussion on Hacker News (259 points, 106 comments).",
-    "details": "Community discussion on Hacker News (259 points, 106 comments)."
+    "summary": "Community discussion on Hacker News (263 points, 106 comments).",
+    "details": "Community discussion on Hacker News (263 points, 106 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-08T13:39:16+00:00"
@@ -429,8 +429,8 @@
    "originalTitle": "NSA weighing restrictions on AI-powered cryptography work",
    "en": {
     "title": "NSA weighing restrictions on AI-powered cryptography work",
-    "summary": "Community discussion on Hacker News (478 points, 499 comments).",
-    "details": "Community discussion on Hacker News (478 points, 499 comments)."
+    "summary": "Community discussion on Hacker News (479 points, 500 comments).",
+    "details": "Community discussion on Hacker News (479 points, 500 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-07T12:32:56+00:00"
@@ -448,8 +448,8 @@
    "originalTitle": "Making open-source models reliable research assistants for mathematicians",
    "en": {
     "title": "Making open-source models reliable research assistants for mathematicians",
-    "summary": "Community discussion on Hacker News (977 points, 347 comments).",
-    "details": "Community discussion on Hacker News (977 points, 347 comments)."
+    "summary": "Community discussion on Hacker News (977 points, 348 comments).",
+    "details": "Community discussion on Hacker News (977 points, 348 comments)."
    },
    "translated": false,
    "fetchedAt": "2026-12-06T21:31:09+00:00"
@@ -4415,6 +4415,26 @@
    "company": "Meta"
   },
   {
+   "id": "auto-bb8abd0732b2",
+   "tab": "ai",
+   "date": "2026-11-16",
+   "publishedAt": "2026-11-16T01:18:33+00:00",
+   "type": "product",
+   "importance": 1,
+   "sourceType": "official",
+   "sourceName": "Apple Newsroom",
+   "url": "https://www.apple.com/newsroom/2026/11/apple-launches-research-study-to-explore-the-use-of-ai-for-health/",
+   "originalTitle": "Apple launches research study to explore the use of AI for health",
+   "en": {
+    "title": "Apple launches research study to explore the use of AI for health",
+    "summary": "Apple today announced the launch of the Apple Health AI Usage Study in the United States, which includes a virtual research study and associated app.",
+    "details": "Apple today announced the launch of the Apple Health AI Usage Study in the United States, which includes a virtual research study and associated app."
+   },
+   "translated": false,
+   "fetchedAt": "2026-12-09T11:41:45+00:00",
+   "company": "Apple"
+  },
+  {
    "id": "auto-ec1e41d13e99",
    "tab": "once-human",
    "date": "2026-11-16",
@@ -4827,26 +4847,6 @@
     "title": "NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance",
     "summary": "In its MLPerf benchmarks debut, with results released today, the NVIDIA Vera Rubin platform delivers leading performance across training, post-training and agentic inference.",
     "details": "In its MLPerf benchmarks debut, with results released today, the NVIDIA Vera Rubin platform delivers leading performance across training, post-training and agentic inference.\n\nNVIDIA swept every MLPerf Training v6.1 benchmark and, in its first MLPerf Endpoints submission, delivered more than 10x generational gains in throughput per watt for agentic AI — measuring how much agentic work a system delivers with each watt of power.\n\nThese results are just the beginning. Vera Rubin performance will keep climbing through continuous optimization of NVIDIA’s CUDA-powered software stack , so the infrastructure that customers invest in today delivers more value over time.\n\nNVIDIA Sweeps MLPerf Training v6.1\n\nAI agents are now everywhere, writing code, running business workflows, answering customer questions and, as this week’s SC26 conference highlights , advancing scientific research.\n\nFaster training means smarter agents can reach users sooner, drug discovery models can keep pace with new lab data and fraud-detection models can adapt to new threats faster.\n\nMLPerf Training measures how fast a system can train a range of AI models to a target level of accuracy. …"
-   },
-   "translated": false,
-   "fetchedAt": "2026-11-16T21:13:16+00:00",
-   "company": "NVIDIA"
-  },
-  {
-   "id": "auto-25eb7a3b0246",
-   "tab": "ai",
-   "date": "2026-11-16",
-   "publishedAt": "2026-11-16T16:00:16+00:00",
-   "type": "hardware",
-   "importance": 1,
-   "sourceType": "official",
-   "sourceName": "NVIDIA Blog",
-   "url": "https://blogs.nvidia.com/blog/cuda-x-libraries-agents-accelerate-scientific-discovery/",
-   "originalTitle": "NVIDIA CUDA-X Libraries Give Agents the Tools to Accelerate Scientific Discovery",
-   "en": {
-    "title": "NVIDIA CUDA-X Libraries Give Agents the Tools to Accelerate Scientific Discovery",
-    "summary": "With expanded NVIDIA CUDA-X libraries, including cuPhoton, cuPotential and cuSpa, researchers can sift through vast amounts of data to accelerate research, from astrophysics and materials science to single-cell biology.",
-    "details": "With expanded NVIDIA CUDA-X libraries, including cuPhoton, cuPotential and cuSpa, researchers can sift through vast amounts of data to accelerate research, from astrophysics and materials science to single-cell biology.\n\nThe speedups are helping scientists analyze larger datasets and model more complex systems.\n\nThe new libraries give AI agents the tools to help researchers make discoveries faster than ever.\n\nRead All NVIDIA Announcements From SC26\n\nBringing Black Holes Into Focus\n\nSeeing a black hole takes a telescope the size of Earth. The Event Horizon Telescope links radio dishes worldwide, generating petabytes of data that can take months to process.\n\nWith NVIDIA cuPhoton.xBeam, a module within the cuPhoton Toolkit , black hole observations from the Event Horizon Telescope can now be correlated orders of magnitude faster than ever. Analysis that once took over a month now takes eight minutes.\n\nBy combining global radio dishes into Earth-sized aperture, cuPhoton delivers unprecedented astronomical imaging resolution. cuPhoton successfully correlated observations of powerful black hole jets J1924 and 3C279 in the night sky — making it a reality to reconstruct a Messier 87* black hole galaxy in real time.\n\nThe entire pipeline, from data loading and processing to visualization, runs on distributed multi-GPU systems or a compact NVIDIA DGX Spark system, helping scientists study how gas spirals inward under a black hole’s powerful gravitational pull. …"
    },
    "translated": false,
    "fetchedAt": "2026-11-16T21:13:16+00:00",
