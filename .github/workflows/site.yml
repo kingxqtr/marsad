@@ -1,6 +1,6 @@
-# Publishes www/ to GitHub Pages, and every 10 minutes fetches the newest items from the
-# official and community feeds (server/refresh.py) so the public site stays fresh with no
-# computer switched on. The researched Arabic/English stories come from the hourly Claude
+# Publishes www/ to GitHub Pages whenever main changes. The 12-hour Claude scheduled task
+# (7 AM and 7 PM UK time) edits www/index.html and pushes here. The old 10-minute feed
+# refresh for the legacy page is off; run it by hand with workflow_dispatch if needed. The researched Arabic/English stories come from the hourly Claude
 # cloud routine (see CLOUD_TASK.md), which pushes to main, or to a claude/** branch that
 # the "merge" job folds into main before republishing.
 name: Update and publish the site
@@ -8,8 +8,6 @@ name: Update and publish the site
 on:
   push:
     branches: [main, "claude/**"]
-  schedule:
-    - cron: "*/10 * * * *"   # every 10 minutes
   workflow_dispatch:
 
 permissions:
