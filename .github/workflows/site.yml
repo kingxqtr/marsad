@@ -1,84 +1,28 @@
-# Publishes www/ to GitHub Pages whenever main changes. The 12-hour Claude scheduled task
-# (7 AM and 7 PM UK time) edits www/index.html and pushes here. The old 10-minute feed
-# refresh for the legacy page is off; run it by hand with workflow_dispatch if needed.
-# A push to a claude/** branch is merged into main by the "merge" job before republishing.
-name: Update and publish the site
+# Publishes www/ (the single page index.html) to GitHub Pages whenever main changes.
+# News rounds (7 AM / 7 PM UK, Sonnet) edit www/index.html and push here.
+# Live Steam numbers come from steam.yml -> the steam-data branch.
+name: Publish the site
 
 on:
   push:
-    branches: [main, "claude/**"]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
-  contents: write   # save live.json and merge the routine's branches
-  actions: write    # start a publish run after a merge
+  contents: read
   pages: write
   id-token: write
 
+concurrency:
+  group: site
+  cancel-in-progress: false
+
 jobs:
-  merge:
-    if: github.event_name == 'push' && startsWith(github.ref, 'refs/heads/claude/')
-    runs-on: ubuntu-latest
-    concurrency:
-      group: merge
-      cancel-in-progress: false
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-          fetch-depth: 0
-      - name: Merge the cloud routine's update into main and republish
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          git config user.name "marsad-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          BR="${GITHUB_REF#refs/heads/}"
-          git fetch origin "$BR"
-          git merge --no-edit -X theirs "origin/$BR"
-          git push origin HEAD:main
-          git push origin --delete "$BR" || true
-          gh workflow run site.yml --ref main
-
   build:
-    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    concurrency:
-      group: site
-      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
-
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-
-      - name: Fetch the latest news from the official and community sources
-        if: github.event_name != 'push'
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: |
-          if [ -n "$ANTHROPIC_API_KEY" ]; then
-            pip install --quiet anthropic   # optional: writes the Arabic text for new items
-          else
-            export MARSAD_TRANSLATE=0
-          fi
-          python3 server/refresh.py
-
-      - name: Save the new items
-        if: github.event_name != 'push'
-        run: |
-          git config user.name "marsad-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add www/data/live.json
-          if ! git diff --cached --quiet; then
-            git commit -m "News feed refresh"
-            git pull --rebase --autostash origin main
-            git push origin HEAD:main
-          fi
-
       - uses: actions/configure-pages@v5
-
       - uses: actions/upload-pages-artifact@v3
         with:
           path: www
