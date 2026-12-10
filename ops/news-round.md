@@ -13,6 +13,9 @@ Site: https://kingxqtr.github.io/marsad/ — repo `kingxqtr/marsad`, page `www/i
 
 ## Rules (owner's instructions)
 - Verified items only: fetch real pages, never invent. Arabic and English for everything.
+- How to read the web: use the WebSearch tool (mode "standard") to find each page, then
+  WebFetch the exact URL a search result gave (WebFetch refuses URLs no search returned,
+  even official ones). Never use curl or the shell for web pages: the shell proxy blocks them.
 - Every time shown on the page is 12-hour (AM/PM, ص/م). Keep `fix12()` and `hour12:true`.
 - Times are for the owner's device time zone (Belfast, Europe/London).
 

@@ -61,16 +61,20 @@ def dispatch_next():
     (GitHub's own cron for this workflow is only a backup)."""
     token, repo = os.environ.get("GITHUB_TOKEN"), os.environ.get("GITHUB_REPOSITORY")
     if not token or not repo:
-        return
+        return True
     req = urllib.request.Request(
         f"https://api.github.com/repos/{repo}/actions/workflows/steam.yml/dispatches",
         data=json.dumps({"ref": "main"}).encode(), method="POST",
         headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"})
-    try:
-        urllib.request.urlopen(req, timeout=20)
-        print("next run dispatched", flush=True)
-    except Exception as ex:
-        print("dispatch error:", ex, flush=True)
+    for attempt in range(5):
+        try:
+            urllib.request.urlopen(req, timeout=20)
+            print("next run dispatched", flush=True)
+            return True
+        except Exception as ex:
+            print("dispatch error:", ex, "attempt", attempt + 1, flush=True)
+            time.sleep(5 * (attempt + 1))
+    return False
 
 
 end = time.time() + RUN_SECONDS
@@ -79,8 +83,9 @@ while True:
     started = time.time()
     tick()
     if not dispatched and time.time() + 180 > end:
-        dispatch_next()  # queues behind this run (same concurrency group)
-        dispatched = True
+        # queues behind this run (same concurrency group); retried every
+        # minute until it succeeds so a GitHub hiccup never breaks the chain
+        dispatched = dispatch_next()
     if time.time() + 60 > end:
         break
     time.sleep(max(1, 60 - (time.time() - started)))

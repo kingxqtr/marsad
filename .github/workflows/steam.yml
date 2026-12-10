@@ -10,6 +10,9 @@ on:
   schedule:
     - cron: "*/15 * * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/steam_live.py, .github/workflows/steam.yml]
 
 permissions:
   contents: write
