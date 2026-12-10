@@ -66,7 +66,7 @@ def dispatch_next():
         f"https://api.github.com/repos/{repo}/actions/workflows/steam.yml/dispatches",
         data=json.dumps({"ref": "main"}).encode(), method="POST",
         headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"})
-    for attempt in range(5):
+    for attempt in range(3):
         try:
             urllib.request.urlopen(req, timeout=20)
             print("next run dispatched", flush=True)
@@ -82,7 +82,7 @@ dispatched = False
 while True:
     started = time.time()
     tick()
-    if not dispatched and time.time() + 180 > end:
+    if not dispatched:
         # queues behind this run (same concurrency group); retried every
         # minute until it succeeds so a GitHub hiccup never breaks the chain
         dispatched = dispatch_next()
