@@ -23,6 +23,14 @@ Site: https://kingxqtr.github.io/marsad/ — repo `kingxqtr/marsad`, page `www/i
 - Every tab with new verified news, events and ongoing items (full item-specific details
   in ar and en, plus source and date). The `DETX` block holds expanded details keyed by
   English title. Archive keeps 90 days, newest first; items older than 90 days are removed.
+- «اشرح أكثر» (owner's rule): EVERY new news item, upcoming event and ongoing item you add
+  must also get an in-depth explanation of that exact item: add `ex` (Arabic) on the item and
+  `ex` inside its `en` object (English), 5–9 plain-text sentences each, deeper than `details`
+  (what it is, background, what exactly happens or changed, practical meaning for the reader,
+  when/where). Same accuracy rules: facts only from the source page or well-established
+  knowledge; say plainly what the source doesn't state; 12-hour times. Older items need no
+  explanation. Existing explanations also live in the `EXPL` object (key `i:`/`e:`/`o:` +
+  English title or name) — keep it; drop entries whose item was removed.
 - City tab «فعاليات المدن» for all seven cities (doha, belfast, dublin, manchester,
   glasgow, edinburgh, saudi; items carry a `city` field), incl. Christmas markets.
   Re-verify upcoming city events; mark times approximate when the source gives no hour.
