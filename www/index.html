@@ -552,7 +552,7 @@ const _l2=x=>x.replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d));
 function fix12(s){if(typeof s!=='string'||s.indexOf(':')<0)return s;
   return s.replace(/(^|[^\d:٠-٩.,])((?:[01]?\d|2[0-3])|(?:[٠١]?[٠-٩]|٢[٠-٣])):([0-5]\d|[٠-٥][٠-٩])(?![\d:٠-٩])/g,(m,pre,h,mi,off,str)=>{
     const rest=str.slice(off+m.length,off+m.length+14);
-    if(/^\s*(?:a\.?m|p\.?m|صباح|مساء|ظهر|عصر|ليل|فجر|دقيق|ثاني|min|sec)/i.test(rest)||/^\s*[صم](?![؀-ۿ])/.test(rest))return m;
+    if(/^\s*(?:a\.?m|p\.?m|صباح|مساء|ظهر|عصر|ليل|فجر|دقيق|ثاني|min|sec)/i.test(rest)||/^\s*[صم](?![ء-ۿ])/.test(rest))return m;
     const arD=/[٠-٩]/.test(h+mi),H=+_l2(h),M=_l2(mi),ar=lang==='ar',h12=H%12||12;let out=h12+':'+M;if(arD)out=arNum(out);
     return pre+out+' '+(ar?(H<12?'ص':'م'):(H<12?'AM':'PM'))})}
 const L=(o,f)=>{if(lang==='en'&&o.en){if(o.en[f])return fix12(o.en[f]);if(f==='title'&&o.en.name)return fix12(o.en.name)}return fix12(o[f])};
@@ -613,7 +613,7 @@ const PRICES=[
 ];
 const OFFICIAL=['Once Human الرسمي','Dev Blog — Once Human','OpenAI','Anthropic','Google','Google DeepMind','AION 2 الرسمي','Star Citizen','NeurIPS','Amazon','Meta','Mistral','xAI','Perplexity','Microsoft AI','PlayStation Blog','Moonshot AI','Oracle'];
 const MEDIA=['Gematsu','Techzine','AlphaSignal','9to5Mac','Massively Overpowered','CNBC','TechCrunch','VentureBeat','Fortune','Al Jazeera','Wikipedia','SC Focus','Massively OP','Final Weapon','Eyssen AI','AI Weekly','LLM Stats','Slash Digital','Reuters','Bloomberg','Axios','Engadget','The Decoder','9to5Google','GameSpot','Vice','Euronews','GeekWire','SecurityWeek','The Irish Times','The Canadian Press','CoinDesk','Yahoo Finance','The Information','The Star','TNW','PYMNTS','BetaKit','MarkTechPost','Mein-MMO','GamesRadar+','Glasgow Life','Belfast City Council','Dublin.ie','Thinking Machines','MMOHuts','Inven Global','PC Games','JEU.VIDEO','Interesting Engineering','Seoul Economic Daily','The Neuron','MLQ.ai','Game8','HappyGamer','TeslaNorth','KBTX','Texas Tribune','Tech Insider','Sources (Alex Heath)','The Impound','Push Square','VGC','PC Gamer','Bleeding Cool','Beacon','How To Video Game'];
-const kindOf=src=>{const p=String(src||'').split(' / ').map(x=>x.trim());return p.some(x=>OFFICIAL.includes(x))?'official':p.some(x=>MEDIA.includes(x))?'media':'community'};
+const kindOf=src=>{const p=String(src||'').split(' / ').map(x=>x.trim());if(/\((?:رسمي|official)\)/i.test(src||''))return'official';return p.some(x=>OFFICIAL.includes(x))?'official':p.some(x=>MEDIA.includes(x))?'media':'community'};
 /* round 9.43 (evening 30 Nov) merged against live 1796022902-6717; La Clique and 9.42 comment intentionally replaced */
 const DEFAULT_WATCH=['Polaris','Hull C','Hull B','Carrack','Constellation','Hornet','Avenger','Cutlass','Hermes','Gardener','Claude Code','Isles of Abyss','Nyx'];
 const CHANGELOG=[
@@ -1811,6 +1811,7 @@ const REFRESH_MS=60*60*1000,RETENTION_DAYS=90,LIVE_WINDOW=6*36e5;
 const PAGE_SIZE=10;let page=1;
 let bossAuto={},a2Sub='news',items=[],seen=new Set(),converted=new Set(),favs=new Set(),watch=[...DEFAULT_WATCH],digests={},activeTab='all',co='',sinceKeys=new Set(),sinceEv=0,sinceT=0,sinceOff=false,tlSel='',cmp=new Set(),bossKill={},a2Flip=0,a2Al=new Set(['siege','exec','nahma']),a2Fired=new Set(),bossNoted=new Set(),a2AlNext=0,a2AlList=[],filter='all',query='',srcFilter='',sortMode='new',soundOn=true,calMode=false,calMonth=null,calSel=null,nextRefreshAt=Date.now()+REFRESH_MS,refreshing=false;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const srcBase=s=>String(s||'').split(/\s+\(|\s+\/\s+/)[0].trim(),srcKey=s=>srcBase(s).toLowerCase();
 const keyOf=it=>(it.url||'').replace(/\/+$/,'').toLowerCase()+'|'+(it.date||'');
 const evKey=e=>e.tab+(e.city?':'+e.city:'')+'|'+e.at;
 const fmtDate=iso=>new Date(iso+'T12:00:00').toLocaleDateString(LOC(),{day:'numeric',month:'long',year:'numeric'});
@@ -1927,7 +1928,7 @@ function hl(s){const q=query.trim();if(!q)return esc(s);return String(s??'').spl
 function visible(){
   const q=query.trim().toLowerCase();
   const inFilter=i=>{const b=bucket(i.date);if(filter==='mine')return matchesWatch(i);if(filter==='imp')return isImp(i);if(filter==='since')return sinceKeys.has(keyOf(i));if(filter==='fav')return favs.has(keyOf(i));return filter==='all'||b===filter||(filter==='week'&&b==='today')||(filter==='month'&&(b==='today'||b==='week'))};
-  let list=items.filter(inTab).filter(i=>activeTab!=='ai'||!co||coMatch(i,co)).filter(inFilter).filter(i=>!srcFilter||i.source===srcFilter).filter(i=>!q||[L(i,'title'),L(i,'summary'),L(i,'details'),L(i,'source'),i.title,i.summary].join(' ').toLowerCase().includes(q));
+  let list=items.filter(inTab).filter(i=>activeTab!=='ai'||!co||coMatch(i,co)).filter(inFilter).filter(i=>!srcFilter||srcKey(i.source)===srcFilter).filter(i=>!q||[L(i,'title'),L(i,'summary'),L(i,'details'),L(i,'source'),i.title,i.summary].join(' ').toLowerCase().includes(q));
   if(sortMode==='old')list.sort((a,b)=>a.date.localeCompare(b.date));else if(sortMode==='src')list.sort((a,b)=>L(a,'source').localeCompare(L(b,'source'))||b.date.localeCompare(a.date));else list.sort((a,b)=>b.date.localeCompare(a.date));
   return list;
 }
@@ -1957,15 +1958,15 @@ function applyStatic(){
   document.getElementById('langAr').setAttribute('aria-pressed',lang==='ar');document.getElementById('langEn').setAttribute('aria-pressed',lang==='en');
   document.getElementById('soundBtn').setAttribute('aria-pressed',soundOn);document.getElementById('sortSel').value=sortMode;
   if(!refreshing)document.getElementById('statusText').textContent=PUBLISHED?t('pubStatus'):t('ready');
-  if(PUBLISHED){document.getElementById('lastUpdate').textContent=fmtDate(CHANGELOG[0].d)+' · v'+CHANGELOG[0].v;document.querySelector('#refreshBtn span').textContent=t('pubRefresh')}
+  if(PUBLISHED){const lm=new Date(document.lastModified),lmOk=!isNaN(lm)&&Date.now()-lm>5000&&ymd(lm)===CHANGELOG[0].d,lmOld=lmOk&&Date.now()-lm>13*36e5,lu=document.getElementById('lastUpdate');lu.textContent=fmtDate(CHANGELOG[0].d)+(lmOk?' · '+fmtTime(lm):'')+' · v'+CHANGELOG[0].v+(lmOld?' · '+(lang==='ar'?'متأخر':'Late'):'');lu.style.color=lmOld?'var(--warn-text)':'';document.querySelector('#refreshBtn span').textContent=t('pubRefresh')}
   renderTicker();document.getElementById('changelog').innerHTML=CHANGELOG.map(c=>`<li><b>v${c.v}</b> · ${new Date(c.d+'T12:00:00').toLocaleDateString(LOC(),{day:'numeric',month:'short'})} — ${esc(fix12(c[lang]))}</li>`).join('');
 }
 function render(){
   prune();
   document.getElementById('tabs').innerHTML=TABV.map(tb=>{const mine=items.filter(i=>tb.id==='all'||i.tab===tb.id);const unread=mine.some(i=>isFresh(i));return`<button class="tab" role="tab" aria-selected="${tb.id===activeTab}" data-tab="${tb.id}"><span>${tb.icon}</span>${esc(tabName(tb.id))}<span class="count">${N(mine.length)}</span>${unread?'<span class="unread"></span>':''}</button>`}).join('');
-  const sel=document.getElementById('srcSel'),sources=[...new Set(items.filter(inTab).map(i=>i.source))].sort();
+  const sel=document.getElementById('srcSel'),sources=[...new Set(items.filter(inTab).map(i=>srcKey(i.source)))].filter(Boolean).sort();
   if(srcFilter&&!sources.includes(srcFilter))srcFilter='';
-  sel.innerHTML=`<option value="">${t('allSources')}</option>`+sources.map(s=>`<option value="${esc(s)}" ${s===srcFilter?'selected':''}>${esc(L(items.find(i=>i.source===s),'source'))}</option>`).join('');
+  sel.innerHTML=`<option value="">${t('allSources')}</option>`+sources.map(s=>`<option value="${esc(s)}" ${s===srcFilter?'selected':''}>${esc(srcBase(L(items.find(i=>srcKey(i.source)===s),'source')))}</option>`).join('');
   applySub();renderSince();renderBoard();renderUpcoming();renderWatch();renderDigest();renderCo();
   const list=visible(),plain=filter==='all'&&!query.trim()&&!srcFilter&&sortMode==='new';
   const feat=plain?list.slice(0,3):[],rest=list;
@@ -1986,7 +1987,7 @@ function renderPager(pages){const el=document.getElementById('pager');if(pages<=
 function groupByMonth(list){
   if(sortMode==='src')return list.map(i=>cardHTML(i,false)).join('');
   let out='',cur='';
-  for(const i of list){const m=i.date.slice(0,7);if(m!==cur){cur=m;const d=new Date(i.date+'T12:00:00'),n=list.filter(x=>x.date.slice(0,7)===m).length;out+=`<div class="month">${d.toLocaleDateString(LOC(),{month:'long',year:'numeric'})}<span>${t('newsCount')(n)}</span></div>`}out+=cardHTML(i,false)}
+  for(const i of list){const m=i.date.slice(0,7);if(m!==cur){cur=m;const d=new Date(i.date+'T12:00:00'),n=list.filter(x=>x.date.slice(0,7)===m).length;out+=`<div class="month">${d.toLocaleDateString(LOC(),{month:'long',year:'numeric'})} <span>${t('newsCount')(n)}</span></div>`}out+=cardHTML(i,false)}
   return out;
 }
 const pbarW=o=>{const v=parseFloat(String(o).replace(/[^0-9.]/,''))||0.3;return Math.round(Math.max(6,Math.min(100,(Math.log10(v)-Math.log10(0.3))/(Math.log10(50)-Math.log10(0.3))*100)))};
@@ -2017,7 +2018,7 @@ function renderBrief(){
   const el=document.getElementById('brief');el.innerHTML=html;
   if(!reduceMotion())el.querySelectorAll('.num').forEach(countUp);
 }
-function countUp(el){const to=Number(el.dataset.n)||0;if(to<2)return;const t0=performance.now(),dur=700;const step=now=>{const p=Math.min(1,(now-t0)/dur),e=1-Math.pow(1-p,3);el.textContent=N(Math.round(to*e));if(p<1)requestAnimationFrame(step)};el.textContent=N(0);requestAnimationFrame(step)}
+function countUp(el){const to=Number(el.dataset.n)||0;if(to<2)return;const t0=performance.now(),dur=700;const step=now=>{const p=Math.max(0,Math.min(1,(now-t0)/dur)),e=1-Math.pow(1-p,3);el.textContent=N(Math.round(to*e));if(p<1)requestAnimationFrame(step)};el.textContent=N(0);requestAnimationFrame(step)}
 function fmtLeft(ms){if(ms<=0)return t('live');const d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5);return d>0?`${N(d)} ${t('bDays')}${h?` ${N(h)} ${t('bHours')}`:''}`:hms(ms)}
 function tick(){
   const c=document.getElementById('countdown');if(c)c.textContent=hms(nextRoundMs());
@@ -2054,7 +2055,7 @@ function ogDet(o){const a=lang==='ar';return `${a?'يبدأ':'Starts'}: ${qatar(
 function renderOngoing(){
   const el=document.getElementById('ongoing'),now=Date.now();
   const list=calMode?[]:ONGOING.filter(o=>(activeTab==='all'||o.tab===activeTab)&&(activeTab!=='ct'||o.city===ctSub)&&new Date(o.end)>now).sort((a,b)=>new Date(a.end)-new Date(b.end));
-  const html=list.length?`<div class="subh"><span>${t('ongoing')}</span><small>${N(list.length)}</small></div><div class="ong">${list.map(o=>{const st=new Date(o.start).getTime(),en=new Date(o.end).getTime(),started=now>=st,pct=started?Math.max(2,Math.min(100,Math.round((now-st)/(en-st)*100))):0;
+  const html=list.length?`<div class="subh"><span>${t('ongoing')}</span><small>${N(list.length)}</small></div><div class="ong">${list.map(o=>{const st=new Date(o.start).getTime(),en=new Date(o.end).getTime(),started=now>=st,pct=started?(now>=en?100:Math.max(2,Math.min(99,Math.floor((now-st)/(en-st)*100)))):0;
     const oi=ONGOING.indexOf(o),ox=ogEx[oi];return`<div class="og ${ogOpen.has(oi)?'open':''}" data-og="${oi}" style="--tabcolor:${tabColor(o.tab)}"><div class="t"><b>${activeTab==='all'?tabIcon(o.tab)+' ':''}${esc(L(o,'name'))}</b><span>${started?N(pct)+'%':''}</span></div><div class="bar"><i style="width:${pct}%"></i></div><div class="m"><span>${started?t('left'):t('startsIn')}: <b class="lv" data-end="${started?o.end:o.start}"></b></span><span>${t('ends')} ${qatar(o.end)}${o.approx?' — '+t('approx'):''}</span></div>${o.note&&B(o.note)?`<div class="m" style="margin-top:4px">${esc(B(o.note))}</div>`:''}
 <div class="dt">${esc(ogDet(o)).replace(/\n/g,'<br>')}<div class="dfoot">📅 ${qatar(o.start)} → ${qatar(o.end)} ${tzLbl()} · ${o.approx?esc(t('approx')):'✓'}${o.url?` · <a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(t('origSource'))}</a>`:''}</div></div>
 ${exBox(o,'o',ox?'show':'')}
