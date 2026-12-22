@@ -576,8 +576,10 @@ function srcEn(s){if(!/[ء-ي]/.test(s||''))return s;
   let o=SRC_EN.reduce((x,r)=>x.replace(r[0],r[1]),s.replace(/[٠-٩]+/g,_l2));
   if(/[ء-ي]/.test(o))o=o.replace(/\s*\([^)]*[ء-ي][^)]*\)/g,'').trim();
   return !o||/[ء-ي]/.test(o)?s:o}
-const L=(o,f)=>{if(lang==='en'){if(o.en){if(o.en[f])return fix12(o.en[f]);if(f==='title'&&o.en.name)return fix12(o.en.name)}if(f==='source')return srcEn(o[f])}return fix12(o[f])};
-const B=o=>fix12(typeof o==='string'?o:(o[lang]||o.ar));
+/* Prices keep their order inside Arabic text: "$8/$40", not "40$/8$" (same rule in the iPhone app) */
+const ltrP=s=>lang==='ar'&&typeof s==='string'&&/[$£€]/.test(s)?s.replace(/\+?[$£€]\d+(?:[.,]\d+)*(?:\s?[\/–-]\s?[$£€]?\d+(?:[.,]\d+)*)*/g,'\u2066$&\u2069'):s;
+const L=(o,f)=>{if(lang==='en'){if(o.en){if(o.en[f])return fix12(o.en[f]);if(f==='title'&&o.en.name)return fix12(o.en.name)}if(f==='source')return srcEn(o[f])}return ltrP(fix12(o[f]))};
+const B=o=>ltrP(fix12(typeof o==='string'?o:(o[lang]||o.ar)));
 
 const TABS=[
  {id:'oh',name:'Once Human',icon:'🧟',color:'var(--c-oh)',query:'Once Human game (NetEase / Starry Studio) — patch notes, version updates, events, console version, seasons, dev blogs'},
@@ -2163,7 +2165,7 @@ function hl(s){const q=query.trim();if(!q)return esc(s);return String(s??'').spl
 function visible(){
   const q=query.trim().toLowerCase();
   const inFilter=i=>{const b=bucket(i.date);if(filter==='mine')return matchesWatch(i);if(filter==='imp')return isImp(i);if(filter==='since')return sinceKeys.has(keyOf(i));if(filter==='fav')return favs.has(keyOf(i));return filter==='all'||b===filter||(filter==='week'&&b==='today')||(filter==='month'&&(b==='today'||b==='week'))};
-  let list=items.filter(inTab).filter(i=>activeTab!=='ai'||!co||coMatch(i,co)).filter(inFilter).filter(i=>!srcFilter||srcKey(i.source)===srcFilter).filter(i=>!q||[L(i,'title'),L(i,'summary'),L(i,'details'),L(i,'source'),i.title,i.summary].join(' ').toLowerCase().includes(q));
+  let list=items.filter(inTab).filter(i=>activeTab!=='ai'||!co||coMatch(i,co)).filter(inFilter).filter(i=>!srcFilter||srcKey(i.source)===srcFilter).filter(i=>!q||[L(i,'title'),L(i,'summary'),L(i,'details'),L(i,'source'),i.title,i.summary].join(' ').replace(/[\u2066\u2069]/g,'').toLowerCase().includes(q));
   if(sortMode==='old')list.sort((a,b)=>a.date.localeCompare(b.date));else if(sortMode==='src')list.sort((a,b)=>L(a,'source').localeCompare(L(b,'source'))||b.date.localeCompare(a.date));else list.sort((a,b)=>b.date.localeCompare(a.date));
   return list;
 }
