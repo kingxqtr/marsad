@@ -549,13 +549,34 @@ const N=n=>lang==='ar'?arNum(n):String(n);
 const LOC=()=>lang==='ar'?'ar-EG':'en-GB';
 /* 12-hour clock everywhere: converts HH:MM in any displayed text to AM/PM (ص/م) */
 const _l2=x=>x.replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d));
+/* "3:00–4:30 PM", "5:00, 7:00 and 9:00 PM": a time without its own AM/PM takes it from the next one (same rule in scripts/app_feed.js) */
+const _nxT=/^\s*(?:[–—-]|to\b|until\b|and\b|or\b|إلى|حتى|أو|و|[,،]\s*(?:and\b|or\b|أو|و)?)\s*([\d٠-٩]{1,2})(?::([\d٠-٩]{2}))?(?![\d:٠-٩])\s*(a\.?m\b|p\.?m\b|[صم](?![ء-ي])|صباح|مساء|ظهر|عصر|ليل|فجر)?/i;
+function half(h,mi,after){const x=_nxT.exec(after);if(!x||h<1||h>12)return null;
+  const H=+_l2(x[1]),M=x[2]?+_l2(x[2]):0;let pm,n;if(H<1||H>12)return null;
+  if(x[3])pm=/^(?:a|ص|فجر)/i.test(x[3])?false:/^ليل/.test(x[3])?H%12>4:true;
+  else if(!x[2]||!(n=half(H,M,after.slice(x[0].length))))return null;else pm=n.pm;
+  const same=h%12*60+mi<H%12*60+M;return{pm:same?pm:!pm,same}}
 function fix12(s){if(typeof s!=='string'||s.indexOf(':')<0)return s;
   return s.replace(/(^|[^\d:٠-٩.,])((?:[01]?\d|2[0-3])|(?:[٠١]?[٠-٩]|٢[٠-٣])):([0-5]\d|[٠-٥][٠-٩])(?![\d:٠-٩])/g,(m,pre,h,mi,off,str)=>{
-    const rest=str.slice(off+m.length,off+m.length+14);
+    const rest=str.slice(off+m.length,off+m.length+90);
     if(/^\s*(?:a\.?m|p\.?m|صباح|مساء|ظهر|عصر|ليل|فجر|دقيق|ثاني|min|sec)/i.test(rest)||/^\s*[صم](?![ء-ۿ])/.test(rest))return m;
-    const arD=/[٠-٩]/.test(h+mi),H=+_l2(h),M=_l2(mi),ar=lang==='ar',h12=H%12||12;let out=h12+':'+M;if(arD)out=arNum(out);
-    return pre+out+' '+(ar?(H<12?'ص':'م'):(H<12?'AM':'PM'))})}
-const L=(o,f)=>{if(lang==='en'&&o.en){if(o.en[f])return fix12(o.en[f]);if(f==='title'&&o.en.name)return fix12(o.en.name)}return fix12(o[f])};
+    const arD=/[٠-٩]/.test(h+mi),H=+_l2(h),M=_l2(mi),ar=lang==='ar',h12=H%12||12,n=half(H,+M,rest);if(n&&n.same)return m;
+    const pm=n?n.pm:H>11;let out=h12+':'+M;if(arD)out=arNum(out);
+    return pre+out+' '+(ar?(pm?'م':'ص'):(pm?'PM':'AM'))})}
+/* Source notes the rounds write in Arabic («(مجتمع)», «عبر X»), shown in English (same table in scripts/app_feed.js) */
+const SRC_EN=[[/يناير/g, 'January'], [/فبراير/g, 'February'], [/مارس/g, 'March'], [/أبريل/g, 'April'], [/مايو/g, 'May'], [/يونيو/g, 'June'],
+  [/يوليو/g, 'July'], [/أغسطس/g, 'August'], [/سبتمبر/g, 'September'], [/أكتوبر/g, 'October'], [/نوفمبر/g, 'November'], [/ديسمبر/g, 'December'],
+  [/نسخة من معاينة (.+?) الرسمية/, "copy of $1's official preview"], [/نسخة من إشعار (.+?) الرسمي/, "copy of $1's official notice"],
+  [/إشعار (.+?) الرسمي/, 'official $1 notice'], [/محتوى برعاية/, 'content sponsored by'], [/سجل تغييرات ([^)]+)/, "$1's changelog"],
+  [/ملخص (\d+ [A-Z][a-z]+)/, '$1 digest'], [/إصدار (\d+ [A-Z][a-z]+)/, '$1 issue'], [/ملخص ثانوي/, 'secondary summary'], [/ثانوي/, 'secondary'],
+  [/طرف ثالث/, 'third party'], [/عنوان القائمة/, 'listing headline'], [/مجتمع/, 'community'], [/الرسمي|رسمي/, 'official'],
+  [/(^|[\s(])عبر(?=\s)/g, '$1via'], [/(^|[\s(])عن(?=\s)/g, '$1citing'], [/ و(?=[A-Z])/g, ' and '],
+  [/الوئام/, 'Al-Weeam'], [/الجزيرة/, 'Al Jazeera'], [/الشرق/, 'Al-Sharq'], [/واس/, 'SPA'], [/السعودية/, 'Saudi Arabia']];
+function srcEn(s){if(!/[ء-ي]/.test(s||''))return s;
+  let o=SRC_EN.reduce((x,r)=>x.replace(r[0],r[1]),s.replace(/[٠-٩]+/g,_l2));
+  if(/[ء-ي]/.test(o))o=o.replace(/\s*\([^)]*[ء-ي][^)]*\)/g,'').trim();
+  return !o||/[ء-ي]/.test(o)?s:o}
+const L=(o,f)=>{if(lang==='en'){if(o.en){if(o.en[f])return fix12(o.en[f]);if(f==='title'&&o.en.name)return fix12(o.en.name)}if(f==='source')return srcEn(o[f])}return fix12(o[f])};
 const B=o=>fix12(typeof o==='string'?o:(o[lang]||o.ar));
 
 const TABS=[

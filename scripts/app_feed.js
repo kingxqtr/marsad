@@ -62,17 +62,50 @@ var AR_DIGITS = '٠١٢٣٤٥٦٧٨٩';
 function arNum(n) { return String(n).replace(/\d/g, function (d) { return AR_DIGITS[d]; }); }
 function latin(x) { return x.replace(/[٠-٩]/g, function (d) { return AR_DIGITS.indexOf(d); }); }
 
+// Same rule as half() on the page. «3:00–4:30 PM» and «5:00, 7:00 and 9:00 PM»: a time without its own AM or PM
+// takes it from the next one in the range or list. Gives null when nothing after it settles the matter.
+var NEXT = /^\s*(?:[–—-]|to\b|until\b|and\b|or\b|إلى|حتى|أو|و|[,،]\s*(?:and\b|or\b|أو|و)?)\s*([\d٠-٩]{1,2})(?::([\d٠-٩]{2}))?(?![\d:٠-٩])\s*(a\.?m\b|p\.?m\b|[صم](?![ء-ي])|صباح|مساء|ظهر|عصر|ليل|فجر)?/i;
+function half(h, mi, after) {
+  var x = NEXT.exec(after); if (!x || h < 1 || h > 12) return null;
+  var H = +latin(x[1]), M = x[2] ? +latin(x[2]) : 0, pm, n; if (H < 1 || H > 12) return null;
+  if (x[3]) pm = /^(?:a|ص|فجر)/i.test(x[3]) ? false : /^ليل/.test(x[3]) ? H % 12 > 4 : true;
+  else if (!x[2] || !(n = half(H, M, after.slice(x[0].length)))) return null;
+  else pm = n.pm;
+  // A time that is not earlier than the next one belongs to the other half: «10:00–4:00 PM» starts in the morning.
+  var same = h % 12 * 60 + mi < H % 12 * 60 + M;
+  return { pm: same ? pm : !pm, same: same };
+}
+
 // Same rule as fix12() on the page: every clock time in the text becomes 12-hour.
 function fix12(s, lang) {
   if (typeof s !== 'string' || s.indexOf(':') < 0) return s;
   return s.replace(/(^|[^\d:٠-٩.,])((?:[01]?\d|2[0-3])|(?:[٠١]?[٠-٩]|٢[٠-٣])):([0-5]\d|[٠-٥][٠-٩])(?![\d:٠-٩])/g,
     function (m, pre, h, mi, off, str) {
-      var rest = str.slice(off + m.length, off + m.length + 14);
+      var rest = str.slice(off + m.length, off + m.length + 90);
       if (/^\s*(?:a\.?m|p\.?m|صباح|مساء|ظهر|عصر|ليل|فجر|دقيق|ثاني|min|sec)/i.test(rest) || /^\s*[صم](?![ء-ۿ])/.test(rest)) return m;
       var arD = /[٠-٩]/.test(h + mi), H = +latin(h), M = latin(mi), h12 = H % 12 || 12, out = h12 + ':' + M;
+      var n = half(H, +M, rest); if (n && n.same) return m;
+      var pm = n ? n.pm : H > 11;
       if (arD) out = arNum(out);
-      return pre + out + ' ' + (lang === 'ar' ? (H < 12 ? 'ص' : 'م') : (H < 12 ? 'AM' : 'PM'));
+      return pre + out + ' ' + (lang === 'ar' ? (pm ? 'م' : 'ص') : (pm ? 'PM' : 'AM'));
     });
+}
+
+// Same rule as srcEn() on the page: the notes the rounds add to a source name in Arabic, in English.
+var SRC_EN = [[/يناير/g, 'January'], [/فبراير/g, 'February'], [/مارس/g, 'March'], [/أبريل/g, 'April'], [/مايو/g, 'May'], [/يونيو/g, 'June'],
+  [/يوليو/g, 'July'], [/أغسطس/g, 'August'], [/سبتمبر/g, 'September'], [/أكتوبر/g, 'October'], [/نوفمبر/g, 'November'], [/ديسمبر/g, 'December'],
+  [/نسخة من معاينة (.+?) الرسمية/, "copy of $1's official preview"], [/نسخة من إشعار (.+?) الرسمي/, "copy of $1's official notice"],
+  [/إشعار (.+?) الرسمي/, 'official $1 notice'], [/محتوى برعاية/, 'content sponsored by'], [/سجل تغييرات ([^)]+)/, "$1's changelog"],
+  [/ملخص (\d+ [A-Z][a-z]+)/, '$1 digest'], [/إصدار (\d+ [A-Z][a-z]+)/, '$1 issue'], [/ملخص ثانوي/, 'secondary summary'], [/ثانوي/, 'secondary'],
+  [/طرف ثالث/, 'third party'], [/عنوان القائمة/, 'listing headline'], [/مجتمع/, 'community'], [/الرسمي|رسمي/, 'official'],
+  [/(^|[\s(])عبر(?=\s)/g, '$1via'], [/(^|[\s(])عن(?=\s)/g, '$1citing'], [/ و(?=[A-Z])/g, ' and '],
+  [/الوئام/, 'Al-Weeam'], [/الجزيرة/, 'Al Jazeera'], [/الشرق/, 'Al-Sharq'], [/واس/, 'SPA'], [/السعودية/, 'Saudi Arabia']];
+function srcEn(s) {
+  if (!/[ء-ي]/.test(s || '')) return s;
+  var o = SRC_EN.reduce(function (x, r) { return x.replace(r[0], r[1]); }, s.replace(/[٠-٩]+/g, latin));
+  // A note nobody has translated yet is left out rather than shown in Arabic.
+  if (/[ء-ي]/.test(o)) o = o.replace(/\s*\([^)]*[ء-ي][^)]*\)/g, '').trim();
+  return !o || /[ء-ي]/.test(o) ? s : o;
 }
 
 function text(v, lang) { return typeof v === 'string' ? fix12(v, lang).trim() : ''; }
@@ -145,7 +178,7 @@ function buildFeed(html, prev, nowIso) {
     if (!id) { skipped++; return; }
     var o = { id: id, tab: n.tab, date: n.date.slice(0, 10), source: n.source || '—', kind: kindOf(n.source), url: webUrl(n.url),
       ar: block('ar', n.title, n.summary, dx ? dx.ar : n.details, ex.ar), en: block('en', enTitle, en.summary || n.summary, dx ? dx.en : (en.details || n.details), ex.en) };
-    if (en.source && en.source !== n.source) o.sourceEn = en.source;
+    var es = en.source || srcEn(o.source); if (es !== o.source) o.sourceEn = es;
     if (n.city) o.city = n.city;
     if (n.imp !== undefined ? n.imp : (IMP_RE.test(enTitle) && !IMP_NO.test(enTitle))) o.imp = true;
     if (n.tab === 'ai') {
@@ -166,7 +199,7 @@ function buildFeed(html, prev, nowIso) {
     if (!id) { skipped++; return; }
     var o = { id: id, tab: e.tab, at: at, source: e.source || '—', kind: kindOf(e.source), url: webUrl(e.url),
       ar: block('ar', e.name, e.summary, dx ? dx.ar : e.details, ex.ar), en: block('en', enName, en.summary || e.summary, dx ? dx.en : (en.details || e.details), ex.en) };
-    if (en.source && en.source !== e.source) o.sourceEn = en.source;
+    var es = en.source || srcEn(o.source); if (es !== o.source) o.sourceEn = es;
     if (e.city) o.city = e.city;
     if (e.approx) o.approx = true;
     events.push(o);
@@ -182,6 +215,7 @@ function buildFeed(html, prev, nowIso) {
     if (!id) { skipped++; return; }
     var o = { id: id, tab: g.tab, start: st, end: end, source: g.source || '', kind: kindOf(g.source), url: webUrl(g.url),
       ar: block('ar', g.name, note ? note.ar : '', g.details, ex.ar), en: block('en', enName, note ? note.en : '', en.details || g.enDetails || g.details, ex.en) };
+    var es = en.source || srcEn(o.source); if (es !== o.source) o.sourceEn = es;
     if (g.city) o.city = g.city;
     if (g.approx) o.approx = true;
     ongoing.push(o);
