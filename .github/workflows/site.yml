@@ -1,6 +1,7 @@
 # Publishes www/ (the single page index.html) to GitHub Pages whenever main changes.
 # News rounds (7 AM / 7 PM UK, Sonnet) edit www/index.html and push here.
 # Live Steam numbers come from steam.yml -> the steam-data branch.
+# Each deploy also publishes data/app.json and data/widget.json, which the iPhone app reads.
 name: Publish the site
 
 on:
@@ -22,6 +23,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # Read out of index.html by scripts/app_feed.js. This step never stops the site from
+      # deploying: if the feed cannot be built, the last published one is kept.
+      - name: Build the iPhone app's data feed
+        continue-on-error: true
+        run: |
+          mkdir -p www/data /tmp/prev
+          for f in app.json widget.json; do
+            curl -fsSL --retry 2 --max-time 60 -o "/tmp/prev/$f" "https://kingxqtr.github.io/marsad/data/$f" || rm -f "/tmp/prev/$f"
+          done
+          if ! node scripts/app_feed.js www/index.html www/data /tmp/prev/app.json; then
+            echo "::warning::The app feed could not be built; keeping the last published one."
+            cp /tmp/prev/*.json www/data/
+          fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -5,3 +5,6 @@ __pycache__/
 # marsad-ships report work files
 marsad-ships-work/
 .image-cache/
+
+# made on every deploy by scripts/app_feed.js
+www/data/
