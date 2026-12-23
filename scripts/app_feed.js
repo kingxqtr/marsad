@@ -229,6 +229,8 @@ function buildFeed(html, prev, nowIso) {
   });
   var PRICES = (constant(src, 'PRICES', true) || []).map(function (p) { return { n: p.n, c: p.c, i: p.i, o: p.o, note: pair(p.note) }; });
   var CITIES = (constant(src, 'CITIES', true) || []).map(function (c) { return { id: c[0], ar: c[1], en: c[2] }; });
+  var MER = /let\s+ohMer\s*=[^\n]*?\|\|\s*Date\.UTC\(([\d,\s]+)\)/.exec(src);
+  var merchantAt = MER ? Date.UTC.apply(null, MER[1].split(',').map(Number)) : 0;
   function timer(r) {
     var o = { id: r.id, icon: r.icon || '', times: r.times || [], dur: r.dur || 0 };
     ['name', 'sub', 'sched', 'desc', 'note'].forEach(function (k) { var v = pair(r[k]); if (v) o[k] = v; });
@@ -237,7 +239,15 @@ function buildFeed(html, prev, nowIso) {
     if (r.main) o.main = true;
     if (r.unsure) o.unsure = true;
     if (r.src) o.src = r.src;
-    if (r.cal) o.manual = true;
+    if (r.cal && merchantAt) {
+      // The dashboard starts the merchant from a set countdown (ohMer) that repeats every 7 days. The app gets the
+      // same moment as a weekly timer in the Europe server's clock (UTC), so it counts down without being set by hand.
+      var at = new Date(merchantAt), two = function (n) { return String(n).padStart(2, '0'); };
+      o.days = [at.getUTCDay()]; o.times = [two(at.getUTCHours()) + ':' + two(at.getUTCMinutes())];
+      o.anchor = merchantAt; o.everyDays = 7;
+      // The app no longer asks for the countdown, so the sentence about copying it is left out.
+      if (o.desc) o.desc = { ar: o.desc.ar.replace(/\s*انسخ العد التنازلي.*$/, ''), en: o.desc.en.replace(/\s*Copy the countdown.*$/, '') };
+    } else if (r.cal) o.manual = true;
     if (r.list) o.list = true;
     return o;
   }
