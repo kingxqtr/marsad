@@ -421,6 +421,17 @@ body[class*="season-"] .masthead .brand,body[class*="season-"] .masthead .brand 
 body[class*="season-"] .masthead .status{color:var(--ink)}
 @media (max-width:600px){body[class*="season-"] .masthead{padding-top:48px;padding-bottom:70px}.sz-scene{height:70px}.sz-lan{height:110px}}
 @media (prefers-reduced-motion:reduce){.sl,.lan,.lan .glow,.sz-badge,.sz-star,.sz-win{animation:none!important}}
+.lk{position:absolute!important;inset:0;z-index:0!important;overflow:hidden;pointer-events:none}.lk svg{position:absolute;inset:0;width:100%;height:100%}
+body.season-space .masthead{position:relative;overflow:hidden;border-radius:16px;border-bottom:0!important;padding:34px 22px 130px!important;isolation:isolate}body.season-space .masthead>*:not(.lk){position:relative;z-index:1}
+.lk-page{position:fixed!important;inset:0;z-index:-1!important}
+@keyframes lkTw{50%{opacity:.25}}@keyframes lkShip{from{transform:translate(-320px,90px) rotate(-8deg)}to{transform:translate(1300px,-140px) rotate(-8deg)}}@keyframes lkMoon{50%{transform:translate(16px,-10px)}}
+.lk-tw{animation:lkTw 4s infinite}.lk-ship{animation:lkShip 26s linear infinite;animation-delay:-9s}.lk-moon{animation:lkMoon 20s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.lk *{animation:none!important}}
+body.season-space .masthead{color:#fff;background:#081427}body.season-space .masthead h1 span,body.season-space .masthead h1 em{color:#A9D2F7}
+body.season-space .masthead .lk::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,20,39,.3),transparent 60%)}
+body.season-space .lk-page{opacity:.24}body.season-space .lk-page svg>rect:first-of-type,body.season-space .lk-page svg>ellipse{display:none}body.season-space .lk-page svg>g[fill='#fff'],body.season-space .lk-page .lk-ship path{fill:#1B5FA3}
+@media(max-width:700px){body.season-space .masthead{padding:28px 16px 90px!important}}
+:root[data-theme=dark] body.season-space .lk-page{opacity:.34}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) body.season-space .lk-page{opacity:.34}}
 </style>
 </head>
 <body>
@@ -2904,7 +2915,7 @@ const SEASONS=[
  {id:'ramadan',start:'2027-02-07',end:'2027-03-08',name:{ar:'رمضان كريم',en:'Ramadan Kareem'},icon:'🌙',pri:3},
  {id:'eid',start:'2027-03-09',end:'2027-03-12',name:{ar:'عيد فطر مبارك',en:'Eid Mubarak'},icon:'✨',pri:3},
  {id:'eid',start:'2027-05-15',end:'2027-05-19',name:{ar:'عيد أضحى مبارك',en:'Eid al-Adha Mubarak'},icon:'🐑',pri:3}];
-function seasonNow(d){const h=(location.hash.match(/^#season-(\w+)/)||[])[1];if(h){const s=SEASONS.find(x=>x.id===h);if(s)return s}
+function seasonNow(d){const h=(location.hash.match(/^#season-(\w+)/)||[])[1];if(h==='space')return null;if(h){const s=SEASONS.find(x=>x.id===h);if(s)return s}
   d=d||new Date();const p=n=>String(n).padStart(2,'0'),md=p(d.getMonth()+1)+'-'+p(d.getDate()),ymd=d.getFullYear()+'-'+md;let best=null;
   for(const s of SEASONS){const on=s.start?(ymd>=s.start&&ymd<=s.end):(s.from<=s.to?(md>=s.from&&md<=s.to):(md>=s.from||md<=s.to));if(on&&(!best||(s.pri||1)>(best.pri||1)))best=s}return best}
 let seasonFx=(()=>{try{return localStorage.getItem('season_fx')!=='off'}catch(e){return true}})(),seasonRAF=0,seasonCur=null;
@@ -2938,9 +2949,30 @@ function seasonCanvas(s){const c=document.createElement('canvas');c.id='seasonFx
     else if(s.id==='newyear'){if(ts-boom>900){boom=ts;burst()}P=P.filter(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.05;p.l-=.015;x.globalAlpha=Math.max(0,p.l);x.fillStyle=p.c;x.beginPath();x.arc(p.x,p.y,2*(W/innerWidth),0,7);x.fill();return p.l>0});x.globalAlpha=1}
     else{for(const p of P){p.y+=p.vy;p.x+=p.vx;p.a+=p.va;if(p.y>H){p.y=-10;p.x=R(0,W)}x.save();x.translate(p.x,p.y);x.rotate(p.a);x.fillStyle=p.c;x.globalAlpha=.8;x.fillRect(-p.w/2,-p.h/2,p.w,p.h);x.restore()}}};
   if(!matchMedia('(prefers-reduced-motion:reduce)').matches)seasonRAF=requestAnimationFrame(step)}
-function seasonApply(){const s=seasonNow();document.querySelectorAll('#seasonFx,.sz-wrap,.sz-badge,#seasonBg').forEach(e=>e.remove());cancelAnimationFrame(seasonRAF);document.body.className=document.body.className.replace(/\bseason-\w+/g,'').trim();seasonCur=s;
+/* الشكل العادي خارج المناسبات: الفضاء (اختاره صاحب الموقع ٢٨ ديسمبر 2026). للمعاينة #season-space */
+const SPACE={id:'space'},spR=n=>{const x=Math.sin(n*12.9898)*43758.5453;return x-Math.floor(x)},spF=x=>x.toFixed(1);
+function spaceScene(){let st='';for(let i=0;i<230;i++){const b=spR(i+11);st+=`<circle cx="${spF(spR(i)*1200)}" cy="${spF(spR(i+400)*600)}" r="${spF(.4+b*b*1.7)}" opacity="${spF(.35+b*.65)}"${b>.7?` class="lk-tw" style="animation-delay:${spF(spR(i+3)*5)}s"`:''}/>`}
+ let bands='';for(let i=0;i<13;i++)bands+=`<ellipse cx="${900+spR(i)*30}" cy="${372+i*30}" rx="330" ry="${spF(7+spR(i+4)*13)}" fill="${i%2?'#9CC7F0':'#0E3A6C'}" opacity="${spF(.1+spR(i+9)*.16)}"/>`;
+ return `<svg viewBox="0 0 1200 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs>
+ <linearGradient id="sB" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081427"/><stop offset=".6" stop-color="#0D2748"/><stop offset="1" stop-color="#0A1830"/></linearGradient>
+ <radialGradient id="sN"><stop stop-color="#2F7DCB" stop-opacity=".6"/><stop offset="1" stop-color="#2F7DCB" stop-opacity="0"/></radialGradient>
+ <radialGradient id="sN2"><stop stop-color="#7A6BD0" stop-opacity=".38"/><stop offset="1" stop-color="#7A6BD0" stop-opacity="0"/></radialGradient>
+ <radialGradient id="sP" cx=".3" cy=".22" r=".85"><stop stop-color="#A9D2F7"/><stop offset=".35" stop-color="#3B82C9"/><stop offset=".72" stop-color="#12406F"/><stop offset="1" stop-color="#061326"/></radialGradient>
+ <radialGradient id="sA"><stop offset=".84" stop-color="#6FB4F2" stop-opacity=".55"/><stop offset="1" stop-color="#6FB4F2" stop-opacity="0"/></radialGradient>
+ <radialGradient id="sM" cx=".35" cy=".3"><stop stop-color="#F2F1ED"/><stop offset="1" stop-color="#5E6F86"/></radialGradient>
+ <linearGradient id="sR"><stop stop-color="#EAF2FB" stop-opacity=".1"/><stop offset=".5" stop-color="#EAF2FB" stop-opacity=".85"/><stop offset="1" stop-color="#8FBDE8" stop-opacity=".15"/></linearGradient>
+ <linearGradient id="sT"><stop stop-color="#CFE5FB" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+ <clipPath id="sC"><circle cx="900" cy="560" r="220"/></clipPath><clipPath id="sF"><rect x="560" y="545" width="700" height="140" transform="rotate(-12 900 560)"/></clipPath></defs>
+ <rect width="1200" height="600" fill="url(#sB)"/><ellipse cx="330" cy="250" rx="470" ry="240" fill="url(#sN)" transform="rotate(-18 330 250)"/><ellipse cx="720" cy="130" rx="380" ry="170" fill="url(#sN2)"/>
+ <g fill="#fff">${st}</g><circle cx="900" cy="560" r="262" fill="url(#sA)"/><g fill="none" stroke="url(#sR)" transform="rotate(-12 900 560)"><ellipse cx="900" cy="560" rx="335" ry="62" stroke-width="16"/><ellipse cx="900" cy="560" rx="375" ry="72" stroke-width="5" opacity=".7"/></g>
+ <circle cx="900" cy="560" r="220" fill="url(#sP)"/><g clip-path="url(#sC)" transform="rotate(-12 900 560)">${bands}</g>
+ <g clip-path="url(#sF)"><g fill="none" stroke="url(#sR)" transform="rotate(-12 900 560)"><ellipse cx="900" cy="560" rx="335" ry="62" stroke-width="16"/><ellipse cx="900" cy="560" rx="375" ry="72" stroke-width="5" opacity=".7"/></g></g>
+ <circle cx="560" cy="330" r="24" fill="url(#sM)" class="lk-moon"/>
+ <g class="lk-ship"><rect x="80" y="398" width="190" height="2.4" fill="url(#sT)"/><path d="M268 392l34 7-34 7 7-7z" fill="#fff"/></g></svg>`}
+function seasonApply(){const s=seasonNow()||SPACE;document.querySelectorAll('#seasonFx,.sz-wrap,.sz-badge,#seasonBg,.lk').forEach(e=>e.remove());cancelAnimationFrame(seasonRAF);document.body.className=document.body.className.replace(/\bseason-\w+/g,'').trim();seasonCur=s;
   const b=document.getElementById('seasonBtn');if(b){b.hidden=!s;b.setAttribute('aria-pressed',String(seasonFx))}
   if(!s||!seasonFx)return;document.body.classList.add('season-'+s.id);const m=document.querySelector('.masthead');
+  if(s===SPACE){const h=spaceScene(),mk=(c,to)=>{const d=document.createElement('div');d.className=c;d.innerHTML=h;to.prepend(d)};if(m)mk('lk',m);mk('lk lk-page',document.body);return}
   if(m){const w=document.createElement('div');w.className='sz-wrap';w.innerHTML=seasonTop(s)+seasonScene(s);m.prepend(w);}
   if(s.id==='xmas'){const g=document.createElement('div');g.id='seasonBg';g.className='sz-wrap sz-page';g.innerHTML=`<div class="sz-photo" style="background-image:url(${SZ_XMAS_IMG})"></div>`;document.body.prepend(g)}
   seasonCanvas(s)}

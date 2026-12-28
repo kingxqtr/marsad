@@ -272,6 +272,9 @@ function buildFeed(html, prev, nowIso) {
   var OHVIS = /const\s+OHVIS\s*=\s*\{[^}]*HH\('(\d\d)'\)\s*,\s*dur:\s*(\d+)/.exec(src);
   if (feed.onceHuman && OHVIS) feed.onceHuman.vision = { minute: +OHVIS[1], dur: +OHVIS[2] };
 
+  // The page's themes by date, so the app can follow the site. `base` is the look outside every season.
+  feed.themes = { base: 'space', seasons: (constant(src, 'SEASONS', true) || []).map(function (x) { return { id: x.id, from: x.start || x.from, to: x.end || x.to, pri: x.pri || 1 }; }) };
+
   // A half-read page must not replace a good feed.
   if (news.length < 50) throw new Error('only ' + news.length + ' news items');
   if (events.length < 3) throw new Error('only ' + events.length + ' events');

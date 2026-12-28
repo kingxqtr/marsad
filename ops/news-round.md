@@ -51,7 +51,7 @@ Site: https://kingxqtr.github.io/marsad/ — repo `kingxqtr/marsad`, page `www/i
 - Once Human strip (`OHT`, `OHVIS`, `ohHTML`): keep as is (daily 06:00, weekly/Silo
   Monday 06:00, monthly 1st 06:00 server time UTC+0, crates every 3h, merchant and Echo
   War user calibration). Update only if official patch notes change these.
-- Seasonal themes (`SEASONS`, `seasonApply`): keep. The owner picks every design himself;
+- Seasonal themes (`SEASONS`, `seasonApply`) and the everyday space look (`SPACE`, `spaceScene`, `.lk` CSS): keep. The owner picks every design himself;
   only correct Ramadan/Eid dates after official Qatar moon-sighting announcements.
 
 ## Test, then commit
