@@ -23,6 +23,12 @@ Site: https://kingxqtr.github.io/marsad/ — repo `kingxqtr/marsad`, page `www/i
 - Every tab with new verified news, events and ongoing items (full item-specific details
   in ar and en, plus source and date). The `DETX` block holds expanded details keyed by
   English title. Archive keeps 90 days, newest first; items older than 90 days are removed.
+- 3D printers tab (`p3`, «طابعات 3D», added 28 Dec 2026 on the owner's request): refresh it in
+  every round like the others — new printers and firmware from Bambu Lab, Prusa, Creality,
+  Elegoo, Anycubic and Snapmaker, industry, medical and construction printing, and upcoming
+  events. Sources used so far: 3dprintingindustry.com, voxelmatters.com, tomshardware.com,
+  3dprint.com, blog.prusa3d.com, blog.bambulab.com. No shopping deals. A tab the site adds or
+  removes must also be listed in `tabs` in `scripts/app_feed.js` (the app reads it).
 - «اشرح أكثر» (owner's rule): EVERY new news item, upcoming event and ongoing item you add
   must also get an in-depth explanation of that exact item: add `ex` (Arabic) on the item and
   `ex` inside its `en` object (English), 5–9 plain-text sentences each, deeper than `details`
@@ -56,7 +62,7 @@ Site: https://kingxqtr.github.io/marsad/ — repo `kingxqtr/marsad`, page `www/i
 
 ## Test, then commit
 Load the file with Playwright (Chrome at /usr/bin/google-chrome, block font requests),
-open the all/oh/sc/a2/ai tabs in Arabic and English, confirm no page errors and no
+open the all/oh/sc/a2/ai/p3 tabs in Arabic and English, confirm no page errors and no
 horizontal overflow at 402 px and 1920 px. Bump the CHANGELOG entry, commit with a clear
 message ending with the session's Co-Authored-By/Claude-Session lines, and push.
 

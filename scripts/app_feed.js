@@ -272,6 +272,13 @@ function buildFeed(html, prev, nowIso) {
   var OHVIS = /const\s+OHVIS\s*=\s*\{[^}]*HH\('(\d\d)'\)\s*,\s*dur:\s*(\d+)/.exec(src);
   if (feed.onceHuman && OHVIS) feed.onceHuman.vision = { minute: +OHVIS[1], dur: +OHVIS[2] };
 
+  // The sections the app shows. Sent with the feed so a new tab on the site reaches the app without a new build.
+  var TABS = [['oh', 'Once Human', 'Once Human', '🧟', '#2E7D32', '#6FCF97'], ['sc', 'Star Citizen', 'Star Citizen', '🚀', '#1B5FA3', '#6FA8E8'],
+    ['a2', 'Aion 2', 'Aion 2', '⚔️', '#7B1FA2', '#CE93D8'], ['gm', 'الألعاب', 'Gaming', '🎮', '#C2410C', '#FF9F6B'],
+    ['ct', 'فعاليات المدن', 'City events', '🏙️', '#0E7490', '#67C7DC'], ['ai', 'الذكاء الاصطناعي', 'AI', '🤖', '#8A6508', '#E3B25B'],
+    ['p3', 'طابعات 3D', '3D printers', '🖨️', '#BE185D', '#F9A8D4']];
+  feed.tabs = TABS.map(function (t) { return { id: t[0], name: { ar: t[1], en: t[2] }, icon: t[3], light: t[4], dark: t[5] }; });
+
   // The page's themes by date, so the app can follow the site. `base` is the look outside every season.
   feed.themes = { base: 'space', seasons: (constant(src, 'SEASONS', true) || []).map(function (x) { return { id: x.id, from: x.start || x.from, to: x.end || x.to, pri: x.pri || 1 }; }) };
 
