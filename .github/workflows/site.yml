@@ -36,6 +36,14 @@ jobs:
             echo "::warning::The app feed could not be built; keeping the last published one."
             cp /tmp/prev/*.json www/data/
           fi
+      # The theme art alone, which the app shows behind its screens (scripts/theme_page.js).
+      - name: Build the app's theme page
+        continue-on-error: true
+        run: |
+          if ! node scripts/theme_page.js www/index.html www/theme.html; then
+            echo "::warning::The theme page could not be built; keeping the last published one."
+            curl -fsSL --retry 2 --max-time 60 -o www/theme.html "https://kingxqtr.github.io/marsad/theme.html" || rm -f www/theme.html
+          fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

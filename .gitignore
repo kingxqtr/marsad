@@ -8,3 +8,5 @@ marsad-ships-work/
 
 # made on every deploy by scripts/app_feed.js
 www/data/
+# made on every deploy by scripts/theme_page.js
+www/theme.html

@@ -62,3 +62,5 @@ message ending with the session's Co-Authored-By/Claude-Session lines, and push.
 
 Report back: what changed (counts per tab, pricing changes), the pushed commit hash, and
 anything you could not verify.
+
+- The iPhone app shows `theme.html`, which `scripts/theme_page.js` cuts out of index.html on every deploy. Keep the comment markers `/* v9.62 seasonal themes */`, `/* ===== v9.62 Seasonal themes` and `/* ===== المؤقتات` in index.html exactly as they are.
